@@ -97,34 +97,57 @@ RADICAL_HINTS = {
 }
 
 def parse_unihan():
-    """Extract kVietnamese (Hán Việt) and kSimplifiedVariant from Unihan.zip."""
+    """Extract kVietnamese (Hán Việt), kSimplifiedVariant (including via kJapaneseOldVariant), and kHangul from Unihan.zip."""
     viet = {}
     simp = {}
+    jp_old = {}
+    hangul = {}
     with zipfile.ZipFile(CACHE / "Unihan.zip") as zf:
         if "Unihan_Readings.txt" in zf.namelist():
             for line in zf.read("Unihan_Readings.txt").decode("utf-8").splitlines():
                 if not line or line.startswith("#"):
                     continue
                 parts = line.split("\t")
-                if len(parts) >= 3 and parts[1] == "kVietnamese":
-                    ch = chr(int(parts[0][2:], 16))
-                    # Clean primary reading in uppercase
-                    val = parts[2].split()[0].upper()
-                    viet[ch] = val
+                if len(parts) < 3:
+                    continue
+                ch = chr(int(parts[0][2:], 16))
+                if parts[1] == "kVietnamese":
+                    viet[ch] = parts[2].split()[0].upper()
+                elif parts[1] == "kHangul":
+                    hangul[ch] = parts[2].split()[0].split(":")[0]
         if "Unihan_Variants.txt" in zf.namelist():
             for line in zf.read("Unihan_Variants.txt").decode("utf-8").splitlines():
                 if not line or line.startswith("#"):
                     continue
                 parts = line.split("\t")
-                if len(parts) >= 3 and parts[1] == "kSimplifiedVariant":
-                    ch = chr(int(parts[0][2:], 16))
-                    m = re.search(r"U\+([0-9A-F]{4,5})", parts[2])
-                    if m:
-                        s_ch = chr(int(m.group(1), 16))
-                        if s_ch != ch:
-                            simp[ch] = s_ch
-    print(f"[unihan] kVietnamese={len(viet)}, kSimplifiedVariant={len(simp)}")
-    return viet, simp
+                if len(parts) < 3:
+                    continue
+                ch = chr(int(parts[0][2:], 16))
+                m = re.search(r"U\+([0-9A-F]{4,5})", parts[2])
+                if not m:
+                    continue
+                target = chr(int(m.group(1), 16))
+                if parts[1] == "kSimplifiedVariant" and target != ch:
+                    simp[ch] = target
+                elif parts[1] in ("kJapaneseOldVariant", "kTraditionalVariant", "kZVariant") and target != ch:
+                    jp_old.setdefault(ch, target)
+
+    # Resolve Japanese Shinjitai (e.g. 駅 -> 驛 -> 驿 & DỊCH)
+    for ch, old_ch in jp_old.items():
+        if ch not in simp:
+            if old_ch in simp and simp[old_ch] != ch:
+                simp[ch] = simp[old_ch]
+        if ch not in viet and old_ch in viet:
+            viet[ch] = viet[old_ch]
+        if ch not in hangul and old_ch in hangul:
+            hangul[ch] = hangul[old_ch]
+
+    # Common Hán Việt overrides missing in Unihan (e.g. radical-level characters)
+    for ch, hv in {"食": "THỰC", "駅": "DỊCH", "飲": "ẨM", "飯": "PHẠN", "語": "NGỮ", "読": "ĐỘC", "書": "THƯ", "話": "THOẠI", "聞": "VĂN", "見": "KIẾN", "行": "HÀNH", "来": "LAI", "学": "HỌC", "校": "HIỆU", "時": "THỜI", "間": "GIAN", "電": "ĐIỆN", "車": "XA"}.items():
+        viet.setdefault(ch, hv)
+
+    print(f"[unihan] kVietnamese={len(viet)}, kSimplifiedVariant={len(simp)}, kHangul={len(hangul)}")
+    return viet, simp, hangul
 
 def parse_kanjidic2():
     """Parse all 2,136 Joyo Kanji (grade 1-6, 8) from kanjidic2.xml.gz."""
@@ -302,7 +325,7 @@ def parse_jmdict_words(target_chars: set):
     print(f"[jmdict] kanji with common vocab={len(out)}/{len(target_chars)}")
     return out
 
-def load_real_kanji_questions(target_chars: set):
+def load_real_kanji_questions(target_chars: set, char_level_map: dict):
     """Extract real JLPT Kanji reading/writing/vocab questions from jlpt-hub/data."""
     raw = (HUB_DATA / "ocr-bank.js").read_text(encoding="utf-8").strip()
     ocr = json.loads(raw[raw.index("{"):].rstrip(";"))
@@ -363,6 +386,7 @@ def load_real_kanji_questions(target_chars: set):
             # Match kanji inside answer option, prompt, or 【考点】 prefix of explanation
             focus_zone = ans_opt + " " + exp_txt[:45]
             all_chars = set(ch for ch in (prompt + ans_opt) if ch in target_chars)
+            lvl_num = {"N5": 5, "N4": 4, "N3": 3, "N2": 2, "N1": 1}.get(lvl, 3)
             for ch in all_chars:
                 score = 1
                 if ch in ans_opt:
@@ -371,6 +395,12 @@ def load_real_kanji_questions(target_chars: set):
                     score += 8
                 if exp_txt:
                     score += 3
+                target_lvl_num = {"N5": 5, "N4": 4, "N3": 3, "N2": 2, "N1": 1}.get(char_level_map.get(ch, "N3"), 3)
+                dist = abs(lvl_num - target_lvl_num)
+                if dist == 0:
+                    score += 24
+                elif dist == 1:
+                    score += 12
                 q_by_kanji[ch].append((score, qobj))
 
     # Deduplicate & pick up to 3 best questions per kanji
@@ -391,14 +421,15 @@ def load_real_kanji_questions(target_chars: set):
     return out
 
 def main():
-    viet_map, simp_map = parse_unihan()
+    viet_map, simp_map, hangul_map = parse_unihan()
     items = parse_kanjidic2()
     target_codes = {it["code"] for it in items}
     target_chars = {it["char"] for it in items}
+    char_level_map = {it["char"]: it["level"] for it in items}
 
     strokes_map, comps_map = parse_kanjivg(target_codes)
     words_map = parse_jmdict_words(target_chars)
-    quiz_map = load_real_kanji_questions(target_chars)
+    quiz_map = load_real_kanji_questions(target_chars, char_level_map)
 
     # Also build level fallback quiz pool for rare N1 kanji that haven't appeared in OCR vocab yet
     level_fallback_qs = defaultdict(list)
@@ -439,6 +470,7 @@ def main():
             "kunyomi": it["kunyomi"],
             "meanings": it["meanings"],
             "han_viet": hv,
+            "hangul": hangul_map.get(ch, ""),
             "zh_simplified": zh_s,
             "zh_false_friends": FF_BY_KANJI.get(ch, [])[:3],
             "components": comps,
