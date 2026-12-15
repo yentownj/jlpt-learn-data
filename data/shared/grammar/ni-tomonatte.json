@@ -1,0 +1,89 @@
+{
+  "slug": "ni-tomonatte",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜に伴って／〜に伴い",
+  "reading_ja": "にともなって",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Change Noun (増加・発展・改正)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V-dict"
+    },
+    {
+      "kind": "mark",
+      "text": "に伴って（伴い・伴う+N）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-tomonatte"
+  ],
+  "linked_lecture_slug": "n2-quartet-8",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-tomonatte_1",
+      "ruby_html": "<ruby>経済<rt>けいざい</rt></ruby>の<ruby>発展<rt>はってん</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>って、<ruby>環境問題<rt>かんきょうもんだい</rt></ruby>が<ruby>深刻<rt>しんこく</rt></ruby>になった。",
+      "plain_ja": "経済の発展に伴って、環境問題が深刻になった。",
+      "audio_url": "/api/learn/media/courses/ni-tomonatte_1.mp3",
+      "vocab": [
+        {
+          "word": "発展",
+          "reading": "はってん",
+          "en": "development"
+        },
+        {
+          "word": "深刻",
+          "reading": "しんこく",
+          "en": "serious"
+        }
+      ]
+    },
+    {
+      "id": "ni-tomonatte_2",
+      "ruby_html": "<ruby>高齢化<rt>こうれいか</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>い、<ruby>医療費<rt>いりょうひ</rt></ruby>が<ruby>増加<rt>ぞうか</rt></ruby>している。",
+      "plain_ja": "高齢化に伴い、医療費が増加している。",
+      "audio_url": "/api/learn/media/courses/ni-tomonatte_2.mp3",
+      "vocab": [
+        {
+          "word": "高齢化",
+          "reading": "こうれいか",
+          "en": "aging society"
+        }
+      ]
+    },
+    {
+      "id": "ni-tomonatte_3",
+      "ruby_html": "<ruby>移転<rt>いてん</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>う<ruby>手続き<rt>てつづき</rt></ruby>についてご<ruby>案内<rt>あんない</rt></ruby>いたします。",
+      "plain_ja": "移転に伴う手続きについてご案内いたします。",
+      "audio_url": "/api/learn/media/courses/ni-tomonatte_3.mp3",
+      "vocab": [
+        {
+          "word": "移転",
+          "reading": "いてん",
+          "en": "relocation"
+        }
+      ]
+    }
+  ]
+}

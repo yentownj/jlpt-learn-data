@@ -1,0 +1,192 @@
+{
+  "lecture_id": "lec_n2_quartet_11",
+  "slug": "n2-quartet-11",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "26 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:nuku",
+    "grammar:kiru",
+    "grammar:o-megutte",
+    "grammar:ni-tsukete"
+  ],
+  "linked_course_slug": "nuku",
+  "linked_courses": [
+    "nuku",
+    "kiru",
+    "o-megutte",
+    "ni-tsukete"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-quartet-11.webp",
+  "titles": {
+    "en": "N2 Systematic Lesson 11: 〜ぬく, 〜きる, 〜をめぐって & 〜につけて",
+    "zh-Hans": "N2 系统文法（十一）：〜ぬく・〜きる・〜をめぐって",
+    "zh-Hant": "N2 系统文法（十一）：〜ぬく・〜きる・〜をめぐって",
+    "ja": "N2系統文法11：〜ぬく・〜きる・〜をめぐって"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "3qIVlGCeZNY",
+      "video_title": "【N2】QUARTET Lesson 11 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=3qIVlGCeZNY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "K9T2kem-8Yo",
+      "video_title": "「ことから」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=K9T2kem-8Yo",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "nuku",
+        "level": "N2",
+        "title_ja": "〜ぬく（坚持到底完成）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます形词干"
+          },
+          {
+            "kind": "mark",
+            "text": "ぬく（抜く）"
+          }
+        ],
+        "meaning_en": "See ~ through to the very end (with grit and perseverance)",
+        "meaning_ja": "困難に負けず、最後まで諦めずにやり通す強い意志を表す複合動詞です。"
+      },
+      {
+        "slug": "kiru",
+        "level": "N2",
+        "title_ja": "〜きる／〜きれる（彻底做完・达到极限）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます形词干"
+          },
+          {
+            "kind": "mark",
+            "text": "きる（切る）／きれる／きれない"
+          }
+        ],
+        "meaning_en": "Do ~ completely / Reach the limit; Cannot finish all of ~ (きれない)",
+        "meaning_ja": "①全部最後まで終わらせる、②極限状態になる、③「〜きれない（多すぎて全部はできない）」の3つを押さえましょう。"
+      },
+      {
+        "slug": "o-megutte",
+        "level": "N2",
+        "title_ja": "〜をめぐって（围绕着……展开争论/竞争）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Disputed Topic / Prize (Noun)"
+          },
+          {
+            "kind": "mark",
+            "text": "をめぐって／をめぐる + Noun"
+          }
+        ],
+        "meaning_en": "Surrounding ~ / Over ~ (debate, dispute, or competition)",
+        "meaning_ja": "一つの問題や利益を中心に、複数の人・立場が議論したり対立したりする書き言葉です。"
+      },
+      {
+        "slug": "ni-tsukete",
+        "level": "N2",
+        "title_ja": "〜につけ（て）（每当……就自然想起……）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V-dict (見る・聞く・思う)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun (何か・事)"
+          },
+          {
+            "kind": "mark",
+            "text": "につけ（て）"
+          }
+        ],
+        "meaning_en": "Whenever one sees/hears ~, one naturally feels ~ / Whether A or B ~",
+        "meaning_ja": "「〜を見るたび・聞くたびに自然とある感情がわく」、また「AにつけBにつけ（どちらの場合も）」を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "苦しい",
+        "reading": "くるしい",
+        "en": "painful / tough"
+      },
+      {
+        "word": "転職",
+        "reading": "てんしょく",
+        "en": "career change"
+      },
+      {
+        "word": "決める",
+        "reading": "きめる",
+        "en": "to decide"
+      },
+      {
+        "word": "一晩",
+        "reading": "ひとばん",
+        "en": "one night"
+      },
+      {
+        "word": "並ぶ",
+        "reading": "ならぶ",
+        "en": "to line up"
+      },
+      {
+        "word": "出張",
+        "reading": "しゅっちょう",
+        "en": "business trip"
+      },
+      {
+        "word": "建設",
+        "reading": "けんせつ",
+        "en": "construction"
+      },
+      {
+        "word": "対立",
+        "reading": "たいりつ",
+        "en": "conflict / opposition"
+      },
+      {
+        "word": "優勝",
+        "reading": "ゆうしょう",
+        "en": "championship"
+      },
+      {
+        "word": "規制",
+        "reading": "きせい",
+        "en": "regulation"
+      },
+      {
+        "word": "議論",
+        "reading": "ぎろん",
+        "en": "debate"
+      },
+      {
+        "word": "思い出す",
+        "reading": "おもいだす",
+        "en": "to recall"
+      }
+    ]
+  }
+}

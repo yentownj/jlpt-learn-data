@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Comparing だけあって (Praise) vs だけに (Amplified) vs ばかりに (Regret)",
+  "explanation": "Classify instantly by outcome tone: だけあって = 100% admiration; ばかりに = 100% bitter regret over one misstep; だけに = amplified result (either positive or negative).",
+  "pitfall": "Classify instantly by outcome tone: だけあって = 100% admiration; ばかりに = 100% bitter regret over one misstep; だけに = amplified result (either positive or negative).",
+  "examples": [
+    {
+      "translation": "True to being a pro chef, their knife skills are superb."
+    },
+    {
+      "translation": "Precisely because it's a popular restaurant, it's booked solid a month ahead."
+    },
+    {
+      "translation": "Just because I forgot my umbrella, I got soaked and caught a cold."
+    }
+  ]
+}

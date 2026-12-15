@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Although ~ / Even though ~ (written; reality fell short of expectation)",
+  "explanation": "A formal/written 'although': acknowledges that X is true or done, then introduces an underwhelming or contrasting reality.",
+  "pitfall": "A formal/written 'although': acknowledges that X is true or done, then introduces an underwhelming or contrasting reality.",
+  "examples": [
+    {
+      "translation": "Although I bought an expensive camera, I've hardly used it."
+    },
+    {
+      "translation": "Even though it is officially spring, mornings and evenings are still chilly."
+    },
+    {
+      "translation": "Although I listened to the explanation, I still don't fully understand it."
+    }
+  ]
+}

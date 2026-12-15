@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Cannot help but ~ / Forced to ~ (no alternative due to circumstances)",
+  "explanation": "Formal written expression meaning 'have no choice but to do X reluctantly'. Critical irregular form: する → せざるを得ない!",
+  "pitfall": "Formal written expression meaning 'have no choice but to do X reluctantly'. Critical irregular form: する → せざるを得ない!",
+  "examples": [
+    {
+      "translation": "Because a typhoon is approaching, we have no choice but to cancel the event."
+    },
+    {
+      "translation": "Because the budget fell short, we were forced to revise the plan."
+    },
+    {
+      "translation": "With this much evidence, one cannot help but admit it's a fact."
+    }
+  ]
+}

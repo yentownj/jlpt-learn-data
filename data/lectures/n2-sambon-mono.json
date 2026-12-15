@@ -1,0 +1,158 @@
+{
+  "lecture_id": "lec_n2_sambon_mono",
+  "slug": "n2-sambon-mono",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "17 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:mono-no",
+    "grammar:mono-da",
+    "grammar:wake-niwa-ikanai"
+  ],
+  "linked_course_slug": "mono-no",
+  "linked_courses": [
+    "mono-no",
+    "mono-da",
+    "wake-niwa-ikanai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-mono.webp",
+  "titles": {
+    "en": "N2 Deep Dive: 〜ものだ, 〜ものの & 〜わけにはいかない",
+    "zh-Hans": "N2 必考「もの」系列：〜ものだ・〜ものの 精讲",
+    "zh-Hant": "N2 必考「もの」系列：〜ものだ・〜ものの 精讲",
+    "ja": "N2文法：「〜もの・〜ものだ」のニュアンス"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "o0CCs-Ca8Gk",
+      "video_title": "「もの」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=o0CCs-Ca8Gk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "qUIPMAJ21v8",
+      "video_title": "【N2】QUARTET Lesson 10 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=qUIPMAJ21v8",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "mono-no",
+        "level": "N2",
+        "title_ja": "〜ものの（虽然……但是……・书面逆接）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な / Noun + である"
+          },
+          {
+            "kind": "mark",
+            "text": "ものの"
+          }
+        ],
+        "meaning_en": "Although ~ / Even though ~ (written; reality fell short of expectation)",
+        "meaning_ja": "「確かに〜したけれど、思ったほどではない／うまくいかない」と認めたうえで逆接につなぐ書き言葉です。"
+      },
+      {
+        "slug": "mono-da",
+        "level": "N2",
+        "title_ja": "〜ものだ（道理・感叹・昔日回忆）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V-dict（道理/当然） / V-た（过去常……） / 形容词（真……啊）"
+          },
+          {
+            "kind": "mark",
+            "text": "ものだ"
+          }
+        ],
+        "meaning_en": "Naturally should ~ (general truth) / Used to ~ (nostalgia) / How ~! (exclamation)",
+        "meaning_ja": "①当然の常識・助言、②昔の懐かしい習慣（〜たものだ）、③しみじみとした感嘆の3つの意味があります。"
+      },
+      {
+        "slug": "wake-niwa-ikanai",
+        "level": "N2",
+        "title_ja": "〜わけにはいかない",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb 辞书形 / ない形"
+          },
+          {
+            "kind": "mark",
+            "text": "わけにはいかない"
+          }
+        ],
+        "meaning_en": "Cannot do ~ (due to social, moral, or psychological obligation)",
+        "meaning_ja": "約束や常識・立場上、「そうするわけにいかない（してはいけない）」と強く制限する表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "ほとんど",
+        "reading": "ほとんど",
+        "en": "hardly / almost"
+      },
+      {
+        "word": "冷え込む",
+        "reading": "ひえこむ",
+        "en": "to get chilly"
+      },
+      {
+        "word": "理解",
+        "reading": "りかい",
+        "en": "understanding"
+      },
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "en": "park"
+      },
+      {
+        "word": "過ぎる",
+        "reading": "すぎる",
+        "en": "to pass (time)"
+      },
+      {
+        "word": "悪口",
+        "reading": "わるぐち",
+        "en": "bad-mouthing"
+      },
+      {
+        "word": "約束",
+        "reading": "やくそく",
+        "en": "promise"
+      },
+      {
+        "word": "招待",
+        "reading": "しょうたい",
+        "en": "invitation"
+      },
+      {
+        "word": "秘密",
+        "reading": "ひみつ",
+        "en": "secret"
+      }
+    ]
+  }
+}

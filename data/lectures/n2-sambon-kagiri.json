@@ -1,0 +1,128 @@
+{
+  "lecture_id": "lec_n2_sambon_kagiri",
+  "slug": "n2-sambon-kagiri",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "16 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:kagiri",
+    "grammar:kagiri-vs-uchi-ni"
+  ],
+  "linked_course_slug": "kagiri",
+  "linked_courses": [
+    "kagiri",
+    "kagiri-vs-uchi-ni"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-kagiri.webp",
+  "titles": {
+    "en": "N2 Boundaries: 〜限り (As Long As / As Far As I Know)",
+    "zh-Hans": "N2 核心：「〜限り」三大用法与「〜うちに」辨析",
+    "zh-Hant": "N2 核心：「〜限り」三大用法与「〜うちに」辨析",
+    "ja": "N2文法：「〜限り」の3つの意味"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "2I36o54PZjY",
+      "video_title": "「限り」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=2I36o54PZjY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "2EFgjQrM2FI",
+      "video_title": "【N2】QUARTET Lesson 8 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=2EFgjQrM2FI",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "kagiri",
+        "level": "N2",
+        "title_ja": "〜限り（只要……就…… / 尽……所能 / 据……范围）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V-dict / V-ている / V-ない"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun + の"
+          },
+          {
+            "kind": "mark",
+            "text": "限り（は）"
+          }
+        ],
+        "meaning_en": "As long as ~ / To the extent that ~ / As far as (I know)",
+        "meaning_ja": "①「〜する間はずっと」、②「〜の範囲内では（知る限りでは）」、③「限界まで（できる限り）」の3用法があります。"
+      },
+      {
+        "slug": "kagiri-vs-uchi-ni",
+        "level": "N2",
+        "title_ja": "【辨析】时间区间「〜限り」vs「〜うちに」",
+        "formation": [
+          {
+            "kind": "particle",
+            "text": "限り（只要条件保持就一直……）"
+          },
+          {
+            "kind": "mark",
+            "text": "vs"
+          },
+          {
+            "kind": "particle",
+            "text": "うちに（趁状态未变前赶紧做）"
+          }
+        ],
+        "meaning_en": "Continuous condition 〜限り vs Closing window 〜うちに",
+        "meaning_ja": "状態が続く間ずっと続くのが「限り」、状態が変わる前に急いで済ませるのが「うちに」です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "続ける",
+        "reading": "つづける",
+        "en": "to continue"
+      },
+      {
+        "word": "計画",
+        "reading": "けいかく",
+        "en": "plan"
+      },
+      {
+        "word": "対応",
+        "reading": "たいおう",
+        "en": "handling / response"
+      },
+      {
+        "word": "命",
+        "reading": "いのち",
+        "en": "life"
+      },
+      {
+        "word": "暗い",
+        "reading": "くらい",
+        "en": "dark"
+      },
+      {
+        "word": "予定",
+        "reading": "よてい",
+        "en": "schedule"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "lecture_id": "lec_n1_mori_fastpass",
+  "slug": "n1-mori-fastpass",
+  "level": "N1",
+  "category": "sprint",
+  "duration": "20 min",
+  "jlpt_tags": [
+    "N1",
+    "grammar:zaru-o-enai"
+  ],
+  "linked_course_slug": "zaru-o-enai",
+  "linked_courses": [
+    "zaru-o-enai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n1-mori-fastpass.webp",
+  "titles": {
+    "en": "N1 Fast-Pass Vocabulary & High-Level Written Sprint",
+    "zh-Hans": "N1 冲刺高阶核心词汇与书面语速通",
+    "zh-Hant": "N1 冲刺高阶核心词汇与书面语速通",
+    "ja": "JLPT N1 合格単語・直前スプリント"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "_tRoNnsZfr8",
+      "video_title": "JLPT N1 単語｜📕 JLPT N1 FAST PASS 合格単語 Vocabulary #11",
+      "author_name": "日本語の森",
+      "author_url": "https://www.youtube.com/@nihongonomori2013",
+      "original_url": "https://www.youtube.com/watch?v=_tRoNnsZfr8",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "zaru-o-enai",
+        "level": "N2",
+        "title_ja": "〜ざるを得ない（不得不……）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ない形词干 + ざるを得ない"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "する → せざるを得ない"
+          }
+        ],
+        "meaning_en": "Cannot help but ~ / Forced to ~ (no alternative due to circumstances)",
+        "meaning_ja": "本心ではやりたくないが、状況から考えて「そうするしかない」というやむを得ない選択を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "接近",
+        "reading": "せっきん",
+        "en": "approaching"
+      },
+      {
+        "word": "中止",
+        "reading": "ちゅうし",
+        "en": "cancellation"
+      },
+      {
+        "word": "予算",
+        "reading": "よさん",
+        "en": "budget"
+      },
+      {
+        "word": "証拠",
+        "reading": "しょうこ",
+        "en": "evidence"
+      },
+      {
+        "word": "認める",
+        "reading": "みとめる",
+        "en": "to admit"
+      }
+    ]
+  }
+}

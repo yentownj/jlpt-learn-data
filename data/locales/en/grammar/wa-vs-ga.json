@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Topic/Contrast marker は vs Subject/Focus marker が",
+  "explanation": "は frames known topics and draws contrast (emphasis AFTER は), while が spotlights new information, answers to wh-questions, and direct observations (emphasis BEFORE が).",
+  "pitfall": "は frames known topics and draws contrast (emphasis AFTER は), while が spotlights new information, answers to wh-questions, and direct observations (emphasis BEFORE が).",
+  "examples": [
+    {
+      "translation": "Who came? — Mr. Tanaka came. (Focus on who)"
+    },
+    {
+      "translation": "As for Mr. Tanaka, he is from Tokyo. (Known topic)"
+    },
+    {
+      "translation": "I drink coffee, but I don't drink alcohol. (Contrastive は)"
+    }
+  ]
+}

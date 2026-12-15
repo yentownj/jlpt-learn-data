@@ -1,0 +1,81 @@
+{
+  "slug": "made-vs-madeni",
+  "level": "N4",
+  "category": "confusable",
+  "title_ja": "【辨析】时间「まで」vs「までに」",
+  "reading_ja": "まで・までに辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "持续到某刻：まで"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "particle",
+      "text": "截止期限前完成：までに"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "confusable:made-vs-madeni"
+  ],
+  "linked_lecture_slug": "n4-sugiru-made-ni",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "made-vs-madeni_1",
+      "ruby_html": "5<ruby>時<rt>じ</rt></ruby>までここで<ruby>待<rt>ま</rt></ruby>っています。",
+      "plain_ja": "5時までここで待っています。",
+      "audio_url": "/api/learn/media/courses/made-vs-madeni_1.mp3",
+      "vocab": [
+        {
+          "word": "待つ",
+          "reading": "まつ",
+          "en": "to wait"
+        }
+      ]
+    },
+    {
+      "id": "made-vs-madeni_2",
+      "ruby_html": "5<ruby>時<rt>じ</rt></ruby>までに<ruby>書類<rt>しょるい</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>してください。",
+      "plain_ja": "5時までに書類を提出してください。",
+      "audio_url": "/api/learn/media/courses/made-vs-madeni_2.mp3",
+      "vocab": [
+        {
+          "word": "提出",
+          "reading": "ていしゅつ",
+          "en": "submission"
+        }
+      ]
+    },
+    {
+      "id": "made-vs-madeni_3",
+      "ruby_html": "この<ruby>店<rt>みせ</rt></ruby>は<ruby>夜<rt>よる</rt></ruby>10<ruby>時<rt>じ</rt></ruby>まで<ruby>営業<rt>えいぎょう</rt></ruby>しています。",
+      "plain_ja": "この店は夜10時まで営業しています。",
+      "audio_url": "/api/learn/media/courses/made-vs-madeni_3.mp3",
+      "vocab": [
+        {
+          "word": "営業",
+          "reading": "えいぎょう",
+          "en": "business hours"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "kara-vs-node",
+  "level": "N4",
+  "category": "confusable",
+  "title_ja": "【辨析】原因「から」vs「ので」",
+  "reading_ja": "から・ので辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "主观原因・命令劝诱：から"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "particle",
+      "text": "客观因果・委婉礼貌：ので"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "confusable:kara-vs-node"
+  ],
+  "linked_lecture_slug": "n4-node-noni",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "kara-vs-node_1",
+      "ruby_html": "<ruby>危<rt>あぶ</rt></ruby>ないから、こっちへ<ruby>来<rt>き</rt></ruby>なさい。",
+      "plain_ja": "危ないから、こっちへ来なさい。",
+      "audio_url": "/api/learn/media/courses/kara-vs-node_1.mp3",
+      "vocab": [
+        {
+          "word": "危ない",
+          "reading": "あぶない",
+          "en": "dangerous"
+        }
+      ]
+    },
+    {
+      "id": "kara-vs-node_2",
+      "ruby_html": "<ruby>体調<rt>たいちょう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>早退<rt>そうたい</rt></ruby>させてください。",
+      "plain_ja": "体調が悪いので、今日は早退させてください。",
+      "audio_url": "/api/learn/media/courses/kara-vs-node_2.mp3",
+      "vocab": [
+        {
+          "word": "早退",
+          "reading": "そうたい",
+          "en": "leaving early"
+        }
+      ]
+    },
+    {
+      "id": "kara-vs-node_3",
+      "ruby_html": "<ruby>雨<rt>あめ</rt></ruby>なので、<ruby>試合<rt>しあい</rt></ruby>は<ruby>中止<rt>ちゅうし</rt></ruby>になりました。",
+      "plain_ja": "雨なので、試合は中止になりました。",
+      "audio_url": "/api/learn/media/courses/kara-vs-node_3.mp3",
+      "vocab": [
+        {
+          "word": "試合",
+          "reading": "しあい",
+          "en": "match"
+        }
+      ]
+    }
+  ]
+}

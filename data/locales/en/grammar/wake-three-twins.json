@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "The 3 'Wake' Twins: わけではない vs わけがない vs わけにはいかない",
+  "explanation": "わけではない = 'not necessarily' (partial negation); わけがない = 'no way' (0% possibility); わけにはいかない = 'cannot ethically/socially afford to'.",
+  "pitfall": "わけではない = 'not necessarily' (partial negation); わけがない = 'no way' (0% possibility); わけにはいかない = 'cannot ethically/socially afford to'.",
+  "examples": [
+    {
+      "translation": "Just because they live in Japan doesn't mean everyone likes sushi."
+    },
+    {
+      "translation": "Having studied for only 3 days, there's no way to pass N1."
+    },
+    {
+      "translation": "Since the manager asked me, I can't very well refuse."
+    }
+  ]
+}

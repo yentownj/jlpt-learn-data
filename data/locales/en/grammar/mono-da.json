@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Naturally should ~ (general truth) / Used to ~ (nostalgia) / How ~! (exclamation)",
+  "explanation": "Versatile N2 pattern: (1) universal truth or advice (V-dict + ものだ), (2) fond nostalgia for repeated past habits (V-た + ものだ), (3) heartfelt exclamation.",
+  "pitfall": "Versatile N2 pattern: (1) universal truth or advice (V-dict + ものだ), (2) fond nostalgia for repeated past habits (V-た + ものだ), (3) heartfelt exclamation.",
+  "examples": [
+    {
+      "translation": "When I was a child, I used to play in this park all the time."
+    },
+    {
+      "translation": "How quickly a year goes by!"
+    },
+    {
+      "translation": "You shouldn't speak ill of others."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Precisely because ~, all the more ~ (amplified effect, positive or negative)",
+  "explanation": "Shows that because condition X holds, result Y is amplified accordingly — works for both heightened joy and deepened disappointment.",
+  "pitfall": "Shows that because condition X holds, result Y is amplified accordingly — works for both heightened joy and deepened disappointment.",
+  "examples": [
+    {
+      "translation": "Precisely because I had high expectations, the shock of failing was huge."
+    },
+    {
+      "translation": "Precisely because it's in a prime location by the station, the rent is quite steep."
+    },
+    {
+      "translation": "Precisely because it was such hard work, the joy of finishing is all the greater."
+    }
+  ]
+}

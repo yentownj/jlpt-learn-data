@@ -1,0 +1,84 @@
+{
+  "slug": "koto-ka",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "なんと／どんなに〜ことか（感叹）",
+  "reading_ja": "ことか",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な"
+    },
+    {
+      "kind": "mark",
+      "text": "ことか"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:koto-ka"
+  ],
+  "linked_lecture_slug": "n2-quartet-7",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "koto-ka_1",
+      "ruby_html": "<ruby>合格<rt>ごうかく</rt></ruby>の<ruby>知<rt>し</rt></ruby>らせを<ruby>聞<rt>き</rt></ruby>いたとき、どんなにうれしかったことか。",
+      "plain_ja": "合格の知らせを聞いたとき、どんなにうれしかったことか。",
+      "audio_url": "/api/learn/media/courses/koto-ka_1.mp3",
+      "vocab": [
+        {
+          "word": "知らせ",
+          "reading": "しらせ",
+          "en": "news / notice"
+        }
+      ]
+    },
+    {
+      "id": "koto-ka_2",
+      "ruby_html": "これまで<ruby>何度<rt>なんど</rt></ruby><ruby>諦<rt>あきら</rt></ruby>めようと<ruby>思<rt>おも</rt></ruby>ったことか。",
+      "plain_ja": "これまで何度諦めようと思ったことか。",
+      "audio_url": "/api/learn/media/courses/koto-ka_2.mp3",
+      "vocab": [
+        {
+          "word": "諦める",
+          "reading": "あきらめる",
+          "en": "to give up"
+        }
+      ]
+    },
+    {
+      "id": "koto-ka_3",
+      "ruby_html": "みんなが<ruby>応援<rt>おうえん</rt></ruby>してくれて、どれほど<ruby>励<rt>はげ</rt></ruby>まされたことか。",
+      "plain_ja": "みんなが応援してくれて、どれほど励まされたことか。",
+      "audio_url": "/api/learn/media/courses/koto-ka_3.mp3",
+      "vocab": [
+        {
+          "word": "励ます",
+          "reading": "はげます",
+          "en": "to encourage"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "ni-saishite",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜に際して／〜にあたって（值此……之际）",
+  "reading_ja": "にさいして",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Event Noun (入学・出発・開始)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V-dict"
+    },
+    {
+      "kind": "mark",
+      "text": "に際して（の・は）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-saishite"
+  ],
+  "linked_lecture_slug": "n2-sambon-sai",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-saishite_1",
+      "ruby_html": "<ruby>留学<rt>りゅうがく</rt></ruby>に<ruby>際<rt>さい</rt></ruby>して、たくさんの<ruby>方<rt>かた</rt></ruby>にお<ruby>世話<rt>せわ</rt></ruby>になりました。",
+      "plain_ja": "留学に際して、たくさんの方にお世話になりました。",
+      "audio_url": "/api/learn/media/courses/ni-saishite_1.mp3",
+      "vocab": [
+        {
+          "word": "留学",
+          "reading": "りゅうがく",
+          "en": "study abroad"
+        }
+      ]
+    },
+    {
+      "id": "ni-saishite_2",
+      "ruby_html": "ご<ruby>利用<rt>りよう</rt></ruby>に<ruby>際<rt>さい</rt></ruby>しては、<ruby>注意事項<rt>ちゅういじこう</rt></ruby>をよくお<ruby>読<rt>よ</rt></ruby>みください。",
+      "plain_ja": "ご利用に際しては、注意事項をよくお読みください。",
+      "audio_url": "/api/learn/media/courses/ni-saishite_2.mp3",
+      "vocab": [
+        {
+          "word": "注意事項",
+          "reading": "ちゅういじこう",
+          "en": "precautions"
+        }
+      ]
+    },
+    {
+      "id": "ni-saishite_3",
+      "ruby_html": "<ruby>新<rt>あたら</rt></ruby>しいプロジェクトを<ruby>始<rt>はじ</rt></ruby>めるにあたって、<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>した。",
+      "plain_ja": "新しいプロジェクトを始めるにあたって、目標を確認した。",
+      "audio_url": "/api/learn/media/courses/ni-saishite_3.mp3",
+      "vocab": [
+        {
+          "word": "目標",
+          "reading": "もくひょう",
+          "en": "goal"
+        }
+      ]
+    }
+  ]
+}

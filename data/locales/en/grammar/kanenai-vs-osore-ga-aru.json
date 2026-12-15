@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Behavioral warning 〜かねない vs Official/Disaster risk 〜おそれがある",
+  "explanation": "かねない (V-stem) warns about risky human actions/trends; おそれがある (V-dict / Nの) is the formal news/official phrasing for disasters, hazards, or systemic risks.",
+  "pitfall": "かねない (V-stem) warns about risky human actions/trends; おそれがある (V-dict / Nの) is the formal news/official phrasing for disasters, hazards, or systemic risks.",
+  "examples": [
+    {
+      "translation": "If this lack of sleep continues, you might make a huge mistake at work."
+    },
+    {
+      "translation": "Due to heavy rain tonight, there is a risk of rivers overflowing."
+    },
+    {
+      "translation": "At this rate, there is a danger that the infection will spread further."
+    }
+  ]
+}

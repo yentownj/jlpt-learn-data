@@ -1,0 +1,77 @@
+{
+  "slug": "wake-niwa-ikanai",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜わけにはいかない",
+  "reading_ja": "わけにはいかない",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb 辞书形 / ない形"
+    },
+    {
+      "kind": "mark",
+      "text": "わけにはいかない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:wake-niwa-ikanai"
+  ],
+  "linked_lecture_slug": "n2-sambon-mono",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "wake-niwa-ikanai_1",
+      "ruby_html": "大切な<ruby>約束<rt>やくそく</rt></ruby>があるので、<ruby>今日<rt>きょう</rt></ruby>は<ruby>休<rt>やす</rt></ruby>むわけにはいかない。",
+      "plain_ja": "大切な約束があるので、今日は休むわけにはいかない。",
+      "audio_url": "/api/learn/media/courses/wake-niwa-ikanai_1.mp3",
+      "vocab": [
+        {
+          "word": "約束",
+          "reading": "やくそく",
+          "en": "promise"
+        }
+      ]
+    },
+    {
+      "id": "wake-niwa-ikanai_2",
+      "ruby_html": "せっかく<ruby>招待<rt>しょうたい</rt></ruby>されたのだから、<ruby>行<rt>い</rt></ruby>かないわけにはいかない。",
+      "plain_ja": "せっかく招待されたのだから、行かないわけにはいかない。",
+      "audio_url": "/api/learn/media/courses/wake-niwa-ikanai_2.mp3",
+      "vocab": [
+        {
+          "word": "招待",
+          "reading": "しょうたい",
+          "en": "invitation"
+        }
+      ]
+    },
+    {
+      "id": "wake-niwa-ikanai_3",
+      "ruby_html": "これは<ruby>秘密<rt>ひみつ</rt></ruby>だから、<ruby>誰<rt>だれ</rt></ruby>にも<ruby>言<rt>い</rt></ruby>うわけにはいきません。",
+      "plain_ja": "これは秘密だから、誰にも言うわけにはいきません。",
+      "audio_url": "/api/learn/media/courses/wake-niwa-ikanai_3.mp3",
+      "vocab": [
+        {
+          "word": "秘密",
+          "reading": "ひみつ",
+          "en": "secret"
+        }
+      ]
+    }
+  ]
+}

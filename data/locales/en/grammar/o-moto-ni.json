@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Based on ~ (raw material, inspiration, or data)",
+  "explanation": "Indicates that a work, plan, or decision was crafted using N as its raw material or source of inspiration.",
+  "pitfall": "Indicates that a work, plan, or decision was crafted using N as its raw material or source of inspiration.",
+  "examples": [
+    {
+      "translation": "This movie was created based on a true story."
+    },
+    {
+      "translation": "We will improve the service based on the survey results."
+    },
+    {
+      "translation": "A novel based on real-life experiences is generating buzz."
+    }
+  ]
+}

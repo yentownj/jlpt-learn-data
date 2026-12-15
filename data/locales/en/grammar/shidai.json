@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "As soon as ~ (V-stem + 次第) / Depends on ~ (N + 次第だ)",
+  "explanation": "With a verb stem, means 'as soon as X happens, I will immediately do Y' (formal/business; future action only). With a noun, means 'it all depends on N'.",
+  "pitfall": "With a verb stem, means 'as soon as X happens, I will immediately do Y' (formal/business; future action only). With a noun, means 'it all depends on N'.",
+  "examples": [
+    {
+      "translation": "As soon as the results are known, I will contact you by email."
+    },
+    {
+      "translation": "As soon as preparations are ready, let's start the meeting."
+    },
+    {
+      "translation": "Whether you succeed depends entirely on your effort."
+    }
+  ]
+}

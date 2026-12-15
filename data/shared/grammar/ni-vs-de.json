@@ -1,0 +1,81 @@
+{
+  "slug": "ni-vs-de",
+  "level": "N5",
+  "category": "confusable",
+  "title_ja": "【辨析】地点助词「に」vs「で」",
+  "reading_ja": "に・で辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "地点 + に（存在・到达・附着）"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "particle",
+      "text": "地点 + で（动作舞台・事件发生）"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "confusable:ni-vs-de"
+  ],
+  "linked_lecture_slug": "n5-particles-ni-de",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-vs-de_1",
+      "ruby_html": "<ruby>公園<rt>こうえん</rt></ruby>に<ruby>子<rt>こ</rt></ruby>どもたちがいます。",
+      "plain_ja": "公園に子どもたちがいます。",
+      "audio_url": "/api/learn/media/courses/ni-vs-de_1.mp3",
+      "vocab": [
+        {
+          "word": "公園",
+          "reading": "こうえん",
+          "en": "park"
+        }
+      ]
+    },
+    {
+      "id": "ni-vs-de_2",
+      "ruby_html": "<ruby>公園<rt>こうえん</rt></ruby>で<ruby>子<rt>こ</rt></ruby>どもたちがサッカーをしています。",
+      "plain_ja": "公園で子どもたちがサッカーをしています。",
+      "audio_url": "/api/learn/media/courses/ni-vs-de_2.mp3",
+      "vocab": [
+        {
+          "word": "サッカー",
+          "reading": "さっかー",
+          "en": "soccer"
+        }
+      ]
+    },
+    {
+      "id": "ni-vs-de_3",
+      "ruby_html": "<ruby>明日<rt>あした</rt></ruby>、<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>広場<rt>ひろば</rt></ruby>でお<ruby>祭<rt>まつ</rt></ruby>りがあります。",
+      "plain_ja": "明日、駅前の広場でお祭りがあります。",
+      "audio_url": "/api/learn/media/courses/ni-vs-de_3.mp3",
+      "vocab": [
+        {
+          "word": "お祭り",
+          "reading": "おまつり",
+          "en": "festival"
+        }
+      ]
+    }
+  ]
+}

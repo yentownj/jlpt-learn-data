@@ -1,0 +1,84 @@
+{
+  "slug": "ni-taishite",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜に対して（针对…… / 与……相反）",
+  "reading_ja": "にたいして",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Target Noun (针对)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V / Adj Plain + の (对比)"
+    },
+    {
+      "kind": "mark",
+      "text": "に対して／に対する+N"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-taishite"
+  ],
+  "linked_lecture_slug": "n2-quartet-7",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-taishite_1",
+      "ruby_html": "お<ruby>客様<rt>きゃくさま</rt></ruby>に<ruby>対<rt>たい</rt></ruby>して、<ruby>丁寧<rt>ていねい</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>を<ruby>使<rt>つか</rt></ruby>ってください。",
+      "plain_ja": "お客様に対して、丁寧な言葉を使ってください。",
+      "audio_url": "/api/learn/media/courses/ni-taishite_1.mp3",
+      "vocab": [
+        {
+          "word": "丁寧",
+          "reading": "ていねい",
+          "en": "polite"
+        }
+      ]
+    },
+    {
+      "id": "ni-taishite_2",
+      "ruby_html": "<ruby>兄<rt>あに</rt></ruby>が<ruby>外向的<rt>がいこうてき</rt></ruby>なのに対して、<ruby>弟<rt>おとうと</rt></ruby>はとてもおとなしい。",
+      "plain_ja": "兄が外向的なのに対して、弟はとてもおとなしい。",
+      "audio_url": "/api/learn/media/courses/ni-taishite_2.mp3",
+      "vocab": [
+        {
+          "word": "外向的",
+          "reading": "がいこうてき",
+          "en": "outgoing"
+        }
+      ]
+    },
+    {
+      "id": "ni-taishite_3",
+      "ruby_html": "この<ruby>提案<rt>ていあん</rt></ruby>に<ruby>対<rt>たい</rt></ruby>する<ruby>反対意見<rt>はんたいいけん</rt></ruby>はほとんどなかった。",
+      "plain_ja": "この提案に対する反対意見はほとんどなかった。",
+      "audio_url": "/api/learn/media/courses/ni-taishite_3.mp3",
+      "vocab": [
+        {
+          "word": "提案",
+          "reading": "ていあん",
+          "en": "proposal"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Toward / Regarding ~ (target) vs In contrast to ~ (〜のに対して)",
+  "explanation": "Dual N2 usage: (1) marks target of attitude/action (〜に対する + N before nouns); (2) 〜のに対して sharply contrasts two opposite subjects.",
+  "pitfall": "Dual N2 usage: (1) marks target of attitude/action (〜に対する + N before nouns); (2) 〜のに対して sharply contrasts two opposite subjects.",
+  "examples": [
+    {
+      "translation": "Please use polite language toward customers."
+    },
+    {
+      "translation": "In contrast to my outgoing older brother, my younger brother is very quiet."
+    },
+    {
+      "translation": "There were almost no objections to this proposal."
+    }
+  ]
+}

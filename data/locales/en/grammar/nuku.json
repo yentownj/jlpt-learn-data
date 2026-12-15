@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "See ~ through to the very end (with grit and perseverance)",
+  "explanation": "Compound verb suffix highlighting perseverance through hardship until full completion (走り抜く, 考え抜く, やり抜く).",
+  "pitfall": "Compound verb suffix highlighting perseverance through hardship until full completion (走り抜く, 考え抜く, やり抜く).",
+  "examples": [
+    {
+      "translation": "Even though it was tough, I ran the entire 42km marathon to the finish."
+    },
+    {
+      "translation": "After thinking it through thoroughly for days, I decided to change jobs."
+    },
+    {
+      "translation": "No matter how hard it gets, I want to see what I decided through to the end."
+    }
+  ]
+}

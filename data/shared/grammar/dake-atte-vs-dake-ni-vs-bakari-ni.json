@@ -1,0 +1,80 @@
+{
+  "slug": "dake-atte-vs-dake-ni-vs-bakari-ni",
+  "level": "N2",
+  "category": "confusable",
+  "title_ja": "【辨析】「だけあって」vs「だけに」vs「ばかりに」",
+  "reading_ja": "だけ・ばかり原因辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "だけあって（正面赞叹）"
+    },
+    {
+      "kind": "particle",
+      "text": "だけに（程度加倍・正负皆可）"
+    },
+    {
+      "kind": "particle",
+      "text": "ばかりに（100% 懊悔坏结果）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "confusable:dake-atte-vs-dake-ni-vs-bakari-ni"
+  ],
+  "linked_lecture_slug": "n2-sambon-dake",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "dake-atte-vs-dake-ni-vs-bakari-ni_1",
+      "ruby_html": "プロの<ruby>料理人<rt>りょうりにん</rt></ruby>だけあって、<ruby>包丁<rt>ほうちょう</rt></ruby>さばきが<ruby>見事<rt>みごと</rt></ruby>だ。",
+      "plain_ja": "プロの料理人だけあって、包丁さばきが見事だ。",
+      "audio_url": "/api/learn/media/courses/dake-atte-vs-dake-ni-vs-bakari-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "見事",
+          "reading": "みごと",
+          "en": "superb"
+        }
+      ]
+    },
+    {
+      "id": "dake-atte-vs-dake-ni-vs-bakari-ni_2",
+      "ruby_html": "<ruby>人気<rt>にんき</rt></ruby>のレストランだけに、1か月<ruby>前<rt>まえ</rt></ruby>から<ruby>予約<rt>よやく</rt></ruby>がいっぱいだ。",
+      "plain_ja": "人気のレストランだけに、1か月前から予約がいっぱいだ。",
+      "audio_url": "/api/learn/media/courses/dake-atte-vs-dake-ni-vs-bakari-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "予約",
+          "reading": "よやく",
+          "en": "reservation"
+        }
+      ]
+    },
+    {
+      "id": "dake-atte-vs-dake-ni-vs-bakari-ni_3",
+      "ruby_html": "<ruby>傘<rt>かさ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れたばかりに、びしょ濡れになって<ruby>風邪<rt>かぜ</rt></ruby>をひいた。",
+      "plain_ja": "傘を忘れたばかりに、びしょ濡れになって風邪をひいた。",
+      "audio_url": "/api/learn/media/courses/dake-atte-vs-dake-ni-vs-bakari-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "びしょ濡れ",
+          "reading": "びしょぬれ",
+          "en": "soaked through"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Simply because ~ / Just because ~ (leading to a regrettable outcome)",
+  "explanation": "Pinpoints one single reason — often a small mistake — that caused a deeply regretted negative consequence.",
+  "pitfall": "Pinpoints one single reason — often a small mistake — that caused a deeply regretted negative consequence.",
+  "examples": [
+    {
+      "translation": "Just because I said one unnecessary word, I hurt my best friend."
+    },
+    {
+      "translation": "Simply because I was one minute late, I missed the last train."
+    },
+    {
+      "translation": "Just because I neglected to double-check, I made a huge mistake."
+    }
+  ]
+}

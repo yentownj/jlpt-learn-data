@@ -1,0 +1,204 @@
+{
+  "lecture_id": "lec_n2_quartet_7",
+  "slug": "n2-quartet-7",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "28 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-kakete",
+    "grammar:o-hajime",
+    "grammar:ni-taishite",
+    "grammar:koto-ka"
+  ],
+  "linked_course_slug": "ni-kakete",
+  "linked_courses": [
+    "ni-kakete",
+    "o-hajime",
+    "ni-taishite",
+    "koto-ka"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-quartet-7.webp",
+  "titles": {
+    "en": "N2 Systematic Lesson 7: 〜にかけて, 〜をはじめ & 〜に対して",
+    "zh-Hans": "N2 系统文法（七）：〜にかけて・〜をはじめ・〜に対して",
+    "zh-Hant": "N2 系统文法（七）：〜にかけて・〜をはじめ・〜に対して",
+    "ja": "N2系統文法7：〜にかけて・〜をはじめ・〜に対して"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "yLz5qHlYJNE",
+      "video_title": "【N2】QUARTET Lesson 7 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=yLz5qHlYJNE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "dY8QJVLts0A",
+      "video_title": "【JLPT N2】 語彙・文法の問題10問！2026.12.02配信",
+      "author_name": "日本語の森",
+      "author_url": "https://www.youtube.com/@nihongonomori2013",
+      "original_url": "https://www.youtube.com/watch?v=dY8QJVLts0A",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ni-kakete",
+        "level": "N2",
+        "title_ja": "〜から〜にかけて（时间・空间的大致区间）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Time / Place A + から"
+          },
+          {
+            "kind": "noun",
+            "text": "Time / Place B"
+          },
+          {
+            "kind": "mark",
+            "text": "にかけて"
+          }
+        ],
+        "meaning_en": "From A through B (approximate continuous span of time or area)",
+        "meaning_ja": "時間や場所のおおよその範囲を表します。天気予報や季節・地域の話題でよく使われます。"
+      },
+      {
+        "slug": "o-hajime",
+        "level": "N2",
+        "title_ja": "〜をはじめ（として）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Representative Noun"
+          },
+          {
+            "kind": "mark",
+            "text": "をはじめ（として・とする）"
+          }
+        ],
+        "meaning_en": "Starting with ~ / Including ~ (citing the foremost example)",
+        "meaning_ja": "代表的な例を一つ挙げて、「それを先頭に他にもたくさんある」と紹介する書き言葉です。"
+      },
+      {
+        "slug": "ni-taishite",
+        "level": "N2",
+        "title_ja": "〜に対して（针对…… / 与……相反）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Target Noun (针对)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "V / Adj Plain + の (对比)"
+          },
+          {
+            "kind": "mark",
+            "text": "に対して／に対する+N"
+          }
+        ],
+        "meaning_en": "Toward / Regarding ~ (target) vs In contrast to ~ (〜のに対して)",
+        "meaning_ja": "①対象への態度・行為（〜に対する＋名詞）、②「〜のに対して」で2つの事柄を対比する2用法があります。"
+      },
+      {
+        "slug": "koto-ka",
+        "level": "N2",
+        "title_ja": "なんと／どんなに〜ことか（感叹）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な"
+          },
+          {
+            "kind": "mark",
+            "text": "ことか"
+          }
+        ],
+        "meaning_en": "How ~! / What a ~! (deep emotional exclamation)",
+        "meaning_ja": "「どんなに・どれほど・なんと」などと一緒に使い、強い感動や驚きを表す感嘆表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "昨夜",
+        "reading": "さくや",
+        "en": "last night"
+      },
+      {
+        "word": "桜",
+        "reading": "さくら",
+        "en": "cherry blossom"
+      },
+      {
+        "word": "範囲",
+        "reading": "はんい",
+        "en": "range / area"
+      },
+      {
+        "word": "大都市",
+        "reading": "だいとし",
+        "en": "major city"
+      },
+      {
+        "word": "出席",
+        "reading": "しゅっせき",
+        "en": "attendance"
+      },
+      {
+        "word": "機器",
+        "reading": "きき",
+        "en": "devices / equipment"
+      },
+      {
+        "word": "丁寧",
+        "reading": "ていねい",
+        "en": "polite"
+      },
+      {
+        "word": "外向的",
+        "reading": "がいこうてき",
+        "en": "outgoing"
+      },
+      {
+        "word": "提案",
+        "reading": "ていあん",
+        "en": "proposal"
+      },
+      {
+        "word": "知らせ",
+        "reading": "しらせ",
+        "en": "news / notice"
+      },
+      {
+        "word": "諦める",
+        "reading": "あきらめる",
+        "en": "to give up"
+      },
+      {
+        "word": "励ます",
+        "reading": "はげます",
+        "en": "to encourage"
+      }
+    ]
+  }
+}

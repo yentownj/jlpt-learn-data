@@ -1,0 +1,89 @@
+{
+  "slug": "wake-ga-nai",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜わけがない（绝不可能……）",
+  "reading_ja": "わけがない",
+  "freq_stars": 5,
+  "registers": [
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な / Noun + の"
+    },
+    {
+      "kind": "mark",
+      "text": "わけがない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:wake-ga-nai"
+  ],
+  "linked_lecture_slug": "n2-quartet-10",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "wake-ga-nai_1",
+      "ruby_html": "いつも<ruby>真面目<rt>まじめ</rt></ruby>な<ruby>彼<rt>かれ</rt></ruby>が、そんな<ruby>嘘<rt>うそ</rt></ruby>をつくわけがない。",
+      "plain_ja": "いつも真面目な彼が、そんな嘘をつくわけがない。",
+      "audio_url": "/api/learn/media/courses/wake-ga-nai_1.mp3",
+      "vocab": [
+        {
+          "word": "真面目",
+          "reading": "まじめ",
+          "en": "earnest / serious"
+        },
+        {
+          "word": "嘘",
+          "reading": "うそ",
+          "en": "lie"
+        }
+      ]
+    },
+    {
+      "id": "wake-ga-nai_2",
+      "ruby_html": "1<ruby>日<rt>にち</rt></ruby>で500<ruby>語<rt>ご</rt></ruby>も<ruby>覚<rt>おぼ</rt></ruby>えられるわけがないよ。",
+      "plain_ja": "1日で500語も覚えられるわけがないよ。",
+      "audio_url": "/api/learn/media/courses/wake-ga-nai_2.mp3",
+      "vocab": [
+        {
+          "word": "覚える",
+          "reading": "おぼえる",
+          "en": "to memorize"
+        }
+      ]
+    },
+    {
+      "id": "wake-ga-nai_3",
+      "ruby_html": "こんなに<ruby>安<rt>やす</rt></ruby>いのだから、<ruby>本物<rt>ほんもの</rt></ruby>のわけがない。",
+      "plain_ja": "こんなに安いのだから、本物のわけがない。",
+      "audio_url": "/api/learn/media/courses/wake-ga-nai_3.mp3",
+      "vocab": [
+        {
+          "word": "本物",
+          "reading": "ほんもの",
+          "en": "genuine article"
+        }
+      ]
+    }
+  ]
+}

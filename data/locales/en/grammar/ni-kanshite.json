@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Regarding ~ / Concerning ~ (formal equivalent of について)",
+  "explanation": "Formal written/business counterpart of について. Use に関して before predicates and に関する before nouns (教育に関する問題).",
+  "pitfall": "Formal written/business counterpart of について. Use に関して before predicates and に関する before nouns (教育に関する問題).",
+  "examples": [
+    {
+      "translation": "A more detailed investigation is underway regarding this incident."
+    },
+    {
+      "translation": "Please direct any questions regarding the exam to the reception desk."
+    },
+    {
+      "translation": "Regarding the new service, please check our website."
+    }
+  ]
+}

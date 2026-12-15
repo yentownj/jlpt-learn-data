@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Mastering all 4 Japanese Conditionals: と, ば, たら, and なら",
+  "explanation": "と = automatic cause/effect (no requests); ば = logical condition; たら = all-purpose after/if; なら = topic-based advice ('if it's X you're talking about').",
+  "pitfall": "と = automatic cause/effect (no requests); ば = logical condition; たら = all-purpose after/if; なら = topic-based advice ('if it's X you're talking about').",
+  "examples": [
+    {
+      "translation": "When you press this button, change comes out. (Automatic: と)"
+    },
+    {
+      "translation": "Once you get home, contact me right away. (After + request: たら)"
+    },
+    {
+      "translation": "If you're going to Japan, I recommend Kyoto. (Contextual advice: なら)"
+    }
+  ]
+}

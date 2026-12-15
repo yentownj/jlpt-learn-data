@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Accompanying ~ / Along with ~ (formal linked change)",
+  "explanation": "Formal written pattern expressing that as major event or trend A progresses, B naturally arises or changes alongside it.",
+  "pitfall": "Formal written pattern expressing that as major event or trend A progresses, B naturally arises or changes alongside it.",
+  "examples": [
+    {
+      "translation": "Along with economic development, environmental problems became serious."
+    },
+    {
+      "translation": "Accompanying the aging population, medical costs are rising."
+    },
+    {
+      "translation": "We will explain the procedures accompanying the relocation."
+    }
+  ]
+}

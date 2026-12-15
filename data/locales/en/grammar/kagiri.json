@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "As long as ~ / To the extent that ~ / As far as (I know)",
+  "explanation": "Indicates a boundary or limit: (1) 'as long as state X holds', (2) 'as far as X extends' (私の知る限りでは), (3) 'to the fullest extent' (できる限り).",
+  "pitfall": "Indicates a boundary or limit: (1) 'as long as state X holds', (2) 'as far as X extends' (私の知る限りでは), (3) 'to the fullest extent' (できる限り).",
+  "examples": [
+    {
+      "translation": "As long as I stay healthy, I want to keep working."
+    },
+    {
+      "translation": "As far as I know, that plan hasn't been decided yet."
+    },
+    {
+      "translation": "We will respond as quickly as possible."
+    }
+  ]
+}

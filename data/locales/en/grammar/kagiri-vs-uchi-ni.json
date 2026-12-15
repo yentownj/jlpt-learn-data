@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Continuous condition 〜限り vs Closing window 〜うちに",
+  "explanation": "限り means B continues for the entire duration condition A holds ('as long as I live, I will keep learning'); うちに urges doing B before state A ends ('eat while it's still hot').",
+  "pitfall": "限り means B continues for the entire duration condition A holds ('as long as I live, I will keep learning'); うちに urges doing B before state A ends ('eat while it's still hot').",
+  "examples": [
+    {
+      "translation": "As long as my life continues, I want to keep chasing my dreams."
+    },
+    {
+      "translation": "Let's go home before it gets dark."
+    },
+    {
+      "translation": "As long as it doesn't rain, the sports day will be held as scheduled."
+    }
+  ]
+}

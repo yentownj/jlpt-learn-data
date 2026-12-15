@@ -1,0 +1,90 @@
+{
+  "lecture_id": "lec_n2_sambon_dokoro",
+  "slug": "n2-sambon-dokoro",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "16 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:dokoro-dewa-nai"
+  ],
+  "linked_course_slug": "dokoro-dewa-nai",
+  "linked_courses": [
+    "dokoro-dewa-nai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-dokoro.webp",
+  "titles": {
+    "en": "N2 Core: 〜どころではない (Far From / No Time For)",
+    "zh-Hans": "N2 核心：「〜どころではない」精讲与中级语感",
+    "zh-Hant": "N2 核心：「〜どころではない」精讲与中级语感",
+    "ja": "N2文法：「〜どころではない」を完全解説"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "3SkRcWkztKA",
+      "video_title": "「どころではない」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=3SkRcWkztKA",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "yLz5qHlYJNE",
+      "video_title": "【N2】QUARTET Lesson 7 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=yLz5qHlYJNE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "dokoro-dewa-nai",
+        "level": "N2",
+        "title_ja": "〜どころではない",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb 辞书形 / ている"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun"
+          },
+          {
+            "kind": "mark",
+            "text": "どころではない"
+          }
+        ],
+        "meaning_en": "Far from ~ / No time or room for ~ (situation is too intense)",
+        "meaning_ja": "状況が大変すぎて「〜する余裕はまったくない」「〜どころかもっと深刻だ」と強調する表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "締め切り",
+        "reading": "しめきり",
+        "en": "deadline"
+      },
+      {
+        "word": "熱",
+        "reading": "ねつ",
+        "en": "fever"
+      },
+      {
+        "word": "むしろ",
+        "reading": "むしろ",
+        "en": "rather"
+      }
+    ]
+  }
+}

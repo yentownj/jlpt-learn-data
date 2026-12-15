@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Surrounding ~ / Over ~ (debate, dispute, or competition)",
+  "explanation": "Used when multiple parties debate, argue, or compete over a controversial issue, prize, or resource. Noun modifier: 〜をめぐる.",
+  "pitfall": "Used when multiple parties debate, argue, or compete over a controversial issue, prize, or resource. Noun modifier: 〜をめぐる.",
+  "examples": [
+    {
+      "translation": "Residents' opinions are divided over the construction of the new dam."
+    },
+    {
+      "translation": "A fierce battle unfolded over the championship."
+    },
+    {
+      "translation": "Debate surrounding AI regulation is intensifying worldwide."
+    }
+  ]
+}

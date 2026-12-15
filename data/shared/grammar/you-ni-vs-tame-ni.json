@@ -1,0 +1,81 @@
+{
+  "slug": "you-ni-vs-tame-ni",
+  "level": "N4",
+  "category": "confusable",
+  "title_ja": "【辨析】目的「〜ように」vs「〜ために」",
+  "reading_ja": "ように・ために辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "非意志・可能・ない形 + ように"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "verb",
+      "text": "意志动词辞书形 / Nの + ために"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "confusable:you-ni-vs-tame-ni"
+  ],
+  "linked_lecture_slug": "n3-quartet-1",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "you-ni-vs-tame-ni_1",
+      "ruby_html": "<ruby>自分<rt>じぶん</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>くために、<ruby>毎年<rt>まいとし</rt></ruby><ruby>貯金<rt>ちょきん</rt></ruby>しています。",
+      "plain_ja": "自分の店を開くために、毎年貯金しています。",
+      "audio_url": "/api/learn/media/courses/you-ni-vs-tame-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "貯金",
+          "reading": "ちょきん",
+          "en": "savings"
+        }
+      ]
+    },
+    {
+      "id": "you-ni-vs-tame-ni_2",
+      "ruby_html": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>に<ruby>話<rt>はな</rt></ruby>せるように、<ruby>毎日<rt>まいにち</rt></ruby><ruby>音読<rt>おんどく</rt></ruby>しています。",
+      "plain_ja": "日本語が上手に話せるように、毎日音読しています。",
+      "audio_url": "/api/learn/media/courses/you-ni-vs-tame-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "音読",
+          "reading": "おんどく",
+          "en": "reading aloud"
+        }
+      ]
+    },
+    {
+      "id": "you-ni-vs-tame-ni_3",
+      "ruby_html": "<ruby>忘<rt>わす</rt></ruby>れないように、カレンダーに<ruby>書<rt>か</rt></ruby>いておきました。",
+      "plain_ja": "忘れないように、カレンダーに書いておきました。",
+      "audio_url": "/api/learn/media/courses/you-ni-vs-tame-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "カレンダー",
+          "reading": "かれんだー",
+          "en": "calendar"
+        }
+      ]
+    }
+  ]
+}

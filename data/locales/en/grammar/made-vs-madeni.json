@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Continuous 'until' まで vs Deadline 'by' までに",
+  "explanation": "まで marks the continuous end of an ongoing action/state (wait until 5); までに sets a deadline for a one-time completion (submit by 5).",
+  "pitfall": "まで marks the continuous end of an ongoing action/state (wait until 5); までに sets a deadline for a one-time completion (submit by 5).",
+  "examples": [
+    {
+      "translation": "I will wait here continuously until 5 o'clock."
+    },
+    {
+      "translation": "Please submit the documents by 5 o'clock."
+    },
+    {
+      "translation": "This shop stays open until 10 PM."
+    }
+  ]
+}

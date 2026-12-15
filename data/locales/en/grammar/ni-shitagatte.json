@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "As ~ (gradual change) / In accordance with ~ (following rules/instructions)",
+  "explanation": "Dual N2 meaning: (1) formal parallel change like につれて; (2) 'following / obeying' instructions, laws, or rules.",
+  "pitfall": "Dual N2 meaning: (1) formal parallel change like につれて; (2) 'following / obeying' instructions, laws, or rules.",
+  "examples": [
+    {
+      "translation": "Please move slowly in accordance with the staff's instructions."
+    },
+    {
+      "translation": "As the exam day approached, my anxiety grew."
+    },
+    {
+      "translation": "We will conduct the review fairly in accordance with the rules."
+    }
+  ]
+}

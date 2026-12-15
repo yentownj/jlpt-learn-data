@@ -32,6 +32,8 @@
   ],
   "linked_lecture_slug": "n3-deguchi-kotokara",
   "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
     "en",
     "ja"
   ],
@@ -81,5 +83,7 @@
         }
       ]
     }
-  ]
+  ],
+  "category": "grammar",
+  "has_premium_deep_dive": false
 }

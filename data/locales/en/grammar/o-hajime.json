@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Starting with ~ / Including ~ (citing the foremost example)",
+  "explanation": "Cites the single most prominent representative of a group, implying many other similar examples follow.",
+  "pitfall": "Cites the single most prominent representative of a group, implying many other similar examples follow.",
+  "examples": [
+    {
+      "translation": "Starting with Tokyo, trains are extremely convenient in Japan's major cities."
+    },
+    {
+      "translation": "Many teachers, starting with the principal, attended."
+    },
+    {
+      "translation": "Digital devices, starting with smartphones, have transformed daily life."
+    }
+  ]
+}

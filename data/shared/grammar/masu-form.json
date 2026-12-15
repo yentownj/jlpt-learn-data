@@ -25,6 +25,8 @@
   ],
   "linked_lecture_slug": "n5-masu-verbs",
   "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
     "en",
     "ja"
   ],
@@ -84,5 +86,7 @@
         }
       ]
     }
-  ]
+  ],
+  "category": "grammar",
+  "has_premium_deep_dive": false
 }

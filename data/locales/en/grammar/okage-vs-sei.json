@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Positive おかげで vs Negative せいで vs Neutral objective ため（に）",
+  "explanation": "Match the emotion of the outcome: gratitude/good result → おかげで; blame/bad result → せいで; neutral news/factual cause → ため（に）.",
+  "pitfall": "Match the emotion of the outcome: gratitude/good result → おかげで; blame/bad result → せいで; neutral news/factual cause → ため（に）.",
+  "examples": [
+    {
+      "translation": "Thanks to everyone's cooperation, it finished safely."
+    },
+    {
+      "translation": "Because of the traffic jam, I was late for an important appointment."
+    },
+    {
+      "translation": "Due to heavy snow, some trains are suspended."
+    }
+  ]
+}

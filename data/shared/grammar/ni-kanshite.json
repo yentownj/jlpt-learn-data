@@ -1,0 +1,81 @@
+{
+  "slug": "ni-kanshite",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜に関して／〜に関する",
+  "reading_ja": "にかんして",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Noun"
+    },
+    {
+      "kind": "mark",
+      "text": "に関して（は・も）／に関する + Noun"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-kanshite"
+  ],
+  "linked_lecture_slug": "n2-sambon-kanshite",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-kanshite_1",
+      "ruby_html": "この<ruby>事件<rt>じけん</rt></ruby>に<ruby>関<rt>かん</rt></ruby>して、さらに<ruby>詳<rt>くわ</rt></ruby>しい<ruby>調査<rt>ちょうさ</rt></ruby>が<ruby>行<rt>おこな</rt></ruby>われている。",
+      "plain_ja": "この事件に関して、さらに詳しい調査が行われている。",
+      "audio_url": "/api/learn/media/courses/ni-kanshite_1.mp3",
+      "vocab": [
+        {
+          "word": "事件",
+          "reading": "じけん",
+          "en": "incident"
+        },
+        {
+          "word": "調査",
+          "reading": "ちょうさ",
+          "en": "investigation"
+        }
+      ]
+    },
+    {
+      "id": "ni-kanshite_2",
+      "ruby_html": "<ruby>試験<rt>しけん</rt></ruby>に<ruby>関<rt>かん</rt></ruby>する<ruby>質問<rt>しつもん</rt></ruby>は、<ruby>受付<rt>うけつけ</rt></ruby>までお<ruby>願<rt>ねが</rt></ruby>いします。",
+      "plain_ja": "試験に関する質問は、受付までお願いします。",
+      "audio_url": "/api/learn/media/courses/ni-kanshite_2.mp3",
+      "vocab": [
+        {
+          "word": "受付",
+          "reading": "うけつけ",
+          "en": "reception desk"
+        }
+      ]
+    },
+    {
+      "id": "ni-kanshite_3",
+      "ruby_html": "<ruby>新<rt>あたら</rt></ruby>しいサービスに<ruby>関<rt>かん</rt></ruby>しては、ホームページでご<ruby>確認<rt>かくにん</rt></ruby>ください。",
+      "plain_ja": "新しいサービスに関しては、ホームページでご確認ください。",
+      "audio_url": "/api/learn/media/courses/ni-kanshite_3.mp3",
+      "vocab": [
+        {
+          "word": "確認",
+          "reading": "かくにん",
+          "en": "confirmation"
+        }
+      ]
+    }
+  ]
+}

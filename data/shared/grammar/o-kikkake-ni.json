@@ -1,0 +1,77 @@
+{
+  "slug": "o-kikkake-ni",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜をきっかけに（して）",
+  "reading_ja": "をきっかけに",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Event / Experience (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "をきっかけに（して・として）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:o-kikkake-ni"
+  ],
+  "linked_lecture_slug": "n2-sambon-kikkake",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "o-kikkake-ni_1",
+      "ruby_html": "アニメを<ruby>見<rt>み</rt></ruby>たことをきっかけに、<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>勉強<rt>べんきょう</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めた。",
+      "plain_ja": "アニメを見たことをきっかけに、日本語の勉強を始めた。",
+      "audio_url": "/api/learn/media/courses/o-kikkake-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "きっかけ",
+          "reading": "きっかけ",
+          "en": "trigger / opportunity"
+        }
+      ]
+    },
+    {
+      "id": "o-kikkake-ni_2",
+      "ruby_html": "<ruby>病気<rt>びょうき</rt></ruby>をきっかけにして、<ruby>生活習慣<rt>せいかつしゅうかん</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>した。",
+      "plain_ja": "病気をきっかけにして、生活習慣を見直した。",
+      "audio_url": "/api/learn/media/courses/o-kikkake-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "見直す",
+          "reading": "みなおす",
+          "en": "to review / reconsider"
+        }
+      ]
+    },
+    {
+      "id": "o-kikkake-ni_3",
+      "ruby_html": "<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>しをきっかけに、<ruby>家具<rt>かぐ</rt></ruby>をすべて<ruby>新<rt>あたら</rt></ruby>しくした。",
+      "plain_ja": "引っ越しをきっかけに、家具をすべて新しくした。",
+      "audio_url": "/api/learn/media/courses/o-kikkake-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "引っ越し",
+          "reading": "ひっこし",
+          "en": "moving house"
+        }
+      ]
+    }
+  ]
+}

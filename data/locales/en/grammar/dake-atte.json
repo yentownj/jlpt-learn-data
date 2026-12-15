@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "True to being ~ / As expected of ~ (praise matching status or effort)",
+  "explanation": "Expresses admiration that someone's or something's impressive quality lives up to its reputation, price, or hard work.",
+  "pitfall": "Expresses admiration that someone's or something's impressive quality lives up to its reputation, price, or hard work.",
+  "examples": [
+    {
+      "translation": "True to its fame as a renowned restaurant, every single dish is exquisite."
+    },
+    {
+      "translation": "As expected from practicing 3 hours a day, they became very good at piano."
+    },
+    {
+      "translation": "Being from Hokkaido, as expected, they handle the cold very well."
+    }
+  ]
+}

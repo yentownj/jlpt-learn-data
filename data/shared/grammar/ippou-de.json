@@ -1,0 +1,84 @@
+{
+  "slug": "ippou-de",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜一方で（は）（另一方面・对比并存）",
+  "reading_ja": "いっぽうで",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な / Noun + の・である"
+    },
+    {
+      "kind": "mark",
+      "text": "一方で（は）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ippou-de"
+  ],
+  "linked_lecture_slug": "n2-sambon-ippou",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ippou-de_1",
+      "ruby_html": "インターネットは<ruby>便利<rt>べんり</rt></ruby>な<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>個人情報<rt>こじんじょうほう</rt></ruby>の<ruby>流出<rt>りゅうしゅつ</rt></ruby>という<ruby>危険<rt>きけん</rt></ruby>もある。",
+      "plain_ja": "インターネットは便利な一方で、個人情報の流出という危険もある。",
+      "audio_url": "/api/learn/media/courses/ippou-de_1.mp3",
+      "vocab": [
+        {
+          "word": "流出",
+          "reading": "りゅうしゅつ",
+          "en": "leakage"
+        }
+      ]
+    },
+    {
+      "id": "ippou-de_2",
+      "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>大学<rt>だいがく</rt></ruby>で<ruby>教<rt>おし</rt></ruby>える<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>小説<rt>しょうせつ</rt></ruby>も<ruby>書<rt>か</rt></ruby>いている。",
+      "plain_ja": "彼女は大学で教える一方で、小説も書いている。",
+      "audio_url": "/api/learn/media/courses/ippou-de_2.mp3",
+      "vocab": [
+        {
+          "word": "小説",
+          "reading": "しょうせつ",
+          "en": "novel"
+        }
+      ]
+    },
+    {
+      "id": "ippou-de_3",
+      "ruby_html": "<ruby>都市部<rt>としぶ</rt></ruby>に<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まる<ruby>一方<rt>いっぽう</rt></ruby>、<ruby>地方<rt>ちほう</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>減<rt>へ</rt></ruby>っている。",
+      "plain_ja": "都市部に人が集まる一方、地方の人口は減っている。",
+      "audio_url": "/api/learn/media/courses/ippou-de_3.mp3",
+      "vocab": [
+        {
+          "word": "都市部",
+          "reading": "としぶ",
+          "en": "urban areas"
+        }
+      ]
+    }
+  ]
+}

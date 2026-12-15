@@ -1,0 +1,76 @@
+{
+  "slug": "nuku",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜ぬく（坚持到底完成）",
+  "reading_ja": "ぬく",
+  "freq_stars": 4,
+  "registers": [
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます形词干"
+    },
+    {
+      "kind": "mark",
+      "text": "ぬく（抜く）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:nuku"
+  ],
+  "linked_lecture_slug": "n2-quartet-11",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "nuku_1",
+      "ruby_html": "<ruby>苦<rt>くる</rt></ruby>しくても、42キロのマラソンを<ruby>最後<rt>さいご</rt></ruby>まで<ruby>走<rt>はし</rt></ruby>り<ruby>抜<rt>ぬ</rt></ruby>いた。",
+      "plain_ja": "苦しくても、42キロのマラソンを最後まで走り抜いた。",
+      "audio_url": "/api/learn/media/courses/nuku_1.mp3",
+      "vocab": [
+        {
+          "word": "苦しい",
+          "reading": "くるしい",
+          "en": "painful / tough"
+        }
+      ]
+    },
+    {
+      "id": "nuku_2",
+      "ruby_html": "<ruby>何日<rt>なんにち</rt></ruby>も<ruby>考<rt>かんが</rt></ruby>え<ruby>抜<rt>ぬ</rt></ruby>いた<ruby>結果<rt>けっか</rt></ruby>、<ruby>転職<rt>てんしょく</rt></ruby>を<ruby>決意<rt>けつい</rt></ruby>した。",
+      "plain_ja": "何日も考え抜いた結果、転職を決意した。",
+      "audio_url": "/api/learn/media/courses/nuku_2.mp3",
+      "vocab": [
+        {
+          "word": "転職",
+          "reading": "てんしょく",
+          "en": "career change"
+        }
+      ]
+    },
+    {
+      "id": "nuku_3",
+      "ruby_html": "どんなに<ruby>大変<rt>たいへん</rt></ruby>でも、<ruby>自分<rt>じぶん</rt></ruby>で<ruby>決<rt>き</rt></ruby>めたことはやり<ruby>抜<rt>ぬ</rt></ruby>きたい。",
+      "plain_ja": "どんなに大変でも、自分で決めたことはやり抜きたい。",
+      "audio_url": "/api/learn/media/courses/nuku_3.mp3",
+      "vocab": [
+        {
+          "word": "決める",
+          "reading": "きめる",
+          "en": "to decide"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Goal/State purpose 〜ように vs Volitional purpose 〜ために",
+  "explanation": "Use ために with controllable volitional verbs and matching subjects (車を買うために貯金する). Use ように with non-volitional verbs, potential forms, ない-forms, or different subjects (日本語が話せるように勉強する).",
+  "pitfall": "Use ために with controllable volitional verbs and matching subjects (車を買うために貯金する). Use ように with non-volitional verbs, potential forms, ない-forms, or different subjects (日本語が話せるように勉強する).",
+  "examples": [
+    {
+      "translation": "I save money every year in order to open my own shop."
+    },
+    {
+      "translation": "I read aloud every day so that I can speak Japanese well."
+    },
+    {
+      "translation": "I wrote it on the calendar so I wouldn't forget."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "mono-no",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜ものの（虽然……但是……・书面逆接）",
+  "reading_ja": "ものの",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な / Noun + である"
+    },
+    {
+      "kind": "mark",
+      "text": "ものの"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:mono-no"
+  ],
+  "linked_lecture_slug": "n2-sambon-mono",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "mono-no_1",
+      "ruby_html": "<ruby>高<rt>たか</rt></ruby>い<ruby>カメラ<rt>かめら</rt></ruby>を<ruby>買<rt>か</rt></ruby>ったものの、ほとんど<ruby>使<rt>つか</rt></ruby>っていない。",
+      "plain_ja": "高いカメラを買ったものの、ほとんど使っていない。",
+      "audio_url": "/api/learn/media/courses/mono-no_1.mp3",
+      "vocab": [
+        {
+          "word": "ほとんど",
+          "reading": "ほとんど",
+          "en": "hardly / almost"
+        }
+      ]
+    },
+    {
+      "id": "mono-no_2",
+      "ruby_html": "<ruby>春<rt>はる</rt></ruby>になったとはいうものの、まだ<ruby>朝晩<rt>あさばん</rt></ruby>は<ruby>冷<rt>ひ</rt></ruby>え<ruby>込<rt>こ</rt></ruby>む。",
+      "plain_ja": "春になったとはいうものの、まだ朝晩は冷え込む。",
+      "audio_url": "/api/learn/media/courses/mono-no_2.mp3",
+      "vocab": [
+        {
+          "word": "冷え込む",
+          "reading": "ひえこむ",
+          "en": "to get chilly"
+        }
+      ]
+    },
+    {
+      "id": "mono-no_3",
+      "ruby_html": "<ruby>説明<rt>せつめい</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いたものの、まだよく<ruby>理解<rt>りかい</rt></ruby>できていない。",
+      "plain_ja": "説明を聞いたものの、まだよく理解できていない。",
+      "audio_url": "/api/learn/media/courses/mono-no_3.mp3",
+      "vocab": [
+        {
+          "word": "理解",
+          "reading": "りかい",
+          "en": "understanding"
+        }
+      ]
+    }
+  ]
+}

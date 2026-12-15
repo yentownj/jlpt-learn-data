@@ -1,0 +1,81 @@
+{
+  "slug": "wa-vs-ga",
+  "level": "N5",
+  "category": "confusable",
+  "title_ja": "【辨析】「は」vs「が」核心区别",
+  "reading_ja": "はとが",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "A は（旧信息・话题・对比）"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "particle",
+      "text": "A が（新信息・焦点・描写）"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "confusable:wa-vs-ga"
+  ],
+  "linked_lecture_slug": "n5-wa-desu-basics",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "wa-vs-ga_1",
+      "ruby_html": "<ruby>誰<rt>だれ</rt></ruby>が<ruby>来<rt>き</rt></ruby>ましたか。——<ruby>田中<rt>たなか</rt></ruby>さんが<ruby>来<rt>き</rt></ruby>ました。",
+      "plain_ja": "誰が来ましたか。——田中さんが来ました。",
+      "audio_url": "/api/learn/media/courses/wa-vs-ga_1.mp3",
+      "vocab": [
+        {
+          "word": "誰",
+          "reading": "だれ",
+          "en": "who"
+        }
+      ]
+    },
+    {
+      "id": "wa-vs-ga_2",
+      "ruby_html": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>東京<rt>とうきょう</rt></ruby><ruby>出身<rt>しゅっしん</rt></ruby>です。",
+      "plain_ja": "田中さんは東京出身です。",
+      "audio_url": "/api/learn/media/courses/wa-vs-ga_2.mp3",
+      "vocab": [
+        {
+          "word": "出身",
+          "reading": "しゅっしん",
+          "en": "from / origin"
+        }
+      ]
+    },
+    {
+      "id": "wa-vs-ga_3",
+      "ruby_html": "コーヒーは<ruby>飲<rt>の</rt></ruby>みますが、お<ruby>酒<rt>さけ</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みません。",
+      "plain_ja": "コーヒーは飲みますが、お酒は飲みません。",
+      "audio_url": "/api/learn/media/courses/wa-vs-ga_3.mp3",
+      "vocab": [
+        {
+          "word": "お酒",
+          "reading": "おさけ",
+          "en": "alcohol"
+        }
+      ]
+    }
+  ]
+}

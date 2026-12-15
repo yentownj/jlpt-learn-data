@@ -1,0 +1,81 @@
+{
+  "slug": "yasui-vs-gachi",
+  "level": "N3",
+  "category": "confusable",
+  "title_ja": "【辨析】「〜やすい」vs「〜がち」",
+  "reading_ja": "やすい・がち辨析",
+  "freq_stars": 4,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Vます + やすい（中性容易・属性）"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "verb",
+      "text": "Vます / N + がち（消极频繁倾向）"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "confusable:yasui-vs-gachi"
+  ],
+  "linked_lecture_slug": "n3-deguchi-gachi",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "yasui-vs-gachi_1",
+      "ruby_html": "この<ruby>教科書<rt>きょうかしょ</rt></ruby>は<ruby>説明<rt>せつめい</rt></ruby>がとても<ruby>分<rt>わ</rt></ruby>かりやすい。",
+      "plain_ja": "この教科書は説明がとても分かりやすい。",
+      "audio_url": "/api/learn/media/courses/yasui-vs-gachi_1.mp3",
+      "vocab": [
+        {
+          "word": "教科書",
+          "reading": "きょうかしょ",
+          "en": "textbook"
+        }
+      ]
+    },
+    {
+      "id": "yasui-vs-gachi_2",
+      "ruby_html": "<ruby>一人暮<rt>ひとりぐ</rt></ruby>らしをすると、<ruby>野菜<rt>やさい</rt></ruby>が<ruby>不足<rt>ふそく</rt></ruby>しがちになる。",
+      "plain_ja": "一人暮らしをすると、野菜が不足しがちになる。",
+      "audio_url": "/api/learn/media/courses/yasui-vs-gachi_2.mp3",
+      "vocab": [
+        {
+          "word": "不足",
+          "reading": "ふそく",
+          "en": "shortage / lack"
+        }
+      ]
+    },
+    {
+      "id": "yasui-vs-gachi_3",
+      "ruby_html": "<ruby>冬<rt>ふゆ</rt></ruby>は<ruby>空気<rt>くうき</rt></ruby>が<ruby>乾燥<rt>かんそう</rt></ruby>して<ruby>風邪<rt>かぜ</rt></ruby>をひきやすい。",
+      "plain_ja": "冬は空気が乾燥して風邪をひきやすい。",
+      "audio_url": "/api/learn/media/courses/yasui-vs-gachi_3.mp3",
+      "vocab": [
+        {
+          "word": "乾燥",
+          "reading": "かんそう",
+          "en": "dryness"
+        }
+      ]
+    }
+  ]
+}

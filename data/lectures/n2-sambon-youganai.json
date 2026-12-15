@@ -1,0 +1,82 @@
+{
+  "lecture_id": "lec_n2_sambon_youganai",
+  "slug": "n2-sambon-youganai",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "14 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:you-ga-nai"
+  ],
+  "linked_course_slug": "you-ga-nai",
+  "linked_courses": [
+    "you-ga-nai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-youganai.webp",
+  "titles": {
+    "en": "N2 Impossibility: 〜ようがない (No Way to Do ~)",
+    "zh-Hans": "N2 不可能表达：「〜ようがない」接续与真题用法",
+    "zh-Hant": "N2 不可能表达：「〜ようがない」接续与真题用法",
+    "ja": "N2文法：「〜ようがない」完全マスター"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "Pnj3nGTebM0",
+      "video_title": "「ようがない」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=Pnj3nGTebM0",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "CO1vWkGGnkk",
+      "video_title": "【N2】QUARTET Lesson 9 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=CO1vWkGGnkk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "you-ga-nai",
+        "level": "N2",
+        "title_ja": "〜ようがない（方法がなく不可能）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます形词干"
+          },
+          {
+            "kind": "mark",
+            "text": "ようがない／ようもない"
+          }
+        ],
+        "meaning_en": "There is no way to ~ / Impossible to ~ (no method exists)",
+        "meaning_ja": "「〜する方法がまったくないので、どうしようもない」という強い不可能を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "住所",
+        "reading": "じゅうしょ",
+        "en": "address"
+      },
+      {
+        "word": "直す",
+        "reading": "なおす",
+        "en": "to repair"
+      },
+      {
+        "word": "感動",
+        "reading": "かんどう",
+        "en": "deeply moved"
+      }
+    ]
+  }
+}

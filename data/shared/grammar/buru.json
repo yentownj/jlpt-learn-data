@@ -1,0 +1,84 @@
+{
+  "slug": "buru",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜ぶる（装作……的样子）",
+  "reading_ja": "ぶる",
+  "freq_stars": 4,
+  "registers": [
+    "Spoken",
+    "Casual"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Noun (大人・先輩・金持ち)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "adj",
+      "text": "い-adj(去い) / な-adj词干"
+    },
+    {
+      "kind": "mark",
+      "text": "ぶる（一类动词）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:buru"
+  ],
+  "linked_lecture_slug": "n2-sambon-buru",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "buru_1",
+      "ruby_html": "まだ<ruby>入社<rt>にゅうしゃ</rt></ruby>2<ruby>年目<rt>ねんめ</rt></ruby>なのに、<ruby>先輩<rt>せんぱい</rt></ruby>ぶっていてちょっと<ruby>困<rt>こま</rt></ruby>る。",
+      "plain_ja": "まだ入社2年目なのに、先輩ぶっていてちょっと困る。",
+      "audio_url": "/api/learn/media/courses/buru_1.mp3",
+      "vocab": [
+        {
+          "word": "先輩",
+          "reading": "せんぱい",
+          "en": "senior"
+        }
+      ]
+    },
+    {
+      "id": "buru_2",
+      "ruby_html": "そんなに<ruby>上品<rt>じょうひん</rt></ruby>ぶらなくてもいいのに。",
+      "plain_ja": "そんなに上品ぶらなくてもいいのに。",
+      "audio_url": "/api/learn/media/courses/buru_2.mp3",
+      "vocab": [
+        {
+          "word": "上品",
+          "reading": "じょうひん",
+          "en": "elegant / refined"
+        }
+      ]
+    },
+    {
+      "id": "buru_3",
+      "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>はいつも<ruby>知<rt>し</rt></ruby>ったかぶりをするから、みんなに<ruby>嫌<rt>きら</rt></ruby>われている。",
+      "plain_ja": "彼はいつも知ったかぶりをするから、みんなに嫌われている。",
+      "audio_url": "/api/learn/media/courses/buru_3.mp3",
+      "vocab": [
+        {
+          "word": "知ったかぶり",
+          "reading": "しったかぶり",
+          "en": "acting like a know-it-all"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "dake-ni",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜だけに（正因为……所以更加……）",
+  "reading_ja": "だけに",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun / な-adj + な"
+    },
+    {
+      "kind": "mark",
+      "text": "だけに"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:dake-ni"
+  ],
+  "linked_lecture_slug": "n2-sambon-dake",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "dake-ni_1",
+      "ruby_html": "<ruby>大<rt>おお</rt></ruby>きな<ruby>期待<rt>きたい</rt></ruby>をしていただけに、<ruby>失敗<rt>しっぱい</rt></ruby>したときのショックは<ruby>大<rt>おお</rt></ruby>きかった。",
+      "plain_ja": "大きな期待をしていただけに、失敗したときのショックは大きかった。",
+      "audio_url": "/api/learn/media/courses/dake-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "期待",
+          "reading": "きたい",
+          "en": "expectation"
+        }
+      ]
+    },
+    {
+      "id": "dake-ni_2",
+      "ruby_html": "<ruby>駅前<rt>えきまえ</rt></ruby>の<ruby>好立地<rt>こうりっち</rt></ruby>だけに、<ruby>家賃<rt>やちん</rt></ruby>もかなり<ruby>高<rt>たか</rt></ruby>い。",
+      "plain_ja": "駅前の好立地だけに、家賃もかなり高い。",
+      "audio_url": "/api/learn/media/courses/dake-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "家賃",
+          "reading": "やちん",
+          "en": "rent"
+        }
+      ]
+    },
+    {
+      "id": "dake-ni_3",
+      "ruby_html": "<ruby>苦労<rt>くろう</rt></ruby>しただけに、<ruby>完成<rt>かんせい</rt></ruby>したときの<ruby>喜<rt>よろこ</rt></ruby>びはひとしおだ。",
+      "plain_ja": "苦労しただけに、完成したときの喜びはひとしおだ。",
+      "audio_url": "/api/learn/media/courses/dake-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "苦労",
+          "reading": "くろう",
+          "en": "hardship"
+        }
+      ]
+    }
+  ]
+}

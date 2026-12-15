@@ -1,0 +1,80 @@
+{
+  "slug": "tsurete-shitagatte-tomonatte",
+  "level": "N2",
+  "category": "confusable",
+  "title_ja": "【辨析】三大“随着”：「につれて」vs「にしたがって」vs「にともなって」",
+  "reading_ja": "随着三兄弟辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "につれて（自然单向渐变）"
+    },
+    {
+      "kind": "particle",
+      "text": "にしたがって（渐变・遵照）"
+    },
+    {
+      "kind": "particle",
+      "text": "にともなって（重大伴随・可修饰N）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "confusable:tsurete-shitagatte-tomonatte"
+  ],
+  "linked_lecture_slug": "n2-quartet-8",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "tsurete-shitagatte-tomonatte_1",
+      "ruby_html": "<ruby>秋<rt>あき</rt></ruby>が<ruby>深<rt>ふか</rt></ruby>まるにつれて、<ruby>山<rt>やま</rt></ruby>の<ruby>木々<rt>きぎ</rt></ruby>が<ruby>赤<rt>あか</rt></ruby>く<ruby>染<rt>そ</rt></ruby>まってきた。",
+      "plain_ja": "秋が深まるにつれて、山の木々が赤く染まってきた。",
+      "audio_url": "/api/learn/media/courses/tsurete-shitagatte-tomonatte_1.mp3",
+      "vocab": [
+        {
+          "word": "深まる",
+          "reading": "ふかまる",
+          "en": "to deepen"
+        }
+      ]
+    },
+    {
+      "id": "tsurete-shitagatte-tomonatte_2",
+      "ruby_html": "<ruby>マニュアル<rt>まにゅある</rt></ruby>に<ruby>従<rt>したが</rt></ruby>って、<ruby>正確<rt>せいかく</rt></ruby>に<ruby>作業<rt>さぎょう</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めてください。",
+      "plain_ja": "マニュアルに従って、正確に作業を進めてください。",
+      "audio_url": "/api/learn/media/courses/tsurete-shitagatte-tomonatte_2.mp3",
+      "vocab": [
+        {
+          "word": "正確",
+          "reading": "せいかく",
+          "en": "accurate"
+        }
+      ]
+    },
+    {
+      "id": "tsurete-shitagatte-tomonatte_3",
+      "ruby_html": "<ruby>店舗<rt>てんぽ</rt></ruby>の<ruby>改装<rt>かいそう</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>う<ruby>臨時休業<rt>りんじきゅうぎょう</rt></ruby>のお<ruby>知<rt>し</rt></ruby>らせ。",
+      "plain_ja": "店舗の改装に伴う臨時休業のお知らせ。",
+      "audio_url": "/api/learn/media/courses/tsurete-shitagatte-tomonatte_3.mp3",
+      "vocab": [
+        {
+          "word": "改装",
+          "reading": "かいそう",
+          "en": "renovation"
+        }
+      ]
+    }
+  ]
+}

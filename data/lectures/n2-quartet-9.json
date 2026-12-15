@@ -1,0 +1,167 @@
+{
+  "lecture_id": "lec_n2_quartet_9",
+  "slug": "n2-quartet-9",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "26 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:bakari-ni",
+    "grammar:kara-to-itte",
+    "grammar:ni-suginai"
+  ],
+  "linked_course_slug": "bakari-ni",
+  "linked_courses": [
+    "bakari-ni",
+    "kara-to-itte",
+    "ni-suginai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-quartet-9.webp",
+  "titles": {
+    "en": "N2 Systematic Lesson 9: 〜ばかりに, 〜からといって & 〜にすぎない",
+    "zh-Hans": "N2 系统文法（九）：〜ばかりに・〜からといって・〜にすぎない",
+    "zh-Hant": "N2 系统文法（九）：〜ばかりに・〜からといって・〜にすぎない",
+    "ja": "N2系統文法9：〜ばかりに・〜からといって・〜にすぎない"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "CO1vWkGGnkk",
+      "video_title": "【N2】QUARTET Lesson 9 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=CO1vWkGGnkk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "guX2odxwBXk",
+      "video_title": "「だけ」2【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=guX2odxwBXk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "bakari-ni",
+        "level": "N2",
+        "title_ja": "〜ばかりに（正因为这唯一原因导致坏结果）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な / Noun + である"
+          },
+          {
+            "kind": "mark",
+            "text": "ばかりに"
+          }
+        ],
+        "meaning_en": "Simply because ~ / Just because ~ (leading to a regrettable outcome)",
+        "meaning_ja": "「たったそれだけの理由のせいで、取り返しのつかない悪い結果になってしまった」という強い後悔を表します。"
+      },
+      {
+        "slug": "kara-to-itte",
+        "level": "N2",
+        "title_ja": "〜からといって（〜わけではない）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Sentence Plain Form (〜だ / V / Adj)"
+          },
+          {
+            "kind": "mark",
+            "text": "からといって 〜ない"
+          }
+        ],
+        "meaning_en": "Just because ~, it does not mean that ~ (rejecting hasty generalization)",
+        "meaning_ja": "「〜という理由があっても、だからといって〜だとは言えない」と、安易な結論を否定する表現です。"
+      },
+      {
+        "slug": "ni-suginai",
+        "level": "N2",
+        "title_ja": "〜にすぎない（只不过是……罢了）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Noun"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain) + にすぎない"
+          }
+        ],
+        "meaning_en": "Nothing more than ~ / Merely ~ (downplaying significance)",
+        "meaning_ja": "「たいしたことはなく、ただ〜だけだ」と程度を低く見積もったり謙遜したりする書き言葉です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "余計",
+        "reading": "よけい",
+        "en": "unnecessary"
+      },
+      {
+        "word": "傷つける",
+        "reading": "きずつける",
+        "en": "to hurt"
+      },
+      {
+        "word": "終電",
+        "reading": "しゅうでん",
+        "en": "last train"
+      },
+      {
+        "word": "怠る",
+        "reading": "おこたる",
+        "en": "to neglect"
+      },
+      {
+        "word": "幸せ",
+        "reading": "しあわせ",
+        "en": "happiness"
+      },
+      {
+        "word": "安い",
+        "reading": "やすい",
+        "en": "cheap"
+      },
+      {
+        "word": "失敗",
+        "reading": "しっぱい",
+        "en": "failure"
+      },
+      {
+        "word": "意見",
+        "reading": "いけん",
+        "en": "opinion"
+      },
+      {
+        "word": "わずか",
+        "reading": "わずか",
+        "en": "merely / only"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "en": "job / work"
+      }
+    ]
+  }
+}

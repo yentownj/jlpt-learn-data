@@ -25,12 +25,12 @@
     "en": {
       "platform": "youtube",
       "video_id": "whHaSkKf-jU",
-      "video_title": "【N5】Genki 1 Lesson 6 Japanese Grammar Made Clear | The て Form and more",
+      "video_title": "N5必須：て形・〜てください・〜てもいい",
       "author_name": "ToKini Andy",
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=whHaSkKf-jU",
-      "status": "active",
-      "last_checked_at": "2026-12-15T11:41:07Z"
+      "status": "disabled",
+      "last_checked_at": "2026-12-15T14:37:15Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -40,7 +40,7 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=VgIfyGDJSrE",
       "status": "active",
-      "last_checked_at": "2026-12-15T11:41:07Z"
+      "last_checked_at": "2026-12-15T14:37:15Z"
     }
   },
   "companion": {

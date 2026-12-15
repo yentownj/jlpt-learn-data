@@ -1,0 +1,177 @@
+{
+  "lecture_id": "lec_n2_quartet_10",
+  "slug": "n2-quartet-10",
+  "level": "N2",
+  "category": "sprint",
+  "duration": "30 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:zaru-o-enai",
+    "grammar:wake-ga-nai",
+    "grammar:tsutsu-aru"
+  ],
+  "linked_course_slug": "zaru-o-enai",
+  "linked_courses": [
+    "zaru-o-enai",
+    "wake-ga-nai",
+    "tsutsu-aru"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-quartet-10.webp",
+  "titles": {
+    "en": "N2 Sprint Review: 〜ざるを得ない, 〜わけがない & N2 Mock Drill",
+    "zh-Hans": "N2 考前冲刺：〜ざるを得ない・〜つつある 与 10 题精讲",
+    "zh-Hant": "N2 考前冲刺：〜ざるを得ない・〜つつある 与 10 题精讲",
+    "ja": "N2直前対策：〜ざるを得ない・語彙文法10問"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "dY8QJVLts0A",
+      "video_title": "【JLPT N2】 語彙・文法の問題10問！2026.12.02配信",
+      "author_name": "日本語の森",
+      "author_url": "https://www.youtube.com/@nihongonomori2013",
+      "original_url": "https://www.youtube.com/watch?v=dY8QJVLts0A",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "NNH6zXcwHz4",
+      "video_title": "【N2】QUARTET Lesson 10 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=NNH6zXcwHz4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "zaru-o-enai",
+        "level": "N2",
+        "title_ja": "〜ざるを得ない（不得不……）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ない形词干 + ざるを得ない"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "する → せざるを得ない"
+          }
+        ],
+        "meaning_en": "Cannot help but ~ / Forced to ~ (no alternative due to circumstances)",
+        "meaning_ja": "本心ではやりたくないが、状況から考えて「そうするしかない」というやむを得ない選択を表します。"
+      },
+      {
+        "slug": "wake-ga-nai",
+        "level": "N2",
+        "title_ja": "〜わけがない（绝不可能……）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な / Noun + の"
+          },
+          {
+            "kind": "mark",
+            "text": "わけがない"
+          }
+        ],
+        "meaning_en": "There is no way that ~ / Cannot possibly be ~",
+        "meaning_ja": "常識や根拠から考えて「絶対に〜なはずがない・ありえない」と強く否定する表現です。"
+      },
+      {
+        "slug": "tsutsu-aru",
+        "level": "N2",
+        "title_ja": "〜つつある（正在逐渐变化中）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Change Verb ます形词干"
+          },
+          {
+            "kind": "mark",
+            "text": "つつある"
+          }
+        ],
+        "meaning_en": "In the process of -ing / Gradually changing (formal progressive)",
+        "meaning_ja": "「だんだん〜する方向へ変化している途中だ」と客観的に述べる書き言葉です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "接近",
+        "reading": "せっきん",
+        "en": "approaching"
+      },
+      {
+        "word": "中止",
+        "reading": "ちゅうし",
+        "en": "cancellation"
+      },
+      {
+        "word": "予算",
+        "reading": "よさん",
+        "en": "budget"
+      },
+      {
+        "word": "証拠",
+        "reading": "しょうこ",
+        "en": "evidence"
+      },
+      {
+        "word": "認める",
+        "reading": "みとめる",
+        "en": "to admit"
+      },
+      {
+        "word": "真面目",
+        "reading": "まじめ",
+        "en": "earnest / serious"
+      },
+      {
+        "word": "嘘",
+        "reading": "うそ",
+        "en": "lie"
+      },
+      {
+        "word": "覚える",
+        "reading": "おぼえる",
+        "en": "to memorize"
+      },
+      {
+        "word": "本物",
+        "reading": "ほんもの",
+        "en": "genuine article"
+      },
+      {
+        "word": "景気",
+        "reading": "けいき",
+        "en": "economic climate"
+      },
+      {
+        "word": "回復",
+        "reading": "かいふく",
+        "en": "recovery"
+      },
+      {
+        "word": "働き方",
+        "reading": "はたらきかた",
+        "en": "way of working"
+      }
+    ]
+  }
+}

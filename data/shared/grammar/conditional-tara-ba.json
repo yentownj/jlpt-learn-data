@@ -29,6 +29,8 @@
   ],
   "linked_lecture_slug": "n4-conditionals",
   "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
     "en",
     "ja"
   ],
@@ -78,5 +80,7 @@
         }
       ]
     }
-  ]
+  ],
+  "category": "grammar",
+  "has_premium_deep_dive": false
 }

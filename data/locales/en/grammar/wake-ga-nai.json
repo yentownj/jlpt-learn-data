@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "There is no way that ~ / Cannot possibly be ~",
+  "explanation": "Strongly denies a possibility based on common sense or known facts ('There's no way he could forget!').",
+  "pitfall": "Strongly denies a possibility based on common sense or known facts ('There's no way he could forget!').",
+  "examples": [
+    {
+      "translation": "Someone as earnest as him could never tell such a lie."
+    },
+    {
+      "translation": "There's no way anyone can memorize 500 words in a single day."
+    },
+    {
+      "translation": "Since it's this cheap, there's no way it's genuine."
+    }
+  ]
+}

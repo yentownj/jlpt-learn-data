@@ -1,0 +1,86 @@
+{
+  "lecture_id": "lec_n2_sambon_shidai",
+  "slug": "n2-sambon-shidai",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "15 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:shidai"
+  ],
+  "linked_course_slug": "shidai",
+  "linked_courses": [
+    "shidai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-shidai.webp",
+  "titles": {
+    "en": "N2 Business Essential: 〜次第 (As Soon As / Depends On)",
+    "zh-Hans": "N2 职场必考：「〜次第」两种核心用法精讲",
+    "zh-Hant": "N2 职场必考：「〜次第」两种核心用法精讲",
+    "ja": "N2文法：「〜次第」ビジネスと日常の使い分け"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "vX_rnBSXKd8",
+      "video_title": "N2文法：「〜次第」ビジネスと日常の使い分け",
+      "author_name": "三本塾 Sambon Juku",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=vX_rnBSXKd8",
+      "status": "disabled",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "vwju2Kxmxrg",
+      "video_title": "【N2】QUARTET Lesson 8 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=vwju2Kxmxrg",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "shidai",
+        "level": "N2",
+        "title_ja": "〜次第（一……就立即…… / 全凭……决定）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます形词干 + 次第（一……就）"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun + 次第だ（取决于）"
+          }
+        ],
+        "meaning_en": "As soon as ~ (V-stem + 次第) / Depends on ~ (N + 次第だ)",
+        "meaning_ja": "①「動詞ます形＋次第」で「〜したらすぐ（今後の予定）」、②「名詞＋次第だ」で「〜によって決まる」を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "連絡",
+        "reading": "れんらく",
+        "en": "contact"
+      },
+      {
+        "word": "準備",
+        "reading": "じゅんび",
+        "en": "preparation"
+      },
+      {
+        "word": "努力",
+        "reading": "どりょく",
+        "en": "effort"
+      }
+    ]
+  }
+}

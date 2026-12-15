@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "On the occasion of ~ / At the time of ~ (formal milestone)",
+  "explanation": "A formal written counterpart of とき, used for important ceremonies, departures, applications, or new undertakings.",
+  "pitfall": "A formal written counterpart of とき, used for important ceremonies, departures, applications, or new undertakings.",
+  "examples": [
+    {
+      "translation": "On the occasion of studying abroad, I received help from many people."
+    },
+    {
+      "translation": "When using this service, please read the precautions carefully."
+    },
+    {
+      "translation": "Upon launching the new project, we confirmed our goals."
+    }
+  ]
+}

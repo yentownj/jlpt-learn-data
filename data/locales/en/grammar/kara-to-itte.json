@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Just because ~, it does not mean that ~ (rejecting hasty generalization)",
+  "explanation": "Rejects a hasty conclusion drawn from reason X. Almost always pairs with a negative ending like わけではない or とは限らない.",
+  "pitfall": "Rejects a hasty conclusion drawn from reason X. Almost always pairs with a negative ending like わけではない or とは限らない.",
+  "examples": [
+    {
+      "translation": "Just because you have money doesn't necessarily mean you'll be happy."
+    },
+    {
+      "translation": "Just because something is cheap doesn't mean you should buy what you don't need."
+    },
+    {
+      "translation": "Just because you failed once, there's no need to give up."
+    }
+  ]
+}

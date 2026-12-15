@@ -24,6 +24,8 @@
   ],
   "linked_lecture_slug": "n5-particle-ka-mo",
   "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
     "en",
     "ja"
   ],
@@ -78,5 +80,7 @@
         }
       ]
     }
-  ]
+  ],
+  "category": "grammar",
+  "has_premium_deep_dive": false
 }

@@ -1,0 +1,87 @@
+{
+  "lecture_id": "lec_n2_sambon_kanshite",
+  "slug": "n2-sambon-kanshite",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "14 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-kanshite"
+  ],
+  "linked_course_slug": "ni-kanshite",
+  "linked_courses": [
+    "ni-kanshite"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-kanshite.webp",
+  "titles": {
+    "en": "N2 Formal Written: 〜に関して / 〜に関する",
+    "zh-Hans": "N2 书面介词：「〜に関して／に関する」精讲",
+    "zh-Hant": "N2 书面介词：「〜に関して／に関する」精讲",
+    "ja": "N2文法：「〜に関して・〜に関する」"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "g-bmS5tkfj0",
+      "video_title": "「関して」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=g-bmS5tkfj0",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "GcjzwgDwKqU",
+      "video_title": "【N2】QUARTET Lesson 9 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=GcjzwgDwKqU",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ni-kanshite",
+        "level": "N2",
+        "title_ja": "〜に関して／〜に関する",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Noun"
+          },
+          {
+            "kind": "mark",
+            "text": "に関して（は・も）／に関する + Noun"
+          }
+        ],
+        "meaning_en": "Regarding ~ / Concerning ~ (formal equivalent of について)",
+        "meaning_ja": "「〜について」の硬い書き言葉・ビジネス表現です。名詞の前では「〜に関する」になります。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "事件",
+        "reading": "じけん",
+        "en": "incident"
+      },
+      {
+        "word": "調査",
+        "reading": "ちょうさ",
+        "en": "investigation"
+      },
+      {
+        "word": "受付",
+        "reading": "うけつけ",
+        "en": "reception desk"
+      },
+      {
+        "word": "確認",
+        "reading": "かくにん",
+        "en": "confirmation"
+      }
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Act like ~ / Put on airs of being ~ (critical nuance)",
+  "explanation": "Attaches to nouns/adjective stems (Group 1 verb) to criticize someone for putting on airs or pretending to be superior.",
+  "pitfall": "Attaches to nouns/adjective stems (Group 1 verb) to criticize someone for putting on airs or pretending to be superior.",
+  "examples": [
+    {
+      "translation": "They're only in their second year at the company, yet they act all high and mighty like a senior."
+    },
+    {
+      "translation": "You really don't need to put on such refined airs."
+    },
+    {
+      "translation": "Everyone dislikes him because he always acts like a know-it-all."
+    }
+  ]
+}

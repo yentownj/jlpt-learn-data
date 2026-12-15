@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Comparing the 3 'As ~' Patterns: につれて, にしたがって, にともなって",
+  "explanation": "につれて = natural gradual change; にしたがって = formal change + 'following rules'; にともなって = major linked impact + the ONLY one that modifies nouns via に伴う + N.",
+  "pitfall": "につれて = natural gradual change; にしたがって = formal change + 'following rules'; にともなって = major linked impact + the ONLY one that modifies nouns via に伴う + N.",
+  "examples": [
+    {
+      "translation": "As autumn deepens, the mountain trees gradually turn crimson."
+    },
+    {
+      "translation": "Please proceed accurately in accordance with the manual."
+    },
+    {
+      "translation": "Notice of temporary closure accompanying store renovation."
+    }
+  ]
+}

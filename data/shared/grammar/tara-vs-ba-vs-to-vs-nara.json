@@ -1,0 +1,85 @@
+{
+  "slug": "tara-vs-ba-vs-to-vs-nara",
+  "level": "N4",
+  "category": "confusable",
+  "title_ja": "【辨析】四大条件句「と・ば・たら・なら」终极对照",
+  "reading_ja": "条件形四大辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "と（必然规律）"
+    },
+    {
+      "kind": "particle",
+      "text": "ば（一般条件）"
+    },
+    {
+      "kind": "particle",
+      "text": "たら（万能・先后）"
+    },
+    {
+      "kind": "particle",
+      "text": "なら（承接话题）"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "confusable:tara-vs-ba-vs-to-vs-nara"
+  ],
+  "linked_lecture_slug": "n4-conditionals",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "tara-vs-ba-vs-to-vs-nara_1",
+      "ruby_html": "このボタンを<ruby>押<rt>お</rt></ruby>すと、お<ruby>釣<rt>つ</rt></ruby>りが<ruby>出<rt>で</rt></ruby>ます。",
+      "plain_ja": "このボタンを押すと、お釣りが出ます。",
+      "audio_url": "/api/learn/media/courses/tara-vs-ba-vs-to-vs-nara_1.mp3",
+      "vocab": [
+        {
+          "word": "お釣り",
+          "reading": "おつり",
+          "en": "change (money)"
+        }
+      ]
+    },
+    {
+      "id": "tara-vs-ba-vs-to-vs-nara_2",
+      "ruby_html": "<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたら、すぐ<ruby>連絡<rt>れんらく</rt></ruby>してね。",
+      "plain_ja": "家に着いたら、すぐ連絡してね。",
+      "audio_url": "/api/learn/media/courses/tara-vs-ba-vs-to-vs-nara_2.mp3",
+      "vocab": [
+        {
+          "word": "着く",
+          "reading": "つく",
+          "en": "to arrive"
+        }
+      ]
+    },
+    {
+      "id": "tara-vs-ba-vs-to-vs-nara_3",
+      "ruby_html": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>くなら、<ruby>京都<rt>きょうと</rt></ruby>がおすすめですよ。",
+      "plain_ja": "日本へ行くなら、京都がおすすめですよ。",
+      "audio_url": "/api/learn/media/courses/tara-vs-ba-vs-to-vs-nara_3.mp3",
+      "vocab": [
+        {
+          "word": "おすすめ",
+          "reading": "おすすめ",
+          "en": "recommendation"
+        }
+      ]
+    }
+  ]
+}

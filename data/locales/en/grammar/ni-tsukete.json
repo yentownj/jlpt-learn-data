@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Whenever one sees/hears ~, one naturally feels ~ / Whether A or B ~",
+  "explanation": "Expresses spontaneous emotions triggered every time you see or hear something (見るにつけ思い出す), or paired contrast (良いにつけ悪いにつけ).",
+  "pitfall": "Expresses spontaneous emotions triggered every time you see or hear something (見るにつけ思い出す), or paired contrast (良いにつけ悪いにつけ).",
+  "examples": [
+    {
+      "translation": "Whenever I look at this photo, I'm reminded of my student days."
+    },
+    {
+      "translation": "My mother worries about me at every little thing."
+    },
+    {
+      "translation": "For better or for worse, the impact of the new system is huge."
+    }
+  ]
+}

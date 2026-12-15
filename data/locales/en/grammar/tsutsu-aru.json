@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "In the process of -ing / Gradually changing (formal progressive)",
+  "explanation": "Formal written counterpart of 〜てきている, used exclusively with verbs of gradual change or trend (recovering, shifting, disappearing).",
+  "pitfall": "Formal written counterpart of 〜てきている, used exclusively with verbs of gradual change or trend (recovering, shifting, disappearing).",
+  "examples": [
+    {
+      "translation": "The economy is gradually in the process of recovering."
+    },
+    {
+      "translation": "The way people work is undergoing major change."
+    },
+    {
+      "translation": "It is regrettable that traditional culture is gradually being lost."
+    }
+  ]
+}

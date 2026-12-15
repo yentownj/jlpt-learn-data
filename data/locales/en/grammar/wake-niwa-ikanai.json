@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Cannot do ~ (due to social, moral, or psychological obligation)",
+  "explanation": "Expresses that although an action is physically possible, social rules, promises, or conscience prevent you from doing it. Double negative 〜ないわけにはいかない means 'have no choice but to'.",
+  "pitfall": "Expresses that although an action is physically possible, social rules, promises, or conscience prevent you from doing it. Double negative 〜ないわけにはいかない means 'have no choice but to'.",
+  "examples": [
+    {
+      "translation": "Because I have an important promise, I cannot take the day off today."
+    },
+    {
+      "translation": "Since I was kindly invited, I have no choice but to go."
+    },
+    {
+      "translation": "This is a secret, so I can't tell anyone."
+    }
+  ]
+}

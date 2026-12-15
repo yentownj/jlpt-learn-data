@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Written neutral ものの vs Disappointed のに vs Critical/Sarcastic くせに",
+  "explanation": "All express 'even though', differing by emotional heat: ものの is cool & written; のに shows surprise/regret; くせに sharply criticizes a person's hypocrisy.",
+  "pitfall": "All express 'even though', differing by emotional heat: ものの is cool & written; のに shows surprise/regret; くせに sharply criticizes a person's hypocrisy.",
+  "examples": [
+    {
+      "translation": "Although I started a diet, my weight isn't dropping easily."
+    },
+    {
+      "translation": "Even though I went to the trouble of making it, nobody ate it."
+    },
+    {
+      "translation": "Even though they haven't done a thing themselves, they do nothing but complain."
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "wake-three-twins",
+  "level": "N3",
+  "category": "confusable",
+  "title_ja": "【辨析】「わけ」三胞胎：わけではない / わけがない / わけにはいかない",
+  "reading_ja": "わけ三胞胎辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "mark",
+      "text": "わけではない（并非）"
+    },
+    {
+      "kind": "mark",
+      "text": "わけがない（绝不可能）"
+    },
+    {
+      "kind": "mark",
+      "text": "わけにはいかない（情理不能）"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "confusable:wake-three-twins"
+  ],
+  "linked_lecture_slug": "n3-quartet-1",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "wake-three-twins_1",
+      "ruby_html": "<ruby>日本<rt>にほん</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいるからといって、<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>寿司<rt>すし</rt></ruby>を<ruby>好<rt>す</rt></ruby>きなわけではない。",
+      "plain_ja": "日本に住んでいるからといって、全員が寿司を好きなわけではない。",
+      "audio_url": "/api/learn/media/courses/wake-three-twins_1.mp3",
+      "vocab": [
+        {
+          "word": "全員",
+          "reading": "ぜんいん",
+          "en": "everyone"
+        }
+      ]
+    },
+    {
+      "id": "wake-three-twins_2",
+      "ruby_html": "3<ruby>日<rt>みっか</rt></ruby>しか<ruby>勉強<rt>べんきょう</rt></ruby>していないのに、N1に<ruby>合格<rt>ごうかく</rt></ruby>できるわけがない。",
+      "plain_ja": "3日しか勉強していないのに、N1に合格できるわけがない。",
+      "audio_url": "/api/learn/media/courses/wake-three-twins_2.mp3",
+      "vocab": [
+        {
+          "word": "合格",
+          "reading": "ごうかく",
+          "en": "passing"
+        }
+      ]
+    },
+    {
+      "id": "wake-three-twins_3",
+      "ruby_html": "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>頼<rt>たの</rt></ruby>まれたのだから、<ruby>断<rt>ことわ</rt></ruby>るわけにはいかない。",
+      "plain_ja": "部長に頼まれたのだから、断るわけにはいかない。",
+      "audio_url": "/api/learn/media/courses/wake-three-twins_3.mp3",
+      "vocab": [
+        {
+          "word": "断る",
+          "reading": "ことわる",
+          "en": "to refuse"
+        }
+      ]
+    }
+  ]
+}

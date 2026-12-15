@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Triggered by ~ / Taking ~ as a turning point",
+  "explanation": "Marks a specific event or encounter that sparked a lasting change or new habit afterward.",
+  "pitfall": "Marks a specific event or encounter that sparked a lasting change or new habit afterward.",
+  "examples": [
+    {
+      "translation": "Watching anime sparked me to start studying Japanese."
+    },
+    {
+      "translation": "Using my illness as a turning point, I revised my lifestyle habits."
+    },
+    {
+      "translation": "Taking the move as an opportunity, I replaced all my furniture."
+    }
+  ]
+}

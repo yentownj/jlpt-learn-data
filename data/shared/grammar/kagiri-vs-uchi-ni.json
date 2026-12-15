@@ -1,0 +1,80 @@
+{
+  "slug": "kagiri-vs-uchi-ni",
+  "level": "N2",
+  "category": "confusable",
+  "title_ja": "【辨析】时间区间「〜限り」vs「〜うちに」",
+  "reading_ja": "限り・うちに辨析",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "限り（只要条件保持就一直……）"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "particle",
+      "text": "うちに（趁状态未变前赶紧做）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "confusable:kagiri-vs-uchi-ni"
+  ],
+  "linked_lecture_slug": "n2-sambon-kagiri",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "kagiri-vs-uchi-ni_1",
+      "ruby_html": "<ruby>命<rt>いのち</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く<ruby>限<rt>かぎ</rt></ruby>り、<ruby>夢<rt>ゆめ</rt></ruby>を<ruby>追<rt>お</rt></ruby>い<ruby>続<rt>つづ</rt></ruby>けたい。",
+      "plain_ja": "命が続く限り、夢を追い続けたい。",
+      "audio_url": "/api/learn/media/courses/kagiri-vs-uchi-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "命",
+          "reading": "いのち",
+          "en": "life"
+        }
+      ]
+    },
+    {
+      "id": "kagiri-vs-uchi-ni_2",
+      "ruby_html": "<ruby>暗<rt>くら</rt></ruby>くならないうちに、<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>りましょう。",
+      "plain_ja": "暗くならないうちに、家へ帰りましょう。",
+      "audio_url": "/api/learn/media/courses/kagiri-vs-uchi-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "暗い",
+          "reading": "くらい",
+          "en": "dark"
+        }
+      ]
+    },
+    {
+      "id": "kagiri-vs-uchi-ni_3",
+      "ruby_html": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>らない<ruby>限<rt>かぎ</rt></ruby>り、<ruby>運動会<rt>うんどうかい</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>どおり<ruby>行<rt>おこな</rt></ruby>います。",
+      "plain_ja": "雨が降らない限り、運動会は予定どおり行います。",
+      "audio_url": "/api/learn/media/courses/kagiri-vs-uchi-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "予定",
+          "reading": "よてい",
+          "en": "schedule"
+        }
+      ]
+    }
+  ]
+}

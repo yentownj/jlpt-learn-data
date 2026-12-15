@@ -1,0 +1,89 @@
+{
+  "slug": "bakari-ni",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜ばかりに（正因为这唯一原因导致坏结果）",
+  "reading_ja": "ばかりに",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な / Noun + である"
+    },
+    {
+      "kind": "mark",
+      "text": "ばかりに"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:bakari-ni"
+  ],
+  "linked_lecture_slug": "n2-quartet-9",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "bakari-ni_1",
+      "ruby_html": "<ruby>一言<rt>ひとこと</rt></ruby><ruby>余計<rt>よけい</rt></ruby>なことを<ruby>言<rt>い</rt></ruby>ったばかりに、<ruby>親友<rt>しんゆう</rt></ruby>を<ruby>傷<rt>きず</rt></ruby>つけてしまった。",
+      "plain_ja": "一言余計なことを言ったばかりに、親友を傷つけてしまった。",
+      "audio_url": "/api/learn/media/courses/bakari-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "余計",
+          "reading": "よけい",
+          "en": "unnecessary"
+        },
+        {
+          "word": "傷つける",
+          "reading": "きずつける",
+          "en": "to hurt"
+        }
+      ]
+    },
+    {
+      "id": "bakari-ni_2",
+      "ruby_html": "ほんの1<ruby>分<rt>ぷん</rt></ruby><ruby>遅<rt>おく</rt></ruby>れたばかりに、<ruby>終電<rt>しゅうでん</rt></ruby>に<ruby>乗<rt>の</rt></ruby>り<ruby>遅<rt>おく</rt></ruby>れた。",
+      "plain_ja": "ほんの1分遅れたばかりに、終電に乗り遅れた。",
+      "audio_url": "/api/learn/media/courses/bakari-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "終電",
+          "reading": "しゅうでん",
+          "en": "last train"
+        }
+      ]
+    },
+    {
+      "id": "bakari-ni_3",
+      "ruby_html": "<ruby>確認<rt>かくにん</rt></ruby>を<ruby>怠<rt>おこた</rt></ruby>ったばかりに、<ruby>大<rt>おお</rt></ruby>きなミスをしてしまった。",
+      "plain_ja": "確認を怠ったばかりに、大きなミスをしてしまった。",
+      "audio_url": "/api/learn/media/courses/bakari-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "怠る",
+          "reading": "おこたる",
+          "en": "to neglect"
+        }
+      ]
+    }
+  ]
+}

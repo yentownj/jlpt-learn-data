@@ -1,0 +1,84 @@
+{
+  "slug": "ni-tsukete",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜につけ（て）（每当……就自然想起……）",
+  "reading_ja": "につけて",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V-dict (見る・聞く・思う)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun (何か・事)"
+    },
+    {
+      "kind": "mark",
+      "text": "につけ（て）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-tsukete"
+  ],
+  "linked_lecture_slug": "n2-quartet-11",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-tsukete_1",
+      "ruby_html": "この<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>見<rt>み</rt></ruby>るにつけ、<ruby>学生時代<rt>がくせいじだい</rt></ruby>を<ruby>思<rt>おも</rt></ruby>い<ruby>出<rt>だ</rt></ruby>す。",
+      "plain_ja": "この写真を見るにつけ、学生時代を思い出す。",
+      "audio_url": "/api/learn/media/courses/ni-tsukete_1.mp3",
+      "vocab": [
+        {
+          "word": "思い出す",
+          "reading": "おもいだす",
+          "en": "to recall"
+        }
+      ]
+    },
+    {
+      "id": "ni-tsukete_2",
+      "ruby_html": "<ruby>何<rt>なに</rt></ruby>かにつけて<ruby>母<rt>はは</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>のことを<ruby>心配<rt>しんぱい</rt></ruby>してくれる。",
+      "plain_ja": "何かにつけて母は私のことを心配してくれる。",
+      "audio_url": "/api/learn/media/courses/ni-tsukete_2.mp3",
+      "vocab": [
+        {
+          "word": "心配",
+          "reading": "しんぱい",
+          "en": "worry"
+        }
+      ]
+    },
+    {
+      "id": "ni-tsukete_3",
+      "ruby_html": "<ruby>良<rt>よ</rt></ruby>いにつけ<ruby>悪<rt>わる</rt></ruby>いにつけ、<ruby>新<rt>あたら</rt></ruby>しい<ruby>制度<rt>せいど</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きい。",
+      "plain_ja": "良いにつけ悪いにつけ、新しい制度の影響は大きい。",
+      "audio_url": "/api/learn/media/courses/ni-tsukete_3.mp3",
+      "vocab": [
+        {
+          "word": "影響",
+          "reading": "えいきょう",
+          "en": "impact"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "dake-atte",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜だけあって（不愧是……果然……）",
+  "reading_ja": "だけあって",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun / な-adj + な"
+    },
+    {
+      "kind": "mark",
+      "text": "だけあって"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:dake-atte"
+  ],
+  "linked_lecture_slug": "n2-sambon-dake",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "dake-atte_1",
+      "ruby_html": "さすが<ruby>有名<rt>ゆうめい</rt></ruby>なレストランだけあって、どの<ruby>料理<rt>りょうり</rt></ruby>も<ruby>絶品<rt>ぜっぴん</rt></ruby>だ。",
+      "plain_ja": "さすが有名なレストランだけあって、どの料理も絶品だ。",
+      "audio_url": "/api/learn/media/courses/dake-atte_1.mp3",
+      "vocab": [
+        {
+          "word": "絶品",
+          "reading": "ぜっぴん",
+          "en": "exquisite dish"
+        }
+      ]
+    },
+    {
+      "id": "dake-atte_2",
+      "ruby_html": "<ruby>毎日<rt>まいにち</rt></ruby>3<ruby>時間<rt>じかん</rt></ruby><ruby>練習<rt>れんしゅう</rt></ruby>しただけあって、ピアノがとても<ruby>上手<rt>じょうず</rt></ruby>になった。",
+      "plain_ja": "毎日3時間練習しただけあって、ピアノがとても上手になった。",
+      "audio_url": "/api/learn/media/courses/dake-atte_2.mp3",
+      "vocab": [
+        {
+          "word": "練習",
+          "reading": "れんしゅう",
+          "en": "practice"
+        }
+      ]
+    },
+    {
+      "id": "dake-atte_3",
+      "ruby_html": "<ruby>北海道<rt>ほっかいどう</rt></ruby><ruby>出身<rt>しゅっしん</rt></ruby>だけあって、<ruby>寒<rt>さむ</rt></ruby>さにはかなり<ruby>強<rt>つよ</rt></ruby>い。",
+      "plain_ja": "北海道出身だけあって、寒さにはかなり強い。",
+      "audio_url": "/api/learn/media/courses/dake-atte_3.mp3",
+      "vocab": [
+        {
+          "word": "出身",
+          "reading": "しゅっしん",
+          "en": "hometown / origin"
+        }
+      ]
+    }
+  ]
+}

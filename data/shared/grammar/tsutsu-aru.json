@@ -1,0 +1,81 @@
+{
+  "slug": "tsutsu-aru",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜つつある（正在逐渐变化中）",
+  "reading_ja": "つつある",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Change Verb ます形词干"
+    },
+    {
+      "kind": "mark",
+      "text": "つつある"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:tsutsu-aru"
+  ],
+  "linked_lecture_slug": "n2-quartet-10",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "tsutsu-aru_1",
+      "ruby_html": "<ruby>景気<rt>けいき</rt></ruby>は少しずつ<ruby>回復<rt>かいふく</rt></ruby>しつつある。",
+      "plain_ja": "景気は少しずつ回復しつつある。",
+      "audio_url": "/api/learn/media/courses/tsutsu-aru_1.mp3",
+      "vocab": [
+        {
+          "word": "景気",
+          "reading": "けいき",
+          "en": "economic climate"
+        },
+        {
+          "word": "回復",
+          "reading": "かいふく",
+          "en": "recovery"
+        }
+      ]
+    },
+    {
+      "id": "tsutsu-aru_2",
+      "ruby_html": "<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>働<rt>はたら</rt></ruby>き<ruby>方<rt>かた</rt></ruby>は<ruby>大<rt>おお</rt></ruby>きく<ruby>変<rt>か</rt></ruby>わりつつある。",
+      "plain_ja": "人々の働き方は大きく変わりつつある。",
+      "audio_url": "/api/learn/media/courses/tsutsu-aru_2.mp3",
+      "vocab": [
+        {
+          "word": "働き方",
+          "reading": "はたらきかた",
+          "en": "way of working"
+        }
+      ]
+    },
+    {
+      "id": "tsutsu-aru_3",
+      "ruby_html": "<ruby>伝統的<rt>でんとうてき</rt></ruby>な<ruby>文化<rt>ぶんか</rt></ruby>が<ruby>失<rt>うしな</rt></ruby>われつつあるのは<ruby>残念<rt>ざんねん</rt></ruby>だ。",
+      "plain_ja": "伝統的な文化が失われつつあるのは残念だ。",
+      "audio_url": "/api/learn/media/courses/tsutsu-aru_3.mp3",
+      "vocab": [
+        {
+          "word": "失う",
+          "reading": "うしなう",
+          "en": "to lose"
+        }
+      ]
+    }
+  ]
+}

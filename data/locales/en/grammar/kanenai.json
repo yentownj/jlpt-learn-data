@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Might easily / Runs the risk of ~ (undesirable consequence)",
+  "explanation": "Attached to the verb stem to warn that a negative or dangerous outcome could easily happen if things continue as they are.",
+  "pitfall": "Attached to the verb stem to warn that a negative or dangerous outcome could easily happen if things continue as they are.",
+  "examples": [
+    {
+      "translation": "If you keep pushing yourself like that, you might ruin your health."
+    },
+    {
+      "translation": "Even slight carelessness could lead to a major accident."
+    },
+    {
+      "translation": "If left unchecked, the problem could easily worsen."
+    }
+  ]
+}

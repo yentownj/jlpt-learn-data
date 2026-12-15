@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Far from ~ / No time or room for ~ (situation is too intense)",
+  "explanation": "Shows that current circumstances are so busy or severe that doing X is completely out of the question — or that reality goes far beyond X.",
+  "pitfall": "Shows that current circumstances are so busy or severe that doing X is completely out of the question — or that reality goes far beyond X.",
+  "examples": [
+    {
+      "translation": "With the deadline this week, travel is completely out of the question."
+    },
+    {
+      "translation": "My fever was so high I was in no condition to study."
+    },
+    {
+      "translation": "Far from being cool, it's practically cold here."
+    }
+  ]
+}

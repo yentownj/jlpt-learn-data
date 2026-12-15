@@ -1,0 +1,76 @@
+{
+  "slug": "mono-da",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜ものだ（道理・感叹・昔日回忆）",
+  "reading_ja": "ものだ",
+  "freq_stars": 5,
+  "registers": [
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V-dict（道理/当然） / V-た（过去常……） / 形容词（真……啊）"
+    },
+    {
+      "kind": "mark",
+      "text": "ものだ"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:mono-da"
+  ],
+  "linked_lecture_slug": "n2-sambon-mono",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "mono-da_1",
+      "ruby_html": "<ruby>子<rt>こ</rt></ruby>どものころ、よくこの<ruby>公園<rt>こうえん</rt></ruby>で<ruby>遊<rt>あそ</rt></ruby>んだものだ。",
+      "plain_ja": "子どものころ、よくこの公園で遊んだものだ。",
+      "audio_url": "/api/learn/media/courses/mono-da_1.mp3",
+      "vocab": [
+        {
+          "word": "公園",
+          "reading": "こうえん",
+          "en": "park"
+        }
+      ]
+    },
+    {
+      "id": "mono-da_2",
+      "ruby_html": "1<ruby>年<rt>ねん</rt></ruby>が<ruby>過<rt>す</rt></ruby>ぎるのは<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>早<rt>はや</rt></ruby>いものですね。",
+      "plain_ja": "1年が過ぎるのは本当に早いものですね。",
+      "audio_url": "/api/learn/media/courses/mono-da_2.mp3",
+      "vocab": [
+        {
+          "word": "過ぎる",
+          "reading": "すぎる",
+          "en": "to pass (time)"
+        }
+      ]
+    },
+    {
+      "id": "mono-da_3",
+      "ruby_html": "<ruby>人<rt>ひと</rt></ruby>の<ruby>悪口<rt>わるぐち</rt></ruby>は<ruby>言<rt>い</rt></ruby>うものではない。",
+      "plain_ja": "人の悪口は言うものではない。",
+      "audio_url": "/api/learn/media/courses/mono-da_3.mp3",
+      "vocab": [
+        {
+          "word": "悪口",
+          "reading": "わるぐち",
+          "en": "bad-mouthing"
+        }
+      ]
+    }
+  ]
+}

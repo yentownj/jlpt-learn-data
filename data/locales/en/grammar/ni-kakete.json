@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "From A through B (approximate continuous span of time or area)",
+  "explanation": "Covers an approximate range of time or geography where a phenomenon occurs (often weather, seasons, regions), softer than exact から〜まで.",
+  "pitfall": "Covers an approximate range of time or geography where a phenomenon occurs (often weather, seasons, regions), softer than exact から〜まで.",
+  "examples": [
+    {
+      "translation": "Strong winds blew from last night through this morning."
+    },
+    {
+      "translation": "Cherry blossoms bloom from late March through April."
+    },
+    {
+      "translation": "Rain is expected across a wide area from Kanto to Tohoku."
+    }
+  ]
+}

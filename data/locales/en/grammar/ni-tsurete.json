@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "As ~ progresses (natural gradual parallel change)",
+  "explanation": "Describes a smooth, one-way natural progression where change in B automatically follows gradual change in A.",
+  "pitfall": "Describes a smooth, one-way natural progression where change in B automatically follows gradual change in A.",
+  "examples": [
+    {
+      "translation": "As time passed, my nervousness gradually eased."
+    },
+    {
+      "translation": "As one grows older, one comes to appreciate the importance of health."
+    },
+    {
+      "translation": "As you climb higher up the mountain, the temperature drops."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Nothing more than ~ / Merely ~ (downplaying significance)",
+  "explanation": "Formal written equivalent of だけだ, emphasizing that something is minor, ordinary, or only a small fraction.",
+  "pitfall": "Formal written equivalent of だけだ, emphasizing that something is minor, ordinary, or only a small fraction.",
+  "examples": [
+    {
+      "translation": "This is merely my personal opinion."
+    },
+    {
+      "translation": "Those who passed amounted to merely 10 percent of the total."
+    },
+    {
+      "translation": "He said he had merely done his job."
+    }
+  ]
+}

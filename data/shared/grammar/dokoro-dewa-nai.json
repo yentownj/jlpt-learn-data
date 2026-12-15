@@ -1,0 +1,84 @@
+{
+  "slug": "dokoro-dewa-nai",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜どころではない",
+  "reading_ja": "どころではない",
+  "freq_stars": 5,
+  "registers": [
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb 辞书形 / ている"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun"
+    },
+    {
+      "kind": "mark",
+      "text": "どころではない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:dokoro-dewa-nai"
+  ],
+  "linked_lecture_slug": "n2-sambon-dokoro",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "dokoro-dewa-nai_1",
+      "ruby_html": "<ruby>今週<rt>こんしゅう</rt></ruby>は<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>り<ruby>前<rt>まえ</rt></ruby>で、<ruby>旅行<rt>りょこう</rt></ruby>どころではない。",
+      "plain_ja": "今週は締め切り前で、旅行どころではない。",
+      "audio_url": "/api/learn/media/courses/dokoro-dewa-nai_1.mp3",
+      "vocab": [
+        {
+          "word": "締め切り",
+          "reading": "しめきり",
+          "en": "deadline"
+        }
+      ]
+    },
+    {
+      "id": "dokoro-dewa-nai_2",
+      "ruby_html": "<ruby>熱<rt>ねつ</rt></ruby>が高くて、<ruby>勉強<rt>べんきょう</rt></ruby>するどころではなかった。",
+      "plain_ja": "熱が高くて、勉強するどころではなかった。",
+      "audio_url": "/api/learn/media/courses/dokoro-dewa-nai_2.mp3",
+      "vocab": [
+        {
+          "word": "熱",
+          "reading": "ねつ",
+          "en": "fever"
+        }
+      ]
+    },
+    {
+      "id": "dokoro-dewa-nai_3",
+      "ruby_html": "ここは<ruby>涼<rt>すず</rt></ruby>しいどころではなく、むしろ<ruby>寒<rt>さむ</rt></ruby>いくらいだ。",
+      "plain_ja": "ここは涼しいどころではなく、むしろ寒いくらいだ。",
+      "audio_url": "/api/learn/media/courses/dokoro-dewa-nai_3.mp3",
+      "vocab": [
+        {
+          "word": "むしろ",
+          "reading": "むしろ",
+          "en": "rather"
+        }
+      ]
+    }
+  ]
+}

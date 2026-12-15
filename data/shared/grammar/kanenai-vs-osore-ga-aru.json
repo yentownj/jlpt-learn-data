@@ -1,0 +1,80 @@
+{
+  "slug": "kanenai-vs-osore-ga-aru",
+  "level": "N2",
+  "category": "confusable",
+  "title_ja": "【辨析】坏事担忧「〜かねない」vs「〜おそれがある」",
+  "reading_ja": "かねない・おそれがある辨析",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Vます + かねない（个人/人为隐患）"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "verb",
+      "text": "V辞书形 / Nの + おそれがある（客观灾害/公告风险）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "confusable:kanenai-vs-osore-ga-aru"
+  ],
+  "linked_lecture_slug": "n2-sambon-kanenai",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "kanenai-vs-osore-ga-aru_1",
+      "ruby_html": "このまま<ruby>寝不足<rt>ねぶそく</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>くと、<ruby>仕事<rt>しごと</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きなミスをしかねない。",
+      "plain_ja": "このまま寝不足が続くと、仕事で大きなミスをしかねない。",
+      "audio_url": "/api/learn/media/courses/kanenai-vs-osore-ga-aru_1.mp3",
+      "vocab": [
+        {
+          "word": "寝不足",
+          "reading": "ねぶそく",
+          "en": "lack of sleep"
+        }
+      ]
+    },
+    {
+      "id": "kanenai-vs-osore-ga-aru_2",
+      "ruby_html": "<ruby>今夜<rt>こんや</rt></ruby>は<ruby>大雨<rt>おおあめ</rt></ruby>により、<ruby>川<rt>かわ</rt></ruby>が<ruby>氾濫<rt>はんらん</rt></ruby>するおそれがあります。",
+      "plain_ja": "今夜は大雨により、川が氾濫するおそれがあります。",
+      "audio_url": "/api/learn/media/courses/kanenai-vs-osore-ga-aru_2.mp3",
+      "vocab": [
+        {
+          "word": "氾濫",
+          "reading": "はんらん",
+          "en": "overflowing / flooding"
+        }
+      ]
+    },
+    {
+      "id": "kanenai-vs-osore-ga-aru_3",
+      "ruby_html": "この<ruby>まま<rt>まま</rt></ruby>では<ruby>感染<rt>かんせん</rt></ruby>がさらに<ruby>拡大<rt>かくだい</rt></ruby>するおそれがある。",
+      "plain_ja": "このままでは感染がさらに拡大するおそれがある。",
+      "audio_url": "/api/learn/media/courses/kanenai-vs-osore-ga-aru_3.mp3",
+      "vocab": [
+        {
+          "word": "拡大",
+          "reading": "かくだい",
+          "en": "spread / expansion"
+        }
+      ]
+    }
+  ]
+}

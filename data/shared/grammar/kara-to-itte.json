@@ -1,0 +1,77 @@
+{
+  "slug": "kara-to-itte",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜からといって（〜わけではない）",
+  "reading_ja": "からといって",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Sentence Plain Form (〜だ / V / Adj)"
+    },
+    {
+      "kind": "mark",
+      "text": "からといって 〜ない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:kara-to-itte"
+  ],
+  "linked_lecture_slug": "n2-quartet-9",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "kara-to-itte_1",
+      "ruby_html": "お<ruby>金<rt>かね</rt></ruby>があるからといって、<ruby>必<rt>かなら</rt></ruby>ず<ruby>幸<rt>しあわ</rt></ruby>せになれるとは<ruby>限<rt>かぎ</rt></ruby>らない。",
+      "plain_ja": "お金があるからといって、必ず幸せになれるとは限らない。",
+      "audio_url": "/api/learn/media/courses/kara-to-itte_1.mp3",
+      "vocab": [
+        {
+          "word": "幸せ",
+          "reading": "しあわせ",
+          "en": "happiness"
+        }
+      ]
+    },
+    {
+      "id": "kara-to-itte_2",
+      "ruby_html": "<ruby>安<rt>やす</rt></ruby>いからといって、いらないものまで<ruby>買<rt>か</rt></ruby>うべきではない。",
+      "plain_ja": "安いからといって、いらないものまで買うべきではない。",
+      "audio_url": "/api/learn/media/courses/kara-to-itte_2.mp3",
+      "vocab": [
+        {
+          "word": "安い",
+          "reading": "やすい",
+          "en": "cheap"
+        }
+      ]
+    },
+    {
+      "id": "kara-to-itte_3",
+      "ruby_html": "<ruby>一度<rt>いちど</rt></ruby><ruby>失敗<rt>しっぱい</rt></ruby>したからといって、<ruby>諦<rt>あきら</rt></ruby>める<ruby>必要<rt>ひつよう</rt></ruby>はない。",
+      "plain_ja": "一度失敗したからといって、諦める必要はない。",
+      "audio_url": "/api/learn/media/courses/kara-to-itte_3.mp3",
+      "vocab": [
+        {
+          "word": "失敗",
+          "reading": "しっぱい",
+          "en": "failure"
+        }
+      ]
+    }
+  ]
+}

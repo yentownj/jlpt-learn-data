@@ -1,0 +1,81 @@
+{
+  "slug": "kanenai",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜かねない（悪い可能性）",
+  "reading_ja": "かねない",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます形词干"
+    },
+    {
+      "kind": "mark",
+      "text": "かねない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:kanenai"
+  ],
+  "linked_lecture_slug": "n2-sambon-kanenai",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "kanenai_1",
+      "ruby_html": "そんな<ruby>無理<rt>むり</rt></ruby>ばかりしていると、<ruby>体<rt>からだ</rt></ruby>を<ruby>壊<rt>こわ</rt></ruby>しかねないよ。",
+      "plain_ja": "そんな無理ばかりしていると、体を壊しかねないよ。",
+      "audio_url": "/api/learn/media/courses/kanenai_1.mp3",
+      "vocab": [
+        {
+          "word": "壊す",
+          "reading": "こわす",
+          "en": "to break / ruin"
+        }
+      ]
+    },
+    {
+      "id": "kanenai_2",
+      "ruby_html": "ちょっとした<ruby>不注意<rt>ふちゅうい</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きな<ruby>事故<rt>じこ</rt></ruby>につながりかねない。",
+      "plain_ja": "ちょっとした不注意が大きな事故につながりかねない。",
+      "audio_url": "/api/learn/media/courses/kanenai_2.mp3",
+      "vocab": [
+        {
+          "word": "不注意",
+          "reading": "ふちゅうい",
+          "en": "carelessness"
+        },
+        {
+          "word": "事故",
+          "reading": "じこ",
+          "en": "accident"
+        }
+      ]
+    },
+    {
+      "id": "kanenai_3",
+      "ruby_html": "このまま<ruby>放置<rt>ほうち</rt></ruby>すれば、<ruby>問題<rt>もんだい</rt></ruby>はさらに<ruby>深刻化<rt>しんこくか</rt></ruby>しかねない。",
+      "plain_ja": "このまま放置すれば、問題はさらに深刻化しかねない。",
+      "audio_url": "/api/learn/media/courses/kanenai_3.mp3",
+      "vocab": [
+        {
+          "word": "放置",
+          "reading": "ほうち",
+          "en": "leaving unattended"
+        }
+      ]
+    }
+  ]
+}

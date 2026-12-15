@@ -1,0 +1,80 @@
+{
+  "slug": "mono-no-vs-noni",
+  "level": "N2",
+  "category": "confusable",
+  "title_ja": "【辨析】逆接「〜ものの」vs「〜のに」vs「〜くせに」",
+  "reading_ja": "ものの・のに・くせに辨析",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "ものの（书面冷静转折）"
+    },
+    {
+      "kind": "particle",
+      "text": "のに（遗憾/意外）"
+    },
+    {
+      "kind": "particle",
+      "text": "くせに（强烈鄙夷批评）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "confusable:mono-no-vs-noni"
+  ],
+  "linked_lecture_slug": "n2-sambon-mono",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "mono-no-vs-noni_1",
+      "ruby_html": "<ruby>ダイエット<rt>だいえっと</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めたものの、なかなか<ruby>体重<rt>たいじゅう</rt></ruby>が<ruby>減<rt>へ</rt></ruby>らない。",
+      "plain_ja": "ダイエットを始めたものの、なかなか体重が減らない。",
+      "audio_url": "/api/learn/media/courses/mono-no-vs-noni_1.mp3",
+      "vocab": [
+        {
+          "word": "体重",
+          "reading": "たいじゅう",
+          "en": "body weight"
+        }
+      ]
+    },
+    {
+      "id": "mono-no-vs-noni_2",
+      "ruby_html": "せっかく<ruby>作<rt>つく</rt></ruby>ったのに、<ruby>誰<rt>だれ</rt></ruby>も<ruby>食<rt>た</rt></ruby>べてくれなかった。",
+      "plain_ja": "せっかく作ったのに、誰も食べてくれなかった。",
+      "audio_url": "/api/learn/media/courses/mono-no-vs-noni_2.mp3",
+      "vocab": [
+        {
+          "word": "せっかく",
+          "reading": "せっかく",
+          "en": "with much trouble"
+        }
+      ]
+    },
+    {
+      "id": "mono-no-vs-noni_3",
+      "ruby_html": "<ruby>自分<rt>じぶん</rt></ruby>は何もしていないくせに、<ruby>文句<rt>もんく</rt></ruby>ばかり<ruby>言<rt>い</rt></ruby>う。",
+      "plain_ja": "自分は何もしていないくせに、文句ばかり言う。",
+      "audio_url": "/api/learn/media/courses/mono-no-vs-noni_3.mp3",
+      "vocab": [
+        {
+          "word": "文句",
+          "reading": "もんく",
+          "en": "complaint"
+        }
+      ]
+    }
+  ]
+}

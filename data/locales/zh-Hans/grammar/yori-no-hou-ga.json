@@ -1,0 +1,18 @@
+{
+  "locale": "zh-Hans",
+  "track": "kanji-sphere-track",
+  "core_meaning": "两者比较：A 比 B 更…… / A 和 B 哪一个更……",
+  "explanation": "「AはBより〜」中，紧贴在「より」前面的是比较基准（B）；二选一提问用「AとBとどちらが〜ですか」，回答时用「Aのほうが〜です」突出胜出一方。",
+  "pitfall": "三者及以上比较不能用「どちら」，必须改用「どれ／だれ／いつ／どこ」配合「いちばん（最）」。",
+  "examples": [
+    {
+      "translation": "飞机比电车快。"
+    },
+    {
+      "translation": "夏天和冬天你更喜欢哪一个？"
+    },
+    {
+      "translation": "我更喜欢冬天。"
+    }
+  ]
+}

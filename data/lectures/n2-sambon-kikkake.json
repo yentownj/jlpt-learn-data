@@ -1,0 +1,82 @@
+{
+  "lecture_id": "lec_n2_sambon_kikkake",
+  "slug": "n2-sambon-kikkake",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "14 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:o-kikkake-ni"
+  ],
+  "linked_course_slug": "o-kikkake-ni",
+  "linked_courses": [
+    "o-kikkake-ni"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-kikkake.webp",
+  "titles": {
+    "en": "N2 Turning Points: 〜をきっかけに（して）",
+    "zh-Hans": "N2 转折契机：「〜をきっかけに」用法精析",
+    "zh-Hant": "N2 转折契机：「〜をきっかけに」用法精析",
+    "ja": "N2文法：「〜をきっかけに」"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "14qj9dKOo9E",
+      "video_title": "「きっかけ」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=14qj9dKOo9E",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "NNH6zXcwHz4",
+      "video_title": "【N2】QUARTET Lesson 10 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=NNH6zXcwHz4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "o-kikkake-ni",
+        "level": "N2",
+        "title_ja": "〜をきっかけに（して）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Event / Experience (Noun)"
+          },
+          {
+            "kind": "mark",
+            "text": "をきっかけに（して・として）"
+          }
+        ],
+        "meaning_en": "Triggered by ~ / Taking ~ as a turning point",
+        "meaning_ja": "ある出来事がスタートの合図となって、新しい行動や変化が始まったことを表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "きっかけ",
+        "reading": "きっかけ",
+        "en": "trigger / opportunity"
+      },
+      {
+        "word": "見直す",
+        "reading": "みなおす",
+        "en": "to review / reconsider"
+      },
+      {
+        "word": "引っ越し",
+        "reading": "ひっこし",
+        "en": "moving house"
+      }
+    ]
+  }
+}

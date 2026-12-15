@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Neutral ease/tendency 〜やすい vs Undesirable tendency 〜がち",
+  "explanation": "やすい (い-adj) neutrally describes ease or natural tendency (positive or negative); がち (な-adj) almost exclusively marks frequent negative or unwanted tendencies.",
+  "pitfall": "やすい (い-adj) neutrally describes ease or natural tendency (positive or negative); がち (な-adj) almost exclusively marks frequent negative or unwanted tendencies.",
+  "examples": [
+    {
+      "translation": "The explanations in this textbook are very easy to understand."
+    },
+    {
+      "translation": "When living alone, one tends to lack enough vegetables."
+    },
+    {
+      "translation": "In winter the air is dry, so it's easy to catch a cold."
+    }
+  ]
+}

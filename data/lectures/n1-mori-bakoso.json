@@ -1,0 +1,72 @@
+{
+  "lecture_id": "lec_n1_mori_bakoso",
+  "slug": "n1-mori-bakoso",
+  "level": "N1",
+  "category": "sprint",
+  "duration": "12 min",
+  "jlpt_tags": [
+    "N1",
+    "grammar:koso"
+  ],
+  "linked_course_slug": "koso",
+  "linked_courses": [
+    "koso"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n1-mori-bakoso.webp",
+  "titles": {
+    "en": "N1 Past-Paper Spotlight: 〜ばこそ (Precisely Because)",
+    "zh-Hans": "N1 真题高频精讲：「〜ばこそ」高阶强调句型",
+    "zh-Hant": "N1 真题高频精讲：「〜ばこそ」高阶强调句型",
+    "ja": "JLPT N1に出た問題！【〜ばこそ】"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "IwXe2ijhbmE",
+      "video_title": "🔥 JLPT N1 に出た問題！【～ばこそ】　#JLPT #日本語の森 #JLPT対策 #勉強法 #N1 #N2 #N3 #日本語の森",
+      "author_name": "日本語の森",
+      "author_url": "https://www.youtube.com/@nihongonomori2013",
+      "original_url": "https://www.youtube.com/watch?v=IwXe2ijhbmE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "koso",
+        "level": "N3",
+        "title_ja": "〜こそ（強い強調）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Noun / Clause + から / て"
+          },
+          {
+            "kind": "mark",
+            "text": "こそ"
+          }
+        ],
+        "meaning_en": "Precisely ~ / It is ~ that (Strong positive emphasis)",
+        "meaning_ja": "「ほかならぬこれだ！」と一番大事なポイントを強く強調する助詞です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "こちらこそ",
+        "reading": "こちらこそ",
+        "en": "likewise / thank you too"
+      },
+      {
+        "word": "今度",
+        "reading": "こんど",
+        "en": "this time / next time"
+      },
+      {
+        "word": "やりがい",
+        "reading": "やりがい",
+        "en": "rewarding feeling"
+      }
+    ]
+  }
+}

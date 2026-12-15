@@ -1,0 +1,80 @@
+{
+  "slug": "ni-kakete",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜から〜にかけて（时间・空间的大致区间）",
+  "reading_ja": "にかけて",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Time / Place A + から"
+    },
+    {
+      "kind": "noun",
+      "text": "Time / Place B"
+    },
+    {
+      "kind": "mark",
+      "text": "にかけて"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-kakete"
+  ],
+  "linked_lecture_slug": "n2-quartet-7",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-kakete_1",
+      "ruby_html": "<ruby>昨夜<rt>さくや</rt></ruby>から<ruby>今朝<rt>けさ</rt></ruby>にかけて、<ruby>強<rt>つよ</rt></ruby>い<ruby>風<rt>かぜ</rt></ruby>が<ruby>吹<rt>ふ</rt></ruby>いた。",
+      "plain_ja": "昨夜から今朝にかけて、強い風が吹いた。",
+      "audio_url": "/api/learn/media/courses/ni-kakete_1.mp3",
+      "vocab": [
+        {
+          "word": "昨夜",
+          "reading": "さくや",
+          "en": "last night"
+        }
+      ]
+    },
+    {
+      "id": "ni-kakete_2",
+      "ruby_html": "3<ruby>月<rt>がつ</rt></ruby>の<ruby>終<rt>お</rt></ruby>わりから4<ruby>月<rt>がつ</rt></ruby>にかけて、<ruby>桜<rt>さくら</rt></ruby>が<ruby>咲<rt>さ</rt></ruby>きます。",
+      "plain_ja": "3月の終わりから4月にかけて、桜が咲きます。",
+      "audio_url": "/api/learn/media/courses/ni-kakete_2.mp3",
+      "vocab": [
+        {
+          "word": "桜",
+          "reading": "さくら",
+          "en": "cherry blossom"
+        }
+      ]
+    },
+    {
+      "id": "ni-kakete_3",
+      "ruby_html": "<ruby>関東<rt>かんとう</rt></ruby>から<ruby>東北<rt>とうほく</rt></ruby>にかけて<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>になるでしょう。",
+      "plain_ja": "関東から東北にかけて広い範囲で雨になるでしょう。",
+      "audio_url": "/api/learn/media/courses/ni-kakete_3.mp3",
+      "vocab": [
+        {
+          "word": "範囲",
+          "reading": "はんい",
+          "en": "range / area"
+        }
+      ]
+    }
+  ]
+}

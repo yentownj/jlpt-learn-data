@@ -1,0 +1,208 @@
+{
+  "lecture_id": "lec_n2_quartet_8",
+  "slug": "n2-quartet-8",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "27 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:o-moto-ni",
+    "grammar:ni-tomonatte",
+    "grammar:ni-tsurete",
+    "grammar:ni-shitagatte"
+  ],
+  "linked_course_slug": "o-moto-ni",
+  "linked_courses": [
+    "o-moto-ni",
+    "ni-tomonatte",
+    "ni-tsurete",
+    "ni-shitagatte"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-quartet-8.webp",
+  "titles": {
+    "en": "N2 Systematic Lesson 8: 〜をもとに & All Three 'As ~' Patterns",
+    "zh-Hans": "N2 系统文法（八）：〜をもとに 与三大“随着”精讲",
+    "zh-Hant": "N2 系统文法（八）：〜をもとに 与三大“随着”精讲",
+    "ja": "N2系統文法8：〜をもとに・〜に伴って・〜につれて"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "vwju2Kxmxrg",
+      "video_title": "【N2】QUARTET Lesson 8 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=vwju2Kxmxrg",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "tlSahy5RavY",
+      "video_title": "「まだまし」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=tlSahy5RavY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "o-moto-ni",
+        "level": "N2",
+        "title_ja": "〜をもとに（して）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Source / Material / Data (Noun)"
+          },
+          {
+            "kind": "mark",
+            "text": "をもとに（して・した）"
+          }
+        ],
+        "meaning_en": "Based on ~ (raw material, inspiration, or data)",
+        "meaning_ja": "あるデータ・体験・原作などを材料にして、新しい作品や計画を作り上げることを表します。"
+      },
+      {
+        "slug": "ni-tomonatte",
+        "level": "N2",
+        "title_ja": "〜に伴って／〜に伴い",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Change Noun (増加・発展・改正)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "V-dict"
+          },
+          {
+            "kind": "mark",
+            "text": "に伴って（伴い・伴う+N）"
+          }
+        ],
+        "meaning_en": "Accompanying ~ / Along with ~ (formal linked change)",
+        "meaning_ja": "社会や環境の大きな変化といっしょに別の変化や影響が起きることを表す硬い書き言葉です。"
+      },
+      {
+        "slug": "ni-tsurete",
+        "level": "N2",
+        "title_ja": "〜につれて（自然の漸進変化）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Change Verb (dict-form)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Change Noun"
+          },
+          {
+            "kind": "mark",
+            "text": "につれて"
+          }
+        ],
+        "meaning_en": "As ~ progresses (natural gradual parallel change)",
+        "meaning_ja": "一方が少しずつ変化するのに合わせて、もう一方も自然に変化していく様子を表します。"
+      },
+      {
+        "slug": "ni-shitagatte",
+        "level": "N2",
+        "title_ja": "〜に従って（隨著变化 / 遵照规则）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Change V-dict (随着)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Rule / Instruction (遵照)"
+          },
+          {
+            "kind": "mark",
+            "text": "に従って"
+          }
+        ],
+        "meaning_en": "As ~ (gradual change) / In accordance with ~ (following rules/instructions)",
+        "meaning_ja": "①「〜につれて」と同じ漸進変化、②「指示・ルールどおりに行動する」の2つの意味があります。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "出来事",
+        "reading": "できごと",
+        "en": "event / incident"
+      },
+      {
+        "word": "改善",
+        "reading": "かいぜん",
+        "en": "improvement"
+      },
+      {
+        "word": "実体験",
+        "reading": "じったいけん",
+        "en": "real-life experience"
+      },
+      {
+        "word": "発展",
+        "reading": "はってん",
+        "en": "development"
+      },
+      {
+        "word": "深刻",
+        "reading": "しんこく",
+        "en": "serious"
+      },
+      {
+        "word": "高齢化",
+        "reading": "こうれいか",
+        "en": "aging society"
+      },
+      {
+        "word": "移転",
+        "reading": "いてん",
+        "en": "relocation"
+      },
+      {
+        "word": "緊張",
+        "reading": "きんちょう",
+        "en": "nervousness"
+      },
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "en": "importance"
+      },
+      {
+        "word": "気温",
+        "reading": "きおん",
+        "en": "temperature"
+      },
+      {
+        "word": "指示",
+        "reading": "しじ",
+        "en": "instruction"
+      },
+      {
+        "word": "近づく",
+        "reading": "ちかづく",
+        "en": "to approach"
+      }
+    ]
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "slug": "ni-shitagatte",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜に従って（隨著变化 / 遵照规则）",
+  "reading_ja": "にしたがって",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Change V-dict (随着)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Rule / Instruction (遵照)"
+    },
+    {
+      "kind": "mark",
+      "text": "に従って"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-shitagatte"
+  ],
+  "linked_lecture_slug": "n2-quartet-8",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-shitagatte_1",
+      "ruby_html": "<ruby>係員<rt>かかりいん</rt></ruby>の<ruby>指示<rt>しじ</rt></ruby>に<ruby>従<rt>したが</rt></ruby>って、ゆっくり<ruby>移動<rt>いどう</rt></ruby>してください。",
+      "plain_ja": "係員の指示に従って、ゆっくり移動してください。",
+      "audio_url": "/api/learn/media/courses/ni-shitagatte_1.mp3",
+      "vocab": [
+        {
+          "word": "指示",
+          "reading": "しじ",
+          "en": "instruction"
+        }
+      ]
+    },
+    {
+      "id": "ni-shitagatte_2",
+      "ruby_html": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>が<ruby>近<rt>ちか</rt></ruby>づくに<ruby>従<rt>したが</rt></ruby>って、<ruby>不安<rt>ふあん</rt></ruby>が<ruby>大<rt>おお</rt></ruby>きくなった。",
+      "plain_ja": "試験の日が近づくに従って、不安が大きくなった。",
+      "audio_url": "/api/learn/media/courses/ni-shitagatte_2.mp3",
+      "vocab": [
+        {
+          "word": "近づく",
+          "reading": "ちかづく",
+          "en": "to approach"
+        }
+      ]
+    },
+    {
+      "id": "ni-shitagatte_3",
+      "ruby_html": "<ruby>規則<rt>きそく</rt></ruby>に<ruby>従<rt>したが</rt></ruby>い、<ruby>公平<rt>こうへい</rt></ruby>に<ruby>審査<rt>しんさ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>います。",
+      "plain_ja": "規則に従い、公平に審査を行います。",
+      "audio_url": "/api/learn/media/courses/ni-shitagatte_3.mp3",
+      "vocab": [
+        {
+          "word": "規則",
+          "reading": "きそく",
+          "en": "rules"
+        },
+        {
+          "word": "審査",
+          "reading": "しんさ",
+          "en": "review / screening"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Literally just now 〜たところ vs Subjectively recent 〜たばかり",
+  "explanation": "たところ strictly means seconds/minutes ago; たばかり reflects a subjective feeling of recency (even weeks or months ago) and can modify nouns via 〜たばかりの.",
+  "pitfall": "たところ strictly means seconds/minutes ago; たばかり reflects a subjective feeling of recency (even weeks or months ago) and can modify nouns via 〜たばかりの.",
+  "examples": [
+    {
+      "translation": "I have literally just arrived at the airport."
+    },
+    {
+      "translation": "Since I just came to Japan last year, I'm still not used to it."
+    },
+    {
+      "translation": "I left my newly bought umbrella on the train."
+    }
+  ]
+}

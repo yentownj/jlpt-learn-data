@@ -1,0 +1,84 @@
+{
+  "slug": "ni-tsurete",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜につれて（自然の漸進変化）",
+  "reading_ja": "につれて",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Change Verb (dict-form)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Change Noun"
+    },
+    {
+      "kind": "mark",
+      "text": "につれて"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-tsurete"
+  ],
+  "linked_lecture_slug": "n2-quartet-8",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-tsurete_1",
+      "ruby_html": "<ruby>時間<rt>じかん</rt></ruby>が<ruby>経<rt>た</rt></ruby>つにつれて、<ruby>緊張<rt>きんちょう</rt></ruby>がほぐれてきた。",
+      "plain_ja": "時間が経つにつれて、緊張がほぐれてきた。",
+      "audio_url": "/api/learn/media/courses/ni-tsurete_1.mp3",
+      "vocab": [
+        {
+          "word": "緊張",
+          "reading": "きんちょう",
+          "en": "nervousness"
+        }
+      ]
+    },
+    {
+      "id": "ni-tsurete_2",
+      "ruby_html": "<ruby>年<rt>とし</rt></ruby>をとるにつれて、<ruby>健康<rt>けんこう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さが<ruby>分<rt>わ</rt></ruby>かるようになった。",
+      "plain_ja": "年をとるにつれて、健康の大切さが分かるようになった。",
+      "audio_url": "/api/learn/media/courses/ni-tsurete_2.mp3",
+      "vocab": [
+        {
+          "word": "大切",
+          "reading": "たいせつ",
+          "en": "importance"
+        }
+      ]
+    },
+    {
+      "id": "ni-tsurete_3",
+      "ruby_html": "<ruby>山<rt>やま</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>るにつれて、<ruby>気温<rt>きおん</rt></ruby>が<ruby>下<rt>さ</rt></ruby>がっていく。",
+      "plain_ja": "山の上に登るにつれて、気温が下がっていく。",
+      "audio_url": "/api/learn/media/courses/ni-tsurete_3.mp3",
+      "vocab": [
+        {
+          "word": "気温",
+          "reading": "きおん",
+          "en": "temperature"
+        }
+      ]
+    }
+  ]
+}

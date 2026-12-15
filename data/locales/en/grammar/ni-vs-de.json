@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Static location/destination に vs Action/Event stage で",
+  "explanation": "Use に for static existence or landing points (いる, 住む, 座る, 置く); use で for the venue where an action or event takes place (勉強する, パーティーがある).",
+  "pitfall": "Use に for static existence or landing points (いる, 住む, 座る, 置く); use で for the venue where an action or event takes place (勉強する, パーティーがある).",
+  "examples": [
+    {
+      "translation": "There are children in the park. (Static existence)"
+    },
+    {
+      "translation": "Children are playing soccer in the park. (Action stage)"
+    },
+    {
+      "translation": "Tomorrow there is a festival at the plaza in front of the station. (Event)"
+    }
+  ]
+}

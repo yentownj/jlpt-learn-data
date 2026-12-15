@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "How ~! / What a ~! (deep emotional exclamation)",
+  "explanation": "Pairs with degree words like どんなに / どれほど / なんと to express overwhelming emotion, joy, relief, or hardship.",
+  "pitfall": "Pairs with degree words like どんなに / どれほど / なんと to express overwhelming emotion, joy, relief, or hardship.",
+  "examples": [
+    {
+      "translation": "How overjoyed I was when I heard the news that I passed!"
+    },
+    {
+      "translation": "How many times have I thought about giving up until now!"
+    },
+    {
+      "translation": "How encouraged I was by everyone's support!"
+    }
+  ]
+}

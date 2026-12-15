@@ -1,0 +1,170 @@
+{
+  "lecture_id": "lec_n2_sambon_dake",
+  "slug": "n2-sambon-dake",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "16 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:dake-atte",
+    "grammar:dake-ni",
+    "grammar:dake-atte-vs-dake-ni-vs-bakari-ni"
+  ],
+  "linked_course_slug": "dake-atte",
+  "linked_courses": [
+    "dake-atte",
+    "dake-ni",
+    "dake-atte-vs-dake-ni-vs-bakari-ni"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-dake.webp",
+  "titles": {
+    "en": "N2 Cause Twins: 〜だけあって vs 〜だけに vs 〜ばかりに",
+    "zh-Hans": "N2 高危辨析：「〜だけあって / 〜だけに」精讲",
+    "zh-Hant": "N2 高危辨析：「〜だけあって / 〜だけに」精讲",
+    "ja": "N2文法：「〜だけ・〜だけあって・〜だけに」"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "dAix05ce-GY",
+      "video_title": "「だけ」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=dAix05ce-GY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "_6ihwpEpLKY",
+      "video_title": "【N2】QUARTET Lesson 10 Part 3 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=_6ihwpEpLKY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "dake-atte",
+        "level": "N2",
+        "title_ja": "〜だけあって（不愧是……果然……）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun / な-adj + な"
+          },
+          {
+            "kind": "mark",
+            "text": "だけあって"
+          }
+        ],
+        "meaning_en": "True to being ~ / As expected of ~ (praise matching status or effort)",
+        "meaning_ja": "「さすがに〜だけの実力・価値がある」と、ふさわしい高い評価や感心を表す表現です。"
+      },
+      {
+        "slug": "dake-ni",
+        "level": "N2",
+        "title_ja": "〜だけに（正因为……所以更加……）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun / な-adj + な"
+          },
+          {
+            "kind": "mark",
+            "text": "だけに"
+          }
+        ],
+        "meaning_en": "Precisely because ~, all the more ~ (amplified effect, positive or negative)",
+        "meaning_ja": "「〜という理由があるからこそ、いっそう〜だ」と程度が強まることを表します。良い結果にも悪い結果にも使えます。"
+      },
+      {
+        "slug": "dake-atte-vs-dake-ni-vs-bakari-ni",
+        "level": "N2",
+        "title_ja": "【辨析】「だけあって」vs「だけに」vs「ばかりに」",
+        "formation": [
+          {
+            "kind": "particle",
+            "text": "だけあって（正面赞叹）"
+          },
+          {
+            "kind": "particle",
+            "text": "だけに（程度加倍・正负皆可）"
+          },
+          {
+            "kind": "particle",
+            "text": "ばかりに（100% 懊悔坏结果）"
+          }
+        ],
+        "meaning_en": "Comparing だけあって (Praise) vs だけに (Amplified) vs ばかりに (Regret)",
+        "meaning_ja": "後ろの結果の感情で3つを一発で見分けられます：称賛＝だけあって、後悔＝ばかりに、程度の強調（良悪両方）＝だけに。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "絶品",
+        "reading": "ぜっぴん",
+        "en": "exquisite dish"
+      },
+      {
+        "word": "練習",
+        "reading": "れんしゅう",
+        "en": "practice"
+      },
+      {
+        "word": "出身",
+        "reading": "しゅっしん",
+        "en": "hometown / origin"
+      },
+      {
+        "word": "期待",
+        "reading": "きたい",
+        "en": "expectation"
+      },
+      {
+        "word": "家賃",
+        "reading": "やちん",
+        "en": "rent"
+      },
+      {
+        "word": "苦労",
+        "reading": "くろう",
+        "en": "hardship"
+      },
+      {
+        "word": "見事",
+        "reading": "みごと",
+        "en": "superb"
+      },
+      {
+        "word": "予約",
+        "reading": "よやく",
+        "en": "reservation"
+      },
+      {
+        "word": "びしょ濡れ",
+        "reading": "びしょぬれ",
+        "en": "soaked through"
+      }
+    ]
+  }
+}

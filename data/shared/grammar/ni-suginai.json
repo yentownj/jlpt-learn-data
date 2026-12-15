@@ -1,0 +1,80 @@
+{
+  "slug": "ni-suginai",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜にすぎない（只不过是……罢了）",
+  "reading_ja": "にすぎない",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Noun"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain) + にすぎない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-suginai"
+  ],
+  "linked_lecture_slug": "n2-quartet-9",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-suginai_1",
+      "ruby_html": "これはあくまで<ruby>私<rt>わたし</rt></ruby>の<ruby>個人的<rt>こじんてき</rt></ruby>な<ruby>意見<rt>いけん</rt></ruby>にすぎません。",
+      "plain_ja": "これはあくまで私の個人的な意見にすぎません。",
+      "audio_url": "/api/learn/media/courses/ni-suginai_1.mp3",
+      "vocab": [
+        {
+          "word": "意見",
+          "reading": "いけん",
+          "en": "opinion"
+        }
+      ]
+    },
+    {
+      "id": "ni-suginai_2",
+      "ruby_html": "<ruby>合格者<rt>ごうかくしゃ</rt></ruby>は<ruby>全体<rt>ぜんたい</rt></ruby>のわずか10パーセントにすぎなかった。",
+      "plain_ja": "合格者は全体のわずか10パーセントにすぎなかった。",
+      "audio_url": "/api/learn/media/courses/ni-suginai_2.mp3",
+      "vocab": [
+        {
+          "word": "わずか",
+          "reading": "わずか",
+          "en": "merely / only"
+        }
+      ]
+    },
+    {
+      "id": "ni-suginai_3",
+      "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>自分<rt>じぶん</rt></ruby>の<ruby>仕事<rt>しごと</rt></ruby>をしたにすぎないと<ruby>言<rt>い</rt></ruby>った。",
+      "plain_ja": "彼は自分の仕事をしたにすぎないと言った。",
+      "audio_url": "/api/learn/media/courses/ni-suginai_3.mp3",
+      "vocab": [
+        {
+          "word": "仕事",
+          "reading": "しごと",
+          "en": "job / work"
+        }
+      ]
+    }
+  ]
+}

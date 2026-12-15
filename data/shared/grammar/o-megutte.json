@@ -1,0 +1,86 @@
+{
+  "slug": "o-megutte",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜をめぐって（围绕着……展开争论/竞争）",
+  "reading_ja": "をめぐって",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Disputed Topic / Prize (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "をめぐって／をめぐる + Noun"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:o-megutte"
+  ],
+  "linked_lecture_slug": "n2-quartet-11",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "o-megutte_1",
+      "ruby_html": "<ruby>新<rt>あたら</rt></ruby>しいダムの<ruby>建設<rt>けんせつ</rt></ruby>をめぐって、<ruby>住民<rt>じゅうみん</rt></ruby>の<ruby>意見<rt>いけん</rt></ruby>が<ruby>対立<rt>たいりつ</rt></ruby>している。",
+      "plain_ja": "新しいダムの建設をめぐって、住民の意見が対立している。",
+      "audio_url": "/api/learn/media/courses/o-megutte_1.mp3",
+      "vocab": [
+        {
+          "word": "建設",
+          "reading": "けんせつ",
+          "en": "construction"
+        },
+        {
+          "word": "対立",
+          "reading": "たいりつ",
+          "en": "conflict / opposition"
+        }
+      ]
+    },
+    {
+      "id": "o-megutte_2",
+      "ruby_html": "<ruby>優勝<rt>ゆうしょう</rt></ruby>をめぐって、<ruby>激<rt>はげ</rt></ruby>しい<ruby>戦<rt>たたか</rt></ruby>いが<ruby>繰<rt>く</rt></ruby>り<ruby>広<rt>ひろ</rt></ruby>げられた。",
+      "plain_ja": "優勝をめぐって、激しい戦いが繰り広げられた。",
+      "audio_url": "/api/learn/media/courses/o-megutte_2.mp3",
+      "vocab": [
+        {
+          "word": "優勝",
+          "reading": "ゆうしょう",
+          "en": "championship"
+        }
+      ]
+    },
+    {
+      "id": "o-megutte_3",
+      "ruby_html": "AIの<ruby>規制<rt>きせい</rt></ruby>をめぐる<ruby>議論<rt>ぎろん</rt></ruby>が<ruby>世界<rt>せかい</rt></ruby><ruby>各地<rt>かくち</rt></ruby>で<ruby>活発<rt>かっぱつ</rt></ruby>になっている。",
+      "plain_ja": "AIの規制をめぐる議論が世界各地で活発になっている。",
+      "audio_url": "/api/learn/media/courses/o-megutte_3.mp3",
+      "vocab": [
+        {
+          "word": "規制",
+          "reading": "きせい",
+          "en": "regulation"
+        },
+        {
+          "word": "議論",
+          "reading": "ぎろん",
+          "en": "debate"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "slug": "okage-vs-sei",
+  "level": "N3",
+  "category": "confusable",
+  "title_ja": "【辨析】因果「おかげで」vs「せいで」vs「ため（に）」",
+  "reading_ja": "おかげで・せいで辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "particle",
+      "text": "好结果：おかげで"
+    },
+    {
+      "kind": "particle",
+      "text": "坏结果：せいで"
+    },
+    {
+      "kind": "particle",
+      "text": "客观中性：ため（に）"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "confusable:okage-vs-sei"
+  ],
+  "linked_lecture_slug": "n3-okage-sei",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "okage-vs-sei_1",
+      "ruby_html": "みんなが<ruby>協力<rt>きょうりょく</rt></ruby>してくれたおかげで、<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>終<rt>お</rt></ruby>わった。",
+      "plain_ja": "みんなが協力してくれたおかげで、無事に終わった。",
+      "audio_url": "/api/learn/media/courses/okage-vs-sei_1.mp3",
+      "vocab": [
+        {
+          "word": "協力",
+          "reading": "きょうりょく",
+          "en": "cooperation"
+        }
+      ]
+    },
+    {
+      "id": "okage-vs-sei_2",
+      "ruby_html": "<ruby>渋滞<rt>じゅうたい</rt></ruby>のせいで、<ruby>大切<rt>たいせつ</rt></ruby>な<ruby>約束<rt>やくそく</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れてしまった。",
+      "plain_ja": "渋滞のせいで、大切な約束に遅れてしまった。",
+      "audio_url": "/api/learn/media/courses/okage-vs-sei_2.mp3",
+      "vocab": [
+        {
+          "word": "渋滞",
+          "reading": "じゅうたい",
+          "en": "traffic jam"
+        }
+      ]
+    },
+    {
+      "id": "okage-vs-sei_3",
+      "ruby_html": "<ruby>大雪<rt>おおゆき</rt></ruby>のため、<ruby>一部<rt>いちぶ</rt></ruby>の<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>運休<rt>うんきゅう</rt></ruby>しています。",
+      "plain_ja": "大雪のため、一部の電車が運休しています。",
+      "audio_url": "/api/learn/media/courses/okage-vs-sei_3.mp3",
+      "vocab": [
+        {
+          "word": "運休",
+          "reading": "うんきゅう",
+          "en": "service suspension"
+        }
+      ]
+    }
+  ]
+}

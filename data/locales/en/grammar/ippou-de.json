@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "On the one hand ~, on the other hand ~ (contrast or dual roles)",
+  "explanation": "Connects two contrasting aspects of one topic (pros vs cons) or two parallel roles/activities happening at the same time.",
+  "pitfall": "Connects two contrasting aspects of one topic (pros vs cons) or two parallel roles/activities happening at the same time.",
+  "examples": [
+    {
+      "translation": "While the internet is convenient, on the other hand there is the risk of personal data leaks."
+    },
+    {
+      "translation": "While teaching at a university, she also writes novels."
+    },
+    {
+      "translation": "While people gather in urban areas, rural populations are shrinking."
+    }
+  ]
+}

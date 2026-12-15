@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Subjective reason から vs Objective polite reason ので",
+  "explanation": "から highlights personal judgment and pairs freely with commands/invitations; ので presents an objective cause softly and requires な after nouns/な-adjectives.",
+  "pitfall": "から highlights personal judgment and pairs freely with commands/invitations; ので presents an objective cause softly and requires な after nouns/な-adjectives.",
+  "examples": [
+    {
+      "translation": "It's dangerous, so come over here! (Command favors から)"
+    },
+    {
+      "translation": "Because I feel unwell, please allow me to leave early today. (Polite request favors ので)"
+    },
+    {
+      "translation": "Because of the rain, the match was canceled."
+    }
+  ]
+}

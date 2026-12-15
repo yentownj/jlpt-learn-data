@@ -1,0 +1,80 @@
+{
+  "slug": "tokoro-vs-bakari",
+  "level": "N3",
+  "category": "confusable",
+  "title_ja": "【辨析】刚刚做完「〜たところ」vs「〜たばかり」",
+  "reading_ja": "たところ・たばかり辨析",
+  "freq_stars": 5,
+  "registers": [
+    "Spoken",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Vた + ところ（客观几秒/几分钟前）"
+    },
+    {
+      "kind": "mark",
+      "text": "vs"
+    },
+    {
+      "kind": "verb",
+      "text": "Vた + ばかり（主观觉得刚不久）"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "confusable:tokoro-vs-bakari"
+  ],
+  "linked_lecture_slug": "n3-sambon-tokoro",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "tokoro-vs-bakari_1",
+      "ruby_html": "たった<ruby>今<rt>いま</rt></ruby>、<ruby>空港<rt>くうこう</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたところです。",
+      "plain_ja": "たった今、空港に着いたところです。",
+      "audio_url": "/api/learn/media/courses/tokoro-vs-bakari_1.mp3",
+      "vocab": [
+        {
+          "word": "空港",
+          "reading": "くうこう",
+          "en": "airport"
+        }
+      ]
+    },
+    {
+      "id": "tokoro-vs-bakari_2",
+      "ruby_html": "<ruby>去年<rt>きょねん</rt></ruby><ruby>日本<rt>にほん</rt></ruby>に<ruby>来<rt>き</rt></ruby>たばかりなので、まだ<ruby>慣<rt>な</rt></ruby>れません。",
+      "plain_ja": "去年日本に来たばかりなので、まだ慣れません。",
+      "audio_url": "/api/learn/media/courses/tokoro-vs-bakari_2.mp3",
+      "vocab": [
+        {
+          "word": "慣れる",
+          "reading": "なれる",
+          "en": "to get used to"
+        }
+      ]
+    },
+    {
+      "id": "tokoro-vs-bakari_3",
+      "ruby_html": "<ruby>買<rt>か</rt></ruby>ったばかりの<ruby>傘<rt>かさ</rt></ruby>を<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>忘<rt>わす</rt></ruby>れてしまった。",
+      "plain_ja": "買ったばかりの傘を電車に忘れてしまった。",
+      "audio_url": "/api/learn/media/courses/tokoro-vs-bakari_3.mp3",
+      "vocab": [
+        {
+          "word": "忘れる",
+          "reading": "わすれる",
+          "en": "to forget"
+        }
+      ]
+    }
+  ]
+}

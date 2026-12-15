@@ -1,0 +1,90 @@
+{
+  "lecture_id": "lec_n2_sambon_sai",
+  "slug": "n2-sambon-sai",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "14 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:ni-saishite"
+  ],
+  "linked_course_slug": "ni-saishite",
+  "linked_courses": [
+    "ni-saishite"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-sai.webp",
+  "titles": {
+    "en": "N2 Formal Occasions: 〜際（に） / 〜に際して",
+    "zh-Hans": "N2 正式节点：「〜に際して／〜際に」精讲",
+    "zh-Hant": "N2 正式节点：「〜に際して／〜際に」精讲",
+    "ja": "N2文法：「〜際・〜に際して」の使い方"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "Jpvf0TAFEgs",
+      "video_title": "「際」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=Jpvf0TAFEgs",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "BtcYk9JciQU",
+      "video_title": "【N2】QUARTET Lesson 9 Part 3 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=BtcYk9JciQU",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ni-saishite",
+        "level": "N2",
+        "title_ja": "〜に際して／〜にあたって（值此……之际）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Event Noun (入学・出発・開始)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "V-dict"
+          },
+          {
+            "kind": "mark",
+            "text": "に際して（の・は）"
+          }
+        ],
+        "meaning_en": "On the occasion of ~ / At the time of ~ (formal milestone)",
+        "meaning_ja": "儀式・出発・申し込みなど、改まった大切な機会に使う「〜するとき」の硬い表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "留学",
+        "reading": "りゅうがく",
+        "en": "study abroad"
+      },
+      {
+        "word": "注意事項",
+        "reading": "ちゅういじこう",
+        "en": "precautions"
+      },
+      {
+        "word": "目標",
+        "reading": "もくひょう",
+        "en": "goal"
+      }
+    ]
+  }
+}

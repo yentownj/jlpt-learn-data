@@ -1,0 +1,80 @@
+{
+  "lecture_id": "lec_n1_sambon_yosoni",
+  "slug": "n1-sambon-yosoni",
+  "level": "N1",
+  "category": "grammar",
+  "duration": "15 min",
+  "jlpt_tags": [
+    "N1",
+    "grammar:ippou-de"
+  ],
+  "linked_course_slug": "ippou-de",
+  "linked_courses": [
+    "ippou-de"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n1-sambon-yosoni.webp",
+  "titles": {
+    "en": "N1 Core Grammar: 〜をよそに (Ignoring / Regardless of)",
+    "zh-Hans": "N1 核心高阶语法：「〜をよそに」全日语精讲",
+    "zh-Hant": "N1 核心高阶语法：「〜をよそに」全日语精讲",
+    "ja": "JLPT N1文法：「〜をよそに」完全解説"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "oDAA99uVwO0",
+      "video_title": "「よそに」【JLPT N1】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=oDAA99uVwO0",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ippou-de",
+        "level": "N2",
+        "title_ja": "〜一方で（は）（另一方面・对比并存）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な / Noun + の・である"
+          },
+          {
+            "kind": "mark",
+            "text": "一方で（は）"
+          }
+        ],
+        "meaning_en": "On the one hand ~, on the other hand ~ (contrast or dual roles)",
+        "meaning_ja": "一つの物事の二つの側面（長所と短所、二つの役割など）を対比して述べる書き言葉です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "流出",
+        "reading": "りゅうしゅつ",
+        "en": "leakage"
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "en": "novel"
+      },
+      {
+        "word": "都市部",
+        "reading": "としぶ",
+        "en": "urban areas"
+      }
+    ]
+  }
+}

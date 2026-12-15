@@ -1,0 +1,76 @@
+{
+  "slug": "kiru",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜きる／〜きれる（彻底做完・达到极限）",
+  "reading_ja": "きる",
+  "freq_stars": 4,
+  "registers": [
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます形词干"
+    },
+    {
+      "kind": "mark",
+      "text": "きる（切る）／きれる／きれない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:kiru"
+  ],
+  "linked_lecture_slug": "n2-quartet-11",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "kiru_1",
+      "ruby_html": "<ruby>長<rt>なが</rt></ruby>い<ruby>小説<rt>しょうせつ</rt></ruby>を<ruby>一晩<rt>ひとばん</rt></ruby>で<ruby>読<rt>よ</rt></ruby>み<ruby>切<rt>き</rt></ruby>った。",
+      "plain_ja": "長い小説を一晩で読み切った。",
+      "audio_url": "/api/learn/media/courses/kiru_1.mp3",
+      "vocab": [
+        {
+          "word": "一晩",
+          "reading": "ひとばん",
+          "en": "one night"
+        }
+      ]
+    },
+    {
+      "id": "kiru_2",
+      "ruby_html": "テーブルに<ruby>並<rt>なら</rt></ruby>んだ<ruby>料理<rt>りょうり</rt></ruby>は<ruby>多<rt>おお</rt></ruby>すぎて、<ruby>食<rt>た</rt></ruby>べ<ruby>切<rt>き</rt></ruby>れない。",
+      "plain_ja": "テーブルに並んだ料理は多すぎて、食べ切れない。",
+      "audio_url": "/api/learn/media/courses/kiru_2.mp3",
+      "vocab": [
+        {
+          "word": "並ぶ",
+          "reading": "ならぶ",
+          "en": "to line up"
+        }
+      ]
+    },
+    {
+      "id": "kiru_3",
+      "ruby_html": "<ruby>出張<rt>しゅっちょう</rt></ruby>から<ruby>戻<rt>もど</rt></ruby>って、<ruby>心身<rt>しんしん</rt></ruby>ともに<ruby>疲<rt>つか</rt></ruby>れ<ruby>切<rt>き</rt></ruby>っている。",
+      "plain_ja": "出張から戻って、心身ともに疲れ切っている。",
+      "audio_url": "/api/learn/media/courses/kiru_3.mp3",
+      "vocab": [
+        {
+          "word": "出張",
+          "reading": "しゅっちょう",
+          "en": "business trip"
+        }
+      ]
+    }
+  ]
+}

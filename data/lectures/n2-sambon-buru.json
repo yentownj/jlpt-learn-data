@@ -1,0 +1,90 @@
+{
+  "lecture_id": "lec_n2_sambon_buru",
+  "slug": "n2-sambon-buru",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "13 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:buru"
+  ],
+  "linked_course_slug": "buru",
+  "linked_courses": [
+    "buru"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-buru.webp",
+  "titles": {
+    "en": "N2 Nuance Suffix: 〜ぶる (Putting on Airs)",
+    "zh-Hans": "N2 语感后缀：「〜ぶる」与「〜ふりをする」辨析",
+    "zh-Hant": "N2 语感后缀：「〜ぶる」与「〜ふりをする」辨析",
+    "ja": "N2文法：「〜ぶる」の使い方"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "RC5Mk-MIo04",
+      "video_title": "「ぶる」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=RC5Mk-MIo04",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "P2GoxPc1niw",
+      "video_title": "【N2】QUARTET Lesson 11 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=P2GoxPc1niw",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "buru",
+        "level": "N2",
+        "title_ja": "〜ぶる（装作……的样子）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Noun (大人・先輩・金持ち)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "adj",
+            "text": "い-adj(去い) / な-adj词干"
+          },
+          {
+            "kind": "mark",
+            "text": "ぶる（一类动词）"
+          }
+        ],
+        "meaning_en": "Act like ~ / Put on airs of being ~ (critical nuance)",
+        "meaning_ja": "本当はそうではないのに、わざと偉そうに振る舞う様子を批判的に言う表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "先輩",
+        "reading": "せんぱい",
+        "en": "senior"
+      },
+      {
+        "word": "上品",
+        "reading": "じょうひん",
+        "en": "elegant / refined"
+      },
+      {
+        "word": "知ったかぶり",
+        "reading": "しったかぶり",
+        "en": "acting like a know-it-all"
+      }
+    ]
+  }
+}

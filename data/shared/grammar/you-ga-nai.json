@@ -1,0 +1,76 @@
+{
+  "slug": "you-ga-nai",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜ようがない（方法がなく不可能）",
+  "reading_ja": "ようがない",
+  "freq_stars": 5,
+  "registers": [
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます形词干"
+    },
+    {
+      "kind": "mark",
+      "text": "ようがない／ようもない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:you-ga-nai"
+  ],
+  "linked_lecture_slug": "n2-sambon-youganai",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "you-ga-nai_1",
+      "ruby_html": "<ruby>住所<rt>じゅうしょ</rt></ruby>も<ruby>電話番号<rt>でんわばんごう</rt></ruby>も<ruby>分<rt>わ</rt></ruby>からないので、<ruby>連絡<rt>れんらく</rt></ruby>のしようがない。",
+      "plain_ja": "住所も電話番号も分からないので、連絡のしようがない。",
+      "audio_url": "/api/learn/media/courses/you-ga-nai_1.mp3",
+      "vocab": [
+        {
+          "word": "住所",
+          "reading": "じゅうしょ",
+          "en": "address"
+        }
+      ]
+    },
+    {
+      "id": "you-ga-nai_2",
+      "ruby_html": "ここまで<ruby>壊<rt>こわ</rt></ruby>れてしまうと、もう<ruby>直<rt>なお</rt></ruby>しようがない。",
+      "plain_ja": "ここまで壊れてしまうと、もう直しようがない。",
+      "audio_url": "/api/learn/media/courses/you-ga-nai_2.mp3",
+      "vocab": [
+        {
+          "word": "直す",
+          "reading": "なおす",
+          "en": "to repair"
+        }
+      ]
+    },
+    {
+      "id": "you-ga-nai_3",
+      "ruby_html": "あまりの<ruby>美<rt>うつく</rt></ruby>しさに、<ruby>言<rt>い</rt></ruby>いようがないほど<ruby>感動<rt>かんどう</rt></ruby>した。",
+      "plain_ja": "あまりの美しさに、言いようがないほど感動した。",
+      "audio_url": "/api/learn/media/courses/you-ga-nai_3.mp3",
+      "vocab": [
+        {
+          "word": "感動",
+          "reading": "かんどう",
+          "en": "deeply moved"
+        }
+      ]
+    }
+  ]
+}

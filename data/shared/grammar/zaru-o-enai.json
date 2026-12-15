@@ -1,0 +1,90 @@
+{
+  "slug": "zaru-o-enai",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜ざるを得ない（不得不……）",
+  "reading_ja": "ざるをえない",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ない形词干 + ざるを得ない"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "する → せざるを得ない"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:zaru-o-enai"
+  ],
+  "linked_lecture_slug": "n2-quartet-10",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "zaru-o-enai_1",
+      "ruby_html": "<ruby>台風<rt>たいふう</rt></ruby>が<ruby>接近<rt>せっきん</rt></ruby>しているため、イベントは<ruby>中止<rt>ちゅうし</rt></ruby>せざるを<ruby>得<rt>え</rt></ruby>ない。",
+      "plain_ja": "台風が接近しているため、イベントは中止せざるを得ない。",
+      "audio_url": "/api/learn/media/courses/zaru-o-enai_1.mp3",
+      "vocab": [
+        {
+          "word": "接近",
+          "reading": "せっきん",
+          "en": "approaching"
+        },
+        {
+          "word": "中止",
+          "reading": "ちゅうし",
+          "en": "cancellation"
+        }
+      ]
+    },
+    {
+      "id": "zaru-o-enai_2",
+      "ruby_html": "<ruby>予算<rt>よさん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないので、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>変更<rt>へんこう</rt></ruby>せざるを<ruby>得<rt>え</rt></ruby>なかった。",
+      "plain_ja": "予算が足りないので、計画を変更せざるを得なかった。",
+      "audio_url": "/api/learn/media/courses/zaru-o-enai_2.mp3",
+      "vocab": [
+        {
+          "word": "予算",
+          "reading": "よさん",
+          "en": "budget"
+        }
+      ]
+    },
+    {
+      "id": "zaru-o-enai_3",
+      "ruby_html": "これだけの<ruby>証拠<rt>しょうこ</rt></ruby>があれば、<ruby>事実<rt>じじつ</rt></ruby>だと<ruby>認<rt>みと</rt></ruby>めざるを<ruby>得<rt>え</rt></ruby>ない。",
+      "plain_ja": "これだけの証拠があれば、事実だと認めざるを得ない。",
+      "audio_url": "/api/learn/media/courses/zaru-o-enai_3.mp3",
+      "vocab": [
+        {
+          "word": "証拠",
+          "reading": "しょうこ",
+          "en": "evidence"
+        },
+        {
+          "word": "認める",
+          "reading": "みとめる",
+          "en": "to admit"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "o-moto-ni",
+  "level": "N2",
+  "category": "grammar",
+  "title_ja": "〜をもとに（して）",
+  "reading_ja": "をもとに",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Source / Material / Data (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "をもとに（して・した）"
+    }
+  ],
+  "jlpt_tags": [
+    "N2",
+    "grammar:o-moto-ni"
+  ],
+  "linked_lecture_slug": "n2-quartet-8",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "o-moto-ni_1",
+      "ruby_html": "この<ruby>映画<rt>えいが</rt></ruby>は<ruby>実際<rt>じっさい</rt></ruby>の<ruby>出来事<rt>できごと</rt></ruby>をもとに<ruby>作<rt>つく</rt></ruby>られた。",
+      "plain_ja": "この映画は実際の出来事をもとに作られた。",
+      "audio_url": "/api/learn/media/courses/o-moto-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "出来事",
+          "reading": "できごと",
+          "en": "event / incident"
+        }
+      ]
+    },
+    {
+      "id": "o-moto-ni_2",
+      "ruby_html": "アンケートの<ruby>結果<rt>けっか</rt></ruby>をもとにして、サービスを<ruby>改善<rt>かいぜん</rt></ruby>します。",
+      "plain_ja": "アンケートの結果をもとにして、サービスを改善します。",
+      "audio_url": "/api/learn/media/courses/o-moto-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "改善",
+          "reading": "かいぜん",
+          "en": "improvement"
+        }
+      ]
+    },
+    {
+      "id": "o-moto-ni_3",
+      "ruby_html": "<ruby>実体験<rt>じったいけん</rt></ruby>をもとにした<ruby>小説<rt>しょうせつ</rt></ruby>が<ruby>話題<rt>わだい</rt></ruby>になっている。",
+      "plain_ja": "実体験をもとにした小説が話題になっている。",
+      "audio_url": "/api/learn/media/courses/o-moto-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "実体験",
+          "reading": "じったいけん",
+          "en": "real-life experience"
+        }
+      ]
+    }
+  ]
+}

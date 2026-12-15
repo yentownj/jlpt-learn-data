@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Do ~ completely / Reach the limit; Cannot finish all of ~ (きれない)",
+  "explanation": "Expresses 100% completion (読み切る), utter exhaustion/limit (疲れ切る), or overwhelming quantity in negative potential (数えきれない = countless).",
+  "pitfall": "Expresses 100% completion (読み切る), utter exhaustion/limit (疲れ切る), or overwhelming quantity in negative potential (数えきれない = countless).",
+  "examples": [
+    {
+      "translation": "I read the entire long novel in a single night."
+    },
+    {
+      "translation": "There is too much food on the table to eat it all."
+    },
+    {
+      "translation": "Back from the business trip, I'm completely exhausted in mind and body."
+    }
+  ]
+}

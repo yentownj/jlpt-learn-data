@@ -1,0 +1,125 @@
+{
+  "lecture_id": "lec_n2_sambon_kanenai",
+  "slug": "n2-sambon-kanenai",
+  "level": "N2",
+  "category": "grammar",
+  "duration": "15 min",
+  "jlpt_tags": [
+    "N2",
+    "grammar:kanenai",
+    "grammar:kanenai-vs-osore-ga-aru"
+  ],
+  "linked_course_slug": "kanenai",
+  "linked_courses": [
+    "kanenai",
+    "kanenai-vs-osore-ga-aru"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n2-sambon-kanenai.webp",
+  "titles": {
+    "en": "N2 Risk & Warning: 〜かねない vs 〜おそれがある",
+    "zh-Hans": "N2 高频警告：「〜かねない」与「〜かねる」辨析",
+    "zh-Hant": "N2 高频警告：「〜かねない」与「〜かねる」辨析",
+    "ja": "N2文法：「〜かねない」の用法と注意点"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "lazhn3wnxDU",
+      "video_title": "「かねない」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=lazhn3wnxDU",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "453UGkAHn1w",
+      "video_title": "【N2】QUARTET Lesson 7 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=453UGkAHn1w",
+      "status": "active",
+      "last_checked_at": "2026-12-15T14:37:15Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "kanenai",
+        "level": "N2",
+        "title_ja": "〜かねない（悪い可能性）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます形词干"
+          },
+          {
+            "kind": "mark",
+            "text": "かねない"
+          }
+        ],
+        "meaning_en": "Might easily / Runs the risk of ~ (undesirable consequence)",
+        "meaning_ja": "このままでは悪い結果（事故・失敗・病気など）が起きてしまう危険があるという懸念を表します。"
+      },
+      {
+        "slug": "kanenai-vs-osore-ga-aru",
+        "level": "N2",
+        "title_ja": "【辨析】坏事担忧「〜かねない」vs「〜おそれがある」",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Vます + かねない（个人/人为隐患）"
+          },
+          {
+            "kind": "mark",
+            "text": "vs"
+          },
+          {
+            "kind": "verb",
+            "text": "V辞书形 / Nの + おそれがある（客观灾害/公告风险）"
+          }
+        ],
+        "meaning_en": "Behavioral warning 〜かねない vs Official/Disaster risk 〜おそれがある",
+        "meaning_ja": "人の行動や状況への強い懸念は「かねない」、災害・ニュースなど客観的な危険の警告には「おそれがある」を使います。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "壊す",
+        "reading": "こわす",
+        "en": "to break / ruin"
+      },
+      {
+        "word": "不注意",
+        "reading": "ふちゅうい",
+        "en": "carelessness"
+      },
+      {
+        "word": "事故",
+        "reading": "じこ",
+        "en": "accident"
+      },
+      {
+        "word": "放置",
+        "reading": "ほうち",
+        "en": "leaving unattended"
+      },
+      {
+        "word": "寝不足",
+        "reading": "ねぶそく",
+        "en": "lack of sleep"
+      },
+      {
+        "word": "氾濫",
+        "reading": "はんらん",
+        "en": "overflowing / flooding"
+      },
+      {
+        "word": "拡大",
+        "reading": "かくだい",
+        "en": "spread / expansion"
+      }
+    ]
+  }
+}

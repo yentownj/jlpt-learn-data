@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "There is no way to ~ / Impossible to ~ (no method exists)",
+  "explanation": "Literally 'there is no way/method to do V'. Expresses utter impossibility because the necessary means or clue is missing.",
+  "pitfall": "Literally 'there is no way/method to do V'. Expresses utter impossibility because the necessary means or clue is missing.",
+  "examples": [
+    {
+      "translation": "I don't know their address or phone number, so there's no way to reach them."
+    },
+    {
+      "translation": "Once it's broken this badly, there's no way to fix it."
+    },
+    {
+      "translation": "It was so breathtakingly beautiful that words cannot describe how moved I was."
+    }
+  ]
+}
