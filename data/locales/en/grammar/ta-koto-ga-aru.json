@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Have done ~ before (Past life experience)",
+  "explanation": "Literally 'The fact of having done X exists'. Use it to talk about experiences you have had at least once in your life. Negative: 〜たことがない ('have never done ~').",
+  "pitfall": "ALWAYS use the past た-form before ことがある for life experience. Using the dictionary form (V-dict + ことがある) changes the meaning completely to 'sometimes happens'!",
+  "examples": [
+    {
+      "gloss": "Mt.-Fuji-to climbed fact exists-Q?",
+      "translation": "Have you ever climbed Mount Fuji?"
+    },
+    {
+      "gloss": "Natto still ate fact exists-not.",
+      "translation": "I have never eaten natto yet."
+    },
+    {
+      "gloss": "One-time only Kyoto-to went fact exists.",
+      "translation": "I have been to Kyoto just once."
+    }
+  ]
+}

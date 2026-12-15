@@ -1,0 +1,129 @@
+{
+  "lecture_id": "lec_n4_tsumori_kamo",
+  "slug": "n4-tsumori-kamo",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "25 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:tsumori-da",
+    "grammar:kamo-shirenai"
+  ],
+  "linked_course_slug": "tsumori-da",
+  "linked_courses": [
+    "tsumori-da",
+    "kamo-shirenai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-tsumori-kamo.webp",
+  "titles": {
+    "en": "N4 Intentions (〜つもり) & Uncertainty (〜かもしれない)",
+    "zh-Hans": "N4 计划意志「〜つもり」与推测「〜かもしれない」",
+    "zh-Hant": "N4 计划意志「〜つもり」与推测「〜かもしれない」",
+    "ja": "N4意志と推測：〜つもりだ・〜かもしれない"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "QFfBRGaHMok",
+      "video_title": "【N4】Genki II Lesson 15 Japanese Grammar Made Clear 【Chat Removed】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=QFfBRGaHMok",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "T-t3Gv0JIyw",
+      "video_title": "【Ｎ４文法】～つもり",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=T-t3Gv0JIyw",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "tsumori-da",
+        "level": "N4",
+        "title_ja": "〜つもりだ（予定・意志）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb dict-form ／ ない-form"
+          },
+          {
+            "kind": "mark",
+            "text": "つもりだ／つもりです"
+          }
+        ],
+        "meaning_en": "Intend to ~ / Plan to ~ (Personal intention)",
+        "meaning_ja": "自分が心に決めている予定や意志を表す表現です。"
+      },
+      {
+        "slug": "kamo-shirenai",
+        "level": "N4",
+        "title_ja": "〜かもしれない",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj / Noun (no だ)"
+          },
+          {
+            "kind": "mark",
+            "text": "かもしれない／かもしれません"
+          }
+        ],
+        "meaning_en": "Might ~ / Maybe ~ (Uncertain possibility, ~30–50%)",
+        "meaning_ja": "「もしかすると〜だ（確信はない）」という可能性や推測を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "来年",
+        "reading": "らいねん",
+        "en": "next year"
+      },
+      {
+        "word": "働く",
+        "reading": "はたらく",
+        "en": "to work"
+      },
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "en": "weekend"
+      },
+      {
+        "word": "言う",
+        "reading": "いう",
+        "en": "to say"
+      },
+      {
+        "word": "午後",
+        "reading": "ごご",
+        "en": "afternoon"
+      },
+      {
+        "word": "難しい",
+        "reading": "むずかしい",
+        "en": "difficult"
+      },
+      {
+        "word": "持つ",
+        "reading": "もつ",
+        "en": "to hold / bring"
+      }
+    ]
+  }
+}

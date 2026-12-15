@@ -1,0 +1,92 @@
+{
+  "lecture_id": "lec_n5_particle_ka_mo",
+  "slug": "n5-particle-ka-mo",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "24 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:particle-ka"
+  ],
+  "linked_course_slug": "particle-ka",
+  "linked_courses": [
+    "particle-ka"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-particle-ka-mo.webp",
+  "titles": {
+    "en": "N5 Core: Asking Questions with か & Demonstratives",
+    "zh-Hans": "N5 核心：疑问助词「か」与指示代词",
+    "zh-Hant": "N5 核心：疑问助词「か」与指示代词",
+    "ja": "N5基礎：疑問の助詞「か」とこそあど"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "ftXNzFRpDbk",
+      "video_title": "【N5】Genki 1 Lesson 2 Japanese Grammar Made Clear",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=ftXNzFRpDbk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "_T3dW_uSJwI",
+      "video_title": "【Ｎ５文法】助詞：疑問「か」",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=_T3dW_uSJwI",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "particle-ka",
+        "level": "N5",
+        "title_ja": "〜か（疑問・選択）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Polite Sentence (〜です／〜ます)"
+          },
+          {
+            "kind": "mark",
+            "text": "か"
+          }
+        ],
+        "meaning_en": "Polite question marker & 'or' between choices",
+        "meaning_ja": "ていねいな文の最後に「か」をつけると、疑問文（質問）になります。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "駅",
+        "reading": "えき",
+        "en": "station"
+      },
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "en": "every day"
+      },
+      {
+        "word": "勉強する",
+        "reading": "べんきょうする",
+        "en": "to study"
+      },
+      {
+        "word": "お茶",
+        "reading": "おちゃ",
+        "en": "tea"
+      },
+      {
+        "word": "飲む",
+        "reading": "のむ",
+        "en": "to drink"
+      }
+    ]
+  }
+}

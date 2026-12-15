@@ -1,0 +1,100 @@
+{
+  "lecture_id": "lec_n3_quartet_1",
+  "slug": "n3-quartet-1",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "28 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:wake-dewa-nai"
+  ],
+  "linked_course_slug": "wake-dewa-nai",
+  "linked_courses": [
+    "wake-dewa-nai"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-quartet-1.webp",
+  "titles": {
+    "en": "N3 Intermediate Grammar: Partial Negation (〜わけではない) & Nuance",
+    "zh-Hans": "N3 核心语法：部分否定「〜わけではない」与中级语感",
+    "zh-Hant": "N3 核心语法：部分否定「〜わけではない」与中级语感",
+    "ja": "N3文法：〜わけではない・中級表現のニュアンス"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "ZguoC5edy3c",
+      "video_title": "【N3】 QUARTET Lesson 1 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=ZguoC5edy3c",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "19Tr1sAKYaM",
+      "video_title": "「かと思う」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=19Tr1sAKYaM",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "wake-dewa-nai",
+        "level": "N3",
+        "title_ja": "〜わけではない",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な ／ Noun + の"
+          },
+          {
+            "kind": "mark",
+            "text": "わけではない"
+          }
+        ],
+        "meaning_en": "It does not mean that ~ / Not necessarily ~ (Partial negation)",
+        "meaning_ja": "「絶対に〜ではない」「かならずしも〜という意味ではない」と部分的に否定するときに使います。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "刺身",
+        "reading": "さしみ",
+        "en": "sashimi"
+      },
+      {
+        "word": "苦手",
+        "reading": "にがて",
+        "en": "not good at / dislike"
+      },
+      {
+        "word": "必ずしも",
+        "reading": "かならずしも",
+        "en": "not necessarily"
+      },
+      {
+        "word": "暇",
+        "reading": "ひま",
+        "en": "free (time)"
+      },
+      {
+        "word": "手伝う",
+        "reading": "てつだう",
+        "en": "to help"
+      }
+    ]
+  }
+}

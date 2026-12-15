@@ -1,0 +1,85 @@
+{
+  "slug": "gachi",
+  "level": "N3",
+  "title_ja": "〜がち（悪い傾向）",
+  "reading_ja": "がち",
+  "freq_stars": 4,
+  "registers": [
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます-stem"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun"
+    },
+    {
+      "kind": "mark",
+      "text": "がちだ／がちの／がちな"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:gachi"
+  ],
+  "linked_lecture_slug": "n3-deguchi-gachi",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "gachi_1",
+      "ruby_html": "<ruby>忙<rt>いそが</rt></ruby>しいと、<ruby>健康<rt>けんこう</rt></ruby>のことは<ruby>忘<rt>わす</rt></ruby>れがちになります。",
+      "plain_ja": "忙しいと、健康のことは忘れがちになります。",
+      "audio_url": "/api/learn/media/courses/gachi_1.mp3",
+      "vocab": [
+        {
+          "word": "健康",
+          "reading": "けんこう",
+          "en": "health"
+        }
+      ]
+    },
+    {
+      "id": "gachi_2",
+      "ruby_html": "<ruby>子<rt>こ</rt></ruby>どものころは<ruby>病気<rt>びょうき</rt></ruby>がちで、よく<ruby>学校<rt>がっこう</rt></ruby>を<ruby>休<rt>やす</rt></ruby>んだ。",
+      "plain_ja": "子どものころは病気がちで、よく学校を休んだ。",
+      "audio_url": "/api/learn/media/courses/gachi_2.mp3",
+      "vocab": [
+        {
+          "word": "病気",
+          "reading": "びょうき",
+          "en": "illness"
+        }
+      ]
+    },
+    {
+      "id": "gachi_3",
+      "ruby_html": "<ruby>梅雨<rt>つゆ</rt></ruby>の<ruby>季節<rt>きせつ</rt></ruby>は<ruby>曇<rt>くも</rt></ruby>りがちの<ruby>天気<rt>てんき</rt></ruby>が<ruby>続<rt>つづ</rt></ruby>く。",
+      "plain_ja": "梅雨の季節は曇りがちの天気が続く。",
+      "audio_url": "/api/learn/media/courses/gachi_3.mp3",
+      "vocab": [
+        {
+          "word": "梅雨",
+          "reading": "つゆ",
+          "en": "rainy season"
+        },
+        {
+          "word": "曇り",
+          "reading": "くもり",
+          "en": "cloudy"
+        }
+      ]
+    }
+  ]
+}

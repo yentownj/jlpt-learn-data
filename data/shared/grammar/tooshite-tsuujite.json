@@ -1,0 +1,77 @@
+{
+  "slug": "tooshite-tsuujite",
+  "level": "N3",
+  "title_ja": "〜を通して／〜を通じて",
+  "reading_ja": "をとおして・をつうじて",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Medium / Person / Period (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "を通して ／ を通じて"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:tooshite-tsuujite"
+  ],
+  "linked_lecture_slug": "n3-sambon-tooshite",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "tooshite-tsuujite_1",
+      "ruby_html": "<ruby>音楽<rt>おんがく</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して、たくさんの<ruby>友達<rt>ともだち</rt></ruby>ができました。",
+      "plain_ja": "音楽を通して、たくさんの友達ができました。",
+      "audio_url": "/api/learn/media/courses/tooshite-tsuujite_1.mp3",
+      "vocab": [
+        {
+          "word": "音楽",
+          "reading": "おんがく",
+          "en": "music"
+        }
+      ]
+    },
+    {
+      "id": "tooshite-tsuujite_2",
+      "ruby_html": "この<ruby>島<rt>しま</rt></ruby>は<ruby>一年<rt>いちねん</rt></ruby>を<ruby>通<rt>つう</rt></ruby>じて<ruby>暖<rt>あたた</rt></ruby>かい。",
+      "plain_ja": "この島は一年を通じて暖かい。",
+      "audio_url": "/api/learn/media/courses/tooshite-tsuujite_2.mp3",
+      "vocab": [
+        {
+          "word": "島",
+          "reading": "しま",
+          "en": "island"
+        },
+        {
+          "word": "一年",
+          "reading": "いちねん",
+          "en": "one year"
+        }
+      ]
+    },
+    {
+      "id": "tooshite-tsuujite_3",
+      "ruby_html": "<ruby>仕事<rt>しごと</rt></ruby>を<ruby>通<rt>とお</rt></ruby>して、<ruby>大切<rt>たいせつ</rt></ruby>なことをたくさん<ruby>学<rt>まな</rt></ruby>んだ。",
+      "plain_ja": "仕事を通して、大切なことをたくさん学んだ。",
+      "audio_url": "/api/learn/media/courses/tooshite-tsuujite_3.mp3",
+      "vocab": [
+        {
+          "word": "学ぶ",
+          "reading": "まなぶ",
+          "en": "to learn"
+        }
+      ]
+    }
+  ]
+}

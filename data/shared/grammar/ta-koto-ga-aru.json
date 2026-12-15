@@ -1,0 +1,73 @@
+{
+  "slug": "ta-koto-ga-aru",
+  "level": "N4",
+  "title_ja": "〜たことがある",
+  "reading_ja": "たことがある",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb た-form (Past Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "ことがある"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:ta-koto-ga-aru"
+  ],
+  "linked_lecture_slug": "n4-experience-advice",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "ta-koto-ga-aru_1",
+      "ruby_html": "<ruby>富士山<rt>ふじさん</rt></ruby>に<ruby>登<rt>のぼ</rt></ruby>ったことがありますか。",
+      "plain_ja": "富士山に登ったことがありますか。",
+      "audio_url": "/api/learn/media/courses/ta-koto-ga-aru_1.mp3",
+      "vocab": [
+        {
+          "word": "登る",
+          "reading": "のぼる",
+          "en": "to climb"
+        }
+      ]
+    },
+    {
+      "id": "ta-koto-ga-aru_2",
+      "ruby_html": "<ruby>納豆<rt>なっとう</rt></ruby>はまだ<ruby>食<rt>た</rt></ruby>べたことがありません。",
+      "plain_ja": "納豆はまだ食べたことがありません。",
+      "audio_url": "/api/learn/media/courses/ta-koto-ga-aru_2.mp3",
+      "vocab": [
+        {
+          "word": "納豆",
+          "reading": "なっとう",
+          "en": "natto (fermented soybeans)"
+        }
+      ]
+    },
+    {
+      "id": "ta-koto-ga-aru_3",
+      "ruby_html": "<ruby>一度<rt>いちど</rt></ruby>だけ<ruby>京都<rt>きょうと</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ったことがあります。",
+      "plain_ja": "一度だけ京都へ行ったことがあります。",
+      "audio_url": "/api/learn/media/courses/ta-koto-ga-aru_3.mp3",
+      "vocab": [
+        {
+          "word": "一度",
+          "reading": "いちど",
+          "en": "once"
+        }
+      ]
+    }
+  ]
+}

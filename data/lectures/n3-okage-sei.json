@@ -1,0 +1,105 @@
+{
+  "lecture_id": "lec_n3_okage_sei",
+  "slug": "n3-okage-sei",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "18 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:okage-de"
+  ],
+  "linked_course_slug": "okage-de",
+  "linked_courses": [
+    "okage-de"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-okage-sei.webp",
+  "titles": {
+    "en": "N3 Cause & Gratitude: 〜おかげで vs 〜せいで",
+    "zh-Hans": "N3 必考因果：多亏「〜おかげで」与怪罪「〜せいで」",
+    "zh-Hant": "N3 必考因果：多亏「〜おかげで」与怪罪「〜せいで」",
+    "ja": "N3因果表現：〜おかげで・〜せいで"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "kQk1rbK-UwU",
+      "video_title": "【N3】QUARTET Lesson 1 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=kQk1rbK-UwU",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "zNwGvXmd378",
+      "video_title": "【Ｎ３文法】～おかげ",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=zNwGvXmd378",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "-I6cTcN-6t4",
+      "video_title": "「という」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=-I6cTcN-6t4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "okage-de",
+        "level": "N3",
+        "title_ja": "〜おかげで／〜おかげだ",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な ／ Noun + の"
+          },
+          {
+            "kind": "mark",
+            "text": "おかげで／おかげだ"
+          }
+        ],
+        "meaning_en": "Thanks to ~ (Positive cause & gratitude)",
+        "meaning_ja": "よい結果になった原因を表し、感謝の気持ちを伝える表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "合格",
+        "reading": "ごうかく",
+        "en": "passing an exam"
+      },
+      {
+        "word": "運動する",
+        "reading": "うんどうする",
+        "en": "to exercise"
+      },
+      {
+        "word": "丈夫",
+        "reading": "じょうぶ",
+        "en": "healthy / sturdy"
+      },
+      {
+        "word": "天気",
+        "reading": "てんき",
+        "en": "weather"
+      }
+    ]
+  }
+}

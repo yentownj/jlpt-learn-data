@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Tend to ~ / Prone to ~ (Undesirable tendency)",
+  "explanation": "Expresses an unwanted habit, weakness, or frequent negative occurrence (忘れがち = tends to forget; 病気がち = prone to illness; 曇りがち = mostly cloudy). Conjugates like a な-adjective.",
+  "pitfall": "Unlike 〜やすい (which can be positive or neutral), 〜がち almost always describes a negative or undesirable tendency!",
+  "examples": [
+    {
+      "gloss": "Busy-when, health's thing forget-prone becomes.",
+      "translation": "When you're busy, you tend to neglect your health."
+    },
+    {
+      "gloss": "Child's time illness-prone-and, often school missed.",
+      "translation": "When I was a child, I was prone to illness and often missed school."
+    },
+    {
+      "gloss": "Rainy-season cloudy-prone weather continues.",
+      "translation": "During the rainy season, mostly cloudy weather continues."
+    }
+  ]
+}

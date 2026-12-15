@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "According to [source] ~ (Hearsay citation)",
+  "explanation": "Cites where your information came from (weather forecast, news, a friend, a survey). Almost ALWAYS pairs with a hearsay ending at the end of the sentence: 〜そうだ, 〜ということだ, or 〜らしい.",
+  "pitfall": "On JLPT N3 grammar questions, if a sentence begins with 〜によると, scan the sentence ending for 〜そうだ / 〜らしい / 〜とのことだ — never end it with a bare personal assertion!",
+  "examples": [
+    {
+      "gloss": "Weather-forecast according-to, tomorrow snow falls heard.",
+      "translation": "According to the weather forecast, it will snow tomorrow."
+    },
+    {
+      "gloss": "Friend's story according-to, that shop's cake very delicious seems.",
+      "translation": "According to my friend, the cake at that shop is apparently delicious."
+    },
+    {
+      "gloss": "Survey according-to, youths' reading time decreasing-is it-is-said.",
+      "translation": "According to the survey, young people's reading time is decreasing."
+    }
+  ]
+}

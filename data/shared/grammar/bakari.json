@@ -1,0 +1,85 @@
+{
+  "slug": "bakari",
+  "level": "N3",
+  "title_ja": "〜ばかり（限定・直後・進行）",
+  "reading_ja": "ばかり",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Noun / V-て"
+    },
+    {
+      "kind": "mark",
+      "text": "ばかり（only / nothing but）"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V-た"
+    },
+    {
+      "kind": "mark",
+      "text": "ばかり（just did）"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:bakari"
+  ],
+  "linked_lecture_slug": "n3-sambon-bakari",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "bakari_1",
+      "ruby_html": "<ruby>弟<rt>おとうと</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>ゲームをしてばかりいます。",
+      "plain_ja": "弟は毎日ゲームをしてばかりいます。",
+      "audio_url": "/api/learn/media/courses/bakari_1.mp3",
+      "vocab": [
+        {
+          "word": "弟",
+          "reading": "おとうと",
+          "en": "younger brother"
+        }
+      ]
+    },
+    {
+      "id": "bakari_2",
+      "ruby_html": "<ruby>先週<rt>せんしゅう</rt></ruby><ruby>買<rt>か</rt></ruby>ったばかりのスマホが<ruby>壊<rt>こわ</rt></ruby>れてしまった。",
+      "plain_ja": "先週買ったばかりのスマホが壊れてしまった。",
+      "audio_url": "/api/learn/media/courses/bakari_2.mp3",
+      "vocab": [
+        {
+          "word": "壊れる",
+          "reading": "こわれる",
+          "en": "to break"
+        }
+      ]
+    },
+    {
+      "id": "bakari_3",
+      "ruby_html": "<ruby>甘<rt>あま</rt></ruby>いものばかり<ruby>食<rt>た</rt></ruby>べていると、<ruby>体<rt>からだ</rt></ruby>によくありませんよ。",
+      "plain_ja": "甘いものばかり食べていると、体によくありませんよ。",
+      "audio_url": "/api/learn/media/courses/bakari_3.mp3",
+      "vocab": [
+        {
+          "word": "甘い",
+          "reading": "あまい",
+          "en": "sweet"
+        }
+      ]
+    }
+  ]
+}

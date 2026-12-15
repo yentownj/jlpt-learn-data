@@ -1,0 +1,185 @@
+{
+  "lecture_id": "lec_n5_comparison_tai",
+  "slug": "n5-comparison-tai",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "25 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:yori-no-hou-ga",
+    "grammar:tai-desu",
+    "grammar:kara-reason"
+  ],
+  "linked_course_slug": "yori-no-hou-ga",
+  "linked_courses": [
+    "yori-no-hou-ga",
+    "tai-desu",
+    "kara-reason"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-comparison-tai.webp",
+  "titles": {
+    "en": "N5 Comparison, Desire (〜たい) & Reason (〜から)",
+    "zh-Hans": "N5 比较句「より・ほうが」、愿望「たい」与原因「から」",
+    "zh-Hant": "N5 比较句「より・ほうが」、愿望「たい」与原因「から」",
+    "ja": "N5まとめ：比較「より・ほうが」・〜たい・〜から"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "qaFX3x4G6mU",
+      "video_title": "【N5】Genki 1 Lesson 10 Japanese Grammar Made Clear | COMPARISON in Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=qaFX3x4G6mU",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "Av0xw2N3x0Q",
+      "video_title": "【Ｎ５文法】助詞：交通工具「で」",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=Av0xw2N3x0Q",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "yori-no-hou-ga",
+        "level": "N5",
+        "title_ja": "AはBより〜／AとBとどちらが〜",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "A は B"
+          },
+          {
+            "kind": "particle",
+            "text": "より"
+          },
+          {
+            "kind": "adj",
+            "text": "Adjective"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "A のほうが"
+          },
+          {
+            "kind": "adj",
+            "text": "Adjective"
+          }
+        ],
+        "meaning_en": "Comparing two things (A is more ~ than B)",
+        "meaning_ja": "2つのものを比べるときに使う基本文型です。"
+      },
+      {
+        "slug": "tai-desu",
+        "level": "N5",
+        "title_ja": "〜たい（願望）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます-stem"
+          },
+          {
+            "kind": "mark",
+            "text": "たい（です）"
+          }
+        ],
+        "meaning_en": "Want to do ~ (First-person desire)",
+        "meaning_ja": "話し手（自分）が「〜したい」と思う気持ちを表します。"
+      },
+      {
+        "slug": "kara-reason",
+        "level": "N5",
+        "title_ja": "〜から（理由）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Reason Clause"
+          },
+          {
+            "kind": "particle",
+            "text": "から"
+          },
+          {
+            "kind": "mark",
+            "text": "Result / Request"
+          }
+        ],
+        "meaning_en": "Because ~ / So ~ (Subjective reason or justification)",
+        "meaning_ja": "原因や理由を表すもっとも基本的な接続助詞です。「理由＋から＋結果」の順番で使います。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "飛行機",
+        "reading": "ひこうき",
+        "en": "airplane"
+      },
+      {
+        "word": "速い",
+        "reading": "はやい",
+        "en": "fast"
+      },
+      {
+        "word": "夏",
+        "reading": "なつ",
+        "en": "summer"
+      },
+      {
+        "word": "冬",
+        "reading": "ふゆ",
+        "en": "winter"
+      },
+      {
+        "word": "好き",
+        "reading": "すき",
+        "en": "like / fond of"
+      },
+      {
+        "word": "旅行",
+        "reading": "りょこう",
+        "en": "travel"
+      },
+      {
+        "word": "食べる",
+        "reading": "たべる",
+        "en": "to eat"
+      },
+      {
+        "word": "冷たい",
+        "reading": "つめたい",
+        "en": "cold (to touch)"
+      },
+      {
+        "word": "水",
+        "reading": "みず",
+        "en": "water"
+      },
+      {
+        "word": "暑い",
+        "reading": "あつい",
+        "en": "hot (weather)"
+      },
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "en": "time"
+      },
+      {
+        "word": "早い",
+        "reading": "はやい",
+        "en": "early"
+      }
+    ]
+  }
+}

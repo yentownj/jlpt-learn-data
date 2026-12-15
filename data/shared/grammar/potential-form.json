@@ -1,0 +1,91 @@
+{
+  "slug": "potential-form",
+  "level": "N4",
+  "title_ja": "可能形（〜られる／〜ことができる）",
+  "reading_ja": "かのうけい",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "u-verb (u→eru) / ru-verb (る→られる) / できる"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V-dict"
+    },
+    {
+      "kind": "mark",
+      "text": "ことができる"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:potential-form"
+  ],
+  "linked_lecture_slug": "n4-potential-form",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "potential-form_1",
+      "ruby_html": "マリアさんは<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>上手<rt>じょうず</rt></ruby>に<ruby>話<rt>はな</rt></ruby>せます。",
+      "plain_ja": "マリアさんは日本語が上手に話せます。",
+      "audio_url": "/api/learn/media/courses/potential-form_1.mp3",
+      "vocab": [
+        {
+          "word": "上手",
+          "reading": "じょうず",
+          "en": "skillful"
+        },
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "en": "to speak"
+        }
+      ]
+    },
+    {
+      "id": "potential-form_2",
+      "ruby_html": "この<ruby>図書館<rt>としょかん</rt></ruby>では<ruby>本<rt>ほん</rt></ruby>を十<ruby>冊<rt>さつ</rt></ruby>まで<ruby>借<rt>か</rt></ruby>りることができます。",
+      "plain_ja": "この図書館では本を十冊まで借りることができます。",
+      "audio_url": "/api/learn/media/courses/potential-form_2.mp3",
+      "vocab": [
+        {
+          "word": "借りる",
+          "reading": "かりる",
+          "en": "to borrow"
+        }
+      ]
+    },
+    {
+      "id": "potential-form_3",
+      "ruby_html": "<ruby>辛<rt>から</rt></ruby>い<ruby>料理<rt>りょうり</rt></ruby>も<ruby>食<rt>た</rt></ruby>べられますか。",
+      "plain_ja": "辛い料理も食べられますか。",
+      "audio_url": "/api/learn/media/courses/potential-form_3.mp3",
+      "vocab": [
+        {
+          "word": "辛い",
+          "reading": "からい",
+          "en": "spicy"
+        },
+        {
+          "word": "料理",
+          "reading": "りょうり",
+          "en": "dish / cooking"
+        }
+      ]
+    }
+  ]
+}

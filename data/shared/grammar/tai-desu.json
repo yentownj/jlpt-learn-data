@@ -1,0 +1,78 @@
+{
+  "slug": "tai-desu",
+  "level": "N5",
+  "title_ja": "〜たい（願望）",
+  "reading_ja": "たい",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます-stem"
+    },
+    {
+      "kind": "mark",
+      "text": "たい（です）"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:tai-desu"
+  ],
+  "linked_lecture_slug": "n5-comparison-tai",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "tai-desu_1",
+      "ruby_html": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>旅行<rt>りょこう</rt></ruby>に<ruby>行<rt>い</rt></ruby>きたいです。",
+      "plain_ja": "日本へ旅行に行きたいです。",
+      "audio_url": "/api/learn/media/courses/tai-desu_1.mp3",
+      "vocab": [
+        {
+          "word": "旅行",
+          "reading": "りょこう",
+          "en": "travel"
+        }
+      ]
+    },
+    {
+      "id": "tai-desu_2",
+      "ruby_html": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>何<rt>なに</rt></ruby>も<ruby>食<rt>た</rt></ruby>べたくないです。",
+      "plain_ja": "今日は何も食べたくないです。",
+      "audio_url": "/api/learn/media/courses/tai-desu_2.mp3",
+      "vocab": [
+        {
+          "word": "食べる",
+          "reading": "たべる",
+          "en": "to eat"
+        }
+      ]
+    },
+    {
+      "id": "tai-desu_3",
+      "ruby_html": "<ruby>冷<rt>つめ</rt></ruby>たい<ruby>水<rt>みず</rt></ruby>が<ruby>飲<rt>の</rt></ruby>みたいです。",
+      "plain_ja": "冷たい水が飲みたいです。",
+      "audio_url": "/api/learn/media/courses/tai-desu_3.mp3",
+      "vocab": [
+        {
+          "word": "冷たい",
+          "reading": "つめたい",
+          "en": "cold (to touch)"
+        },
+        {
+          "word": "水",
+          "reading": "みず",
+          "en": "water"
+        }
+      ]
+    }
+  ]
+}

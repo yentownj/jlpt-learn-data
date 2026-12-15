@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Precisely ~ / It is ~ that (Strong positive emphasis)",
+  "explanation": "Replaces は or が (or follows から/て) to spotlight the exact thing that matters most: こちらこそ ('It is I who should thank you'), 今度こそ ('This time for sure!'), 好きだからこそ ('Precisely because I like it').",
+  "pitfall": "Do not pair 〜こそ with plain negative sentences; it emphasizes a positive spotlight or firm determination.",
+  "examples": [
+    {
+      "gloss": "Always thank-you. No, this-side-precisely.",
+      "translation": "'Thank you always.' 'No, thank YOU.'"
+    },
+    {
+      "gloss": "This-time-for-sure, JLPT N3 pass-will-show.",
+      "translation": "This time for sure, I will pass JLPT N3!"
+    },
+    {
+      "gloss": "Difficult because-precisely, worth-doing exists.",
+      "translation": "Precisely because it is difficult, it is worth doing."
+    }
+  ]
+}

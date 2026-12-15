@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Comparing two things (A is more ~ than B)",
+  "explanation": "より literally means 'from / than', so 'B より' = 'than B'. When asking between two choices, use 'A と B と どちらが〜ですか', and answer with 'A のほうが〜です' ('the A side is more ~').",
+  "pitfall": "Keep the order clear: the item immediately BEFORE より is the benchmark being compared against (東京は大阪より大きい = Tokyo is bigger than Osaka).",
+  "examples": [
+    {
+      "gloss": "Airplane train-than fast-is.",
+      "translation": "Airplanes are faster than trains."
+    },
+    {
+      "gloss": "Summer and winter which-side like-Q?",
+      "translation": "Which do you prefer, summer or winter?"
+    },
+    {
+      "gloss": "As-for me, winter's side like-is.",
+      "translation": "I prefer winter."
+    }
+  ]
+}

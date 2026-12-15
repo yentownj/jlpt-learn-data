@@ -1,0 +1,81 @@
+{
+  "slug": "mama",
+  "level": "N3",
+  "title_ja": "〜まま（状態維持）",
+  "reading_ja": "まま",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V-た / V-ない"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun + の ／ い-adj / な-adj+な"
+    },
+    {
+      "kind": "mark",
+      "text": "まま"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:mama"
+  ],
+  "linked_lecture_slug": "n3-sambon-mama",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "mama_1",
+      "ruby_html": "テレビをつけたまま<ruby>寝<rt>ね</rt></ruby>てしまいました。",
+      "plain_ja": "テレビをつけたまま寝てしまいました。",
+      "audio_url": "/api/learn/media/courses/mama_1.mp3",
+      "vocab": [
+        {
+          "word": "つける",
+          "reading": "つける",
+          "en": "to turn on"
+        }
+      ]
+    },
+    {
+      "id": "mama_2",
+      "ruby_html": "<ruby>靴<rt>くつ</rt></ruby>のまま<ruby>部屋<rt>へや</rt></ruby>に<ruby>入<rt>はい</rt></ruby>らないでください。",
+      "plain_ja": "靴のまま部屋に入らないでください。",
+      "audio_url": "/api/learn/media/courses/mama_2.mp3",
+      "vocab": [
+        {
+          "word": "靴",
+          "reading": "くつ",
+          "en": "shoes"
+        }
+      ]
+    },
+    {
+      "id": "mama_3",
+      "ruby_html": "この<ruby>町<rt>まち</rt></ruby>は10<ruby>年<rt>ねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>と<ruby>同<rt>おな</rt></ruby>じままです。",
+      "plain_ja": "この町は10年前と同じままです。",
+      "audio_url": "/api/learn/media/courses/mama_3.mp3",
+      "vocab": [
+        {
+          "word": "同じ",
+          "reading": "おなじ",
+          "en": "same"
+        }
+      ]
+    }
+  ]
+}

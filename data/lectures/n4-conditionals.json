@@ -1,0 +1,91 @@
+{
+  "lecture_id": "lec_n4_conditionals",
+  "slug": "n4-conditionals",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "26 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:conditional-tara-ba"
+  ],
+  "linked_course_slug": "conditional-tara-ba",
+  "linked_courses": [
+    "conditional-tara-ba"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-conditionals.webp",
+  "titles": {
+    "en": "N4 Conditionals: Comparing 〜たら, 〜ば & Contrastive Patterns",
+    "zh-Hans": "N4 条件句：〜たら 与 〜ば 用法辨析",
+    "zh-Hant": "N4 条件句：〜たら 与 〜ば 用法辨析",
+    "ja": "N4条件表現：〜たら・〜ばの使い分け"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "pYZASUOlcok",
+      "video_title": "【N4】Genki II Lesson 20 Japanese Grammar Made Clear | Humble Expressions in Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=pYZASUOlcok",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "XSeDgcZEl60",
+      "video_title": "【Ｎ４文法】～のに",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=XSeDgcZEl60",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "conditional-tara-ba",
+        "level": "N4",
+        "title_ja": "〜たら／〜ば（条件表現）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / Adj / N (Past た-form) + ら"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "Verb ば-form (u→eba / ru→reba)"
+          }
+        ],
+        "meaning_en": "If / When ~ (Versatile たら vs Logical condition ば)",
+        "meaning_ja": "「もし〜なら」「〜したとき」という条件を表す代表的な2つの形です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "着く",
+        "reading": "つく",
+        "en": "to arrive"
+      },
+      {
+        "word": "電話する",
+        "reading": "でんわする",
+        "en": "to call"
+      },
+      {
+        "word": "安い",
+        "reading": "やすい",
+        "en": "cheap"
+      },
+      {
+        "word": "遊ぶ",
+        "reading": "あそぶ",
+        "en": "to hang out / play"
+      }
+    ]
+  }
+}

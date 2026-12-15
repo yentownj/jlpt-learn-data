@@ -1,0 +1,92 @@
+{
+  "lecture_id": "lec_n5_te_iru_form",
+  "slug": "n5-te-iru-form",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "29 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:te-iru"
+  ],
+  "linked_course_slug": "te-iru",
+  "linked_courses": [
+    "te-iru"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-te-iru-form.webp",
+  "titles": {
+    "en": "N5 Progressive & State: 〜ている Explained Clearly",
+    "zh-Hans": "N5 核心：进行与状态「〜ている」深度解析",
+    "zh-Hant": "N5 核心：进行与状态「〜ている」深度解析",
+    "ja": "N5重要：進行と状態の「〜ている」"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "l5zV-7bs2Eo",
+      "video_title": "【N5】Genki 1 Lesson 7 Japanese Grammar Made Clear",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=l5zV-7bs2Eo",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "uJ_BqCFrnXM",
+      "video_title": "【Ｎ５文法】助詞：主題「は」",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=uJ_BqCFrnXM",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "te-iru",
+        "level": "N5",
+        "title_ja": "〜ている（進行・状態・習慣）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb て-form"
+          },
+          {
+            "kind": "mark",
+            "text": "いる／います"
+          }
+        ],
+        "meaning_en": "Ongoing action ('is -ing'), resulting state, or regular habit",
+        "meaning_ja": "「〜ている」には①今している動作、②変化のあとの状態、③毎日の習慣の3つの意味があります。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "雨",
+        "reading": "あめ",
+        "en": "rain"
+      },
+      {
+        "word": "降る",
+        "reading": "ふる",
+        "en": "to fall (rain/snow)"
+      },
+      {
+        "word": "姉",
+        "reading": "あね",
+        "en": "older sister"
+      },
+      {
+        "word": "住む",
+        "reading": "すむ",
+        "en": "to live"
+      },
+      {
+        "word": "知る",
+        "reading": "しる",
+        "en": "to know"
+      }
+    ]
+  }
+}

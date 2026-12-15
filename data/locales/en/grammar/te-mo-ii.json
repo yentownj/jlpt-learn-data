@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "May I ~? / You may ~ (Asking & granting permission)",
+  "explanation": "Literally 'Even if [I] do X, is it good?'. Used constantly to ask permission politely. To decline or prohibit, pair it with 〜てはいけません ('must not').",
+  "pitfall": "When refusing someone's 〜てもいいですか politely, avoid saying blunt 〜てはいけません directly to peers; soften it with すみません、ちょっと….",
+  "examples": [
+    {
+      "gloss": "Window open-even-if good-Q?",
+      "translation": "May I open the window?"
+    },
+    {
+      "gloss": "Pencil-with write-even-if good-is.",
+      "translation": "You may write with a pencil."
+    },
+    {
+      "gloss": "Library-in big voice emit-must-not.",
+      "translation": "You must not speak loudly in the library."
+    }
+  ]
+}

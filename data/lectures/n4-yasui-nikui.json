@@ -1,0 +1,87 @@
+{
+  "lecture_id": "lec_n4_yasui_nikui",
+  "slug": "n4-yasui-nikui",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "22 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:yasui-nikui"
+  ],
+  "linked_course_slug": "yasui-nikui",
+  "linked_courses": [
+    "yasui-nikui"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-yasui-nikui.webp",
+  "titles": {
+    "en": "N4 Compound Adjectives: 〜やすい (Easy to) & 〜にくい (Hard to)",
+    "zh-Hans": "N4 常用后缀：易于「〜やすい」与难于「〜にくい」",
+    "zh-Hant": "N4 常用后缀：易于「〜やすい」与难于「〜にくい」",
+    "ja": "N4表現：〜やすい・〜にくい"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "qTt39_q4wFE",
+      "video_title": "【N4】Genki II Lesson 18 Japanese Grammar Made Clear 【Chat Removed】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=qTt39_q4wFE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "XXrvlMDDWdM",
+      "video_title": "【Ｎ４文法】～やすい",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=XXrvlMDDWdM",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "yasui-nikui",
+        "level": "N4",
+        "title_ja": "〜やすい／〜にくい",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます-stem"
+          },
+          {
+            "kind": "mark",
+            "text": "やすい ／ にくい"
+          }
+        ],
+        "meaning_en": "Easy to ~ / Hard to ~ (Inherent ease or tendency)",
+        "meaning_ja": "動作のしやすさ（やすい）・しにくさ（にくい）、また「〜になりやすい」という傾向を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "書く",
+        "reading": "かく",
+        "en": "to write"
+      },
+      {
+        "word": "靴",
+        "reading": "くつ",
+        "en": "shoes"
+      },
+      {
+        "word": "歩く",
+        "reading": "あるく",
+        "en": "to walk"
+      },
+      {
+        "word": "汚れる",
+        "reading": "よごれる",
+        "en": "to get dirty"
+      }
+    ]
+  }
+}

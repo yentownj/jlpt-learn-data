@@ -1,0 +1,78 @@
+{
+  "slug": "yasui-nikui",
+  "level": "N4",
+  "title_ja": "〜やすい／〜にくい",
+  "reading_ja": "やすい・にくい",
+  "freq_stars": 4,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます-stem"
+    },
+    {
+      "kind": "mark",
+      "text": "やすい ／ にくい"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:yasui-nikui"
+  ],
+  "linked_lecture_slug": "n4-yasui-nikui",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "yasui-nikui_1",
+      "ruby_html": "このペンはとても<ruby>書<rt>か</rt></ruby>きやすいです。",
+      "plain_ja": "このペンはとても書きやすいです。",
+      "audio_url": "/api/learn/media/courses/yasui-nikui_1.mp3",
+      "vocab": [
+        {
+          "word": "書く",
+          "reading": "かく",
+          "en": "to write"
+        }
+      ]
+    },
+    {
+      "id": "yasui-nikui_2",
+      "ruby_html": "この<ruby>靴<rt>くつ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>歩<rt>ある</rt></ruby>きにくいです。",
+      "plain_ja": "この靴は少し歩きにくいです。",
+      "audio_url": "/api/learn/media/courses/yasui-nikui_2.mp3",
+      "vocab": [
+        {
+          "word": "靴",
+          "reading": "くつ",
+          "en": "shoes"
+        },
+        {
+          "word": "歩く",
+          "reading": "あるく",
+          "en": "to walk"
+        }
+      ]
+    },
+    {
+      "id": "yasui-nikui_3",
+      "ruby_html": "<ruby>白<rt>しろ</rt></ruby>い<ruby>服<rt>ふく</rt></ruby>は<ruby>汚<rt>よご</rt></ruby>れやすいです。",
+      "plain_ja": "白い服は汚れやすいです。",
+      "audio_url": "/api/learn/media/courses/yasui-nikui_3.mp3",
+      "vocab": [
+        {
+          "word": "汚れる",
+          "reading": "よごれる",
+          "en": "to get dirty"
+        }
+      ]
+    }
+  ]
+}

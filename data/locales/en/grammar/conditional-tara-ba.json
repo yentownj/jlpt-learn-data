@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "If / When ~ (Versatile たら vs Logical condition ば)",
+  "explanation": "たら is the most versatile 'if / when' in Japanese — it works for hypotheticals, future timing ('when I get home'), requests, and unexpected past discoveries. ば focuses on a general, logical condition ('if A holds, B naturally follows').",
+  "pitfall": "With ば, avoid putting speaker's requests or volition in the second clause when the first clause is an action verb (say 駅に着いたら電話して, NOT 駅に着けば電話して).",
+  "examples": [
+    {
+      "gloss": "Station-at arrive-when, phone-please.",
+      "translation": "Please call me when you arrive at the station."
+    },
+    {
+      "gloss": "Cheap-if, want-to-buy.",
+      "translation": "If it's cheap, I want to buy it."
+    },
+    {
+      "gloss": "Time exists-if, again let's-hang-out.",
+      "translation": "If you have time, let's hang out again."
+    }
+  ]
+}

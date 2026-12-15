@@ -1,0 +1,97 @@
+{
+  "lecture_id": "lec_n3_deguchi_ippou",
+  "slug": "n3-deguchi-ippou",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "16 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:ippou-da"
+  ],
+  "linked_course_slug": "ippou-da",
+  "linked_courses": [
+    "ippou-da"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-deguchi-ippou.webp",
+  "titles": {
+    "en": "N3 One-Way Trends: 〜一方だ (Keeps Increasing / Worsening)",
+    "zh-Hans": "N3 趋势变化：「〜一方だ」接续与真题用法",
+    "zh-Hant": "N3 趋势变化：「〜一方だ」接续与真题用法",
+    "ja": "N3変化表現：〜一方だ"
+  },
+  "sources": {
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "eGxvduVsfJo",
+      "video_title": "【Ｎ３文法】～一方だ",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=eGxvduVsfJo",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "B4rLQCi3AUk",
+      "video_title": "「一方」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=B4rLQCi3AUk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "quYI1tpgcy4",
+      "video_title": "【N3】QUARTET Lesson 4 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=quYI1tpgcy4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ippou-da",
+        "level": "N3",
+        "title_ja": "〜一方だ（一方向の変化）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Change Verb (dict-form): 増える・減る・上がる・悪くなる"
+          },
+          {
+            "kind": "mark",
+            "text": "一方だ"
+          }
+        ],
+        "meaning_en": "Keeps -ing more and more / Only continues in one direction",
+        "meaning_ja": "ある変化が一つの方向へどんどん進み続け、止まらない様子を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "物価",
+        "reading": "ぶっか",
+        "en": "prices of goods"
+      },
+      {
+        "word": "上がる",
+        "reading": "あがる",
+        "en": "to rise"
+      },
+      {
+        "word": "忙しい",
+        "reading": "いそがしい",
+        "en": "busy"
+      },
+      {
+        "word": "人口",
+        "reading": "じんこう",
+        "en": "population"
+      }
+    ]
+  }
+}

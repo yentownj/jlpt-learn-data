@@ -1,0 +1,126 @@
+{
+  "lecture_id": "lec_n4_experience_advice",
+  "slug": "n4-experience-advice",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "28 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:ta-koto-ga-aru",
+    "grammar:hou-ga-ii"
+  ],
+  "linked_course_slug": "ta-koto-ga-aru",
+  "linked_courses": [
+    "ta-koto-ga-aru",
+    "hou-ga-ii"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-experience-advice.webp",
+  "titles": {
+    "en": "N4 Experiences (〜たことがある) & Advice (〜たほうがいい)",
+    "zh-Hans": "N4 经历「〜たことがある」与建议「〜たほうがいい」",
+    "zh-Hant": "N4 经历「〜たことがある」与建议「〜たほうがいい」",
+    "ja": "N4重要：経験「〜たことがある」と助言「〜たほうがいい」"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "RjF-k28kMkw",
+      "video_title": "【N4】Genki II Lesson 14 Japanese Grammar Made Clear 【No Chat】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=RjF-k28kMkw",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "ep3WyLddZvs",
+      "video_title": "【Ｎ４文法】～たことがあります",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=ep3WyLddZvs",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ta-koto-ga-aru",
+        "level": "N4",
+        "title_ja": "〜たことがある",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb た-form (Past Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "ことがある"
+          }
+        ],
+        "meaning_en": "Have done ~ before (Past life experience)",
+        "meaning_ja": "今までに一度でも経験したことがあるかどうかを言うときの表現です。"
+      },
+      {
+        "slug": "hou-ga-ii",
+        "level": "N4",
+        "title_ja": "〜たほうがいい／〜ないほうがいい",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb た-form ／ ない-form"
+          },
+          {
+            "kind": "mark",
+            "text": "ほうがいい（です）"
+          }
+        ],
+        "meaning_en": "Had better do ~ / Should do ~ (Advice & recommendation)",
+        "meaning_ja": "相手にアドバイスをしたり、おすすめを伝えたりするときに使う表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "登る",
+        "reading": "のぼる",
+        "en": "to climb"
+      },
+      {
+        "word": "納豆",
+        "reading": "なっとう",
+        "en": "natto (fermented soybeans)"
+      },
+      {
+        "word": "一度",
+        "reading": "いちど",
+        "en": "once"
+      },
+      {
+        "word": "熱",
+        "reading": "ねつ",
+        "en": "fever"
+      },
+      {
+        "word": "病院",
+        "reading": "びょういん",
+        "en": "hospital"
+      },
+      {
+        "word": "無理",
+        "reading": "むり",
+        "en": "overdoing / unreasonable"
+      },
+      {
+        "word": "出発",
+        "reading": "しゅっぱつ",
+        "en": "departure"
+      },
+      {
+        "word": "確認する",
+        "reading": "かくにんする",
+        "en": "to confirm"
+      }
+    ]
+  }
+}

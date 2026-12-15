@@ -1,0 +1,86 @@
+{
+  "slug": "noni-contrast",
+  "level": "N4",
+  "title_ja": "〜のに（逆接・意外・不満）",
+  "reading_ja": "のに",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj / Noun + な"
+    },
+    {
+      "kind": "mark",
+      "text": "のに"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:noni-contrast"
+  ],
+  "linked_lecture_slug": "n4-node-noni",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "noni-contrast_1",
+      "ruby_html": "たくさん<ruby>勉強<rt>べんきょう</rt></ruby>したのに、テストに<ruby>合格<rt>ごうかく</rt></ruby>できませんでした。",
+      "plain_ja": "たくさん勉強したのに、テストに合格できませんでした。",
+      "audio_url": "/api/learn/media/courses/noni-contrast_1.mp3",
+      "vocab": [
+        {
+          "word": "合格する",
+          "reading": "ごうかくする",
+          "en": "to pass an exam"
+        }
+      ]
+    },
+    {
+      "id": "noni-contrast_2",
+      "ruby_html": "<ruby>日曜日<rt>にちようび</rt></ruby>なのに、<ruby>仕事<rt>しごと</rt></ruby>をしなければなりません。",
+      "plain_ja": "日曜日なのに、仕事をしなければなりません。",
+      "audio_url": "/api/learn/media/courses/noni-contrast_2.mp3",
+      "vocab": [
+        {
+          "word": "日曜日",
+          "reading": "にちようび",
+          "en": "Sunday"
+        },
+        {
+          "word": "仕事",
+          "reading": "しごと",
+          "en": "work"
+        }
+      ]
+    },
+    {
+      "id": "noni-contrast_3",
+      "ruby_html": "もう<ruby>春<rt>はる</rt></ruby>なのに、まだ<ruby>寒<rt>さむ</rt></ruby>いですね。",
+      "plain_ja": "もう春なのに、まだ寒いですね。",
+      "audio_url": "/api/learn/media/courses/noni-contrast_3.mp3",
+      "vocab": [
+        {
+          "word": "春",
+          "reading": "はる",
+          "en": "spring"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "lecture_id": "lec_n3_sambon_yoruto",
+  "slug": "n3-sambon-yoruto",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "14 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:ni-yoruto"
+  ],
+  "linked_course_slug": "ni-yoruto",
+  "linked_courses": [
+    "ni-yoruto"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-sambon-yoruto.webp",
+  "titles": {
+    "en": "N3 Information Sources: 〜によると〜そうだ",
+    "zh-Hans": "N3 传闻引述：「〜によると〜そうだ」搭配精讲",
+    "zh-Hant": "N3 传闻引述：「〜によると〜そうだ」搭配精讲",
+    "ja": "N3文法：「〜によると」と伝聞表現"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "Jud-jV4xIRE",
+      "video_title": "「よると」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=Jud-jV4xIRE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "Z2qzYu4ePhI",
+      "video_title": "【N3】QUARTET Lesson 4 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=Z2qzYu4ePhI",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ni-yoruto",
+        "level": "N3",
+        "title_ja": "〜によると／〜によれば",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Information Source (Noun)"
+          },
+          {
+            "kind": "mark",
+            "text": "によると／によれば 〜そうだ／〜ということだ"
+          }
+        ],
+        "meaning_en": "According to [source] ~ (Hearsay citation)",
+        "meaning_ja": "ニュース・天気予報・人からの話など、情報の出どころを示す表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "天気予報",
+        "reading": "てんきよほう",
+        "en": "weather forecast"
+      },
+      {
+        "word": "雪",
+        "reading": "ゆき",
+        "en": "snow"
+      },
+      {
+        "word": "話",
+        "reading": "はなし",
+        "en": "story / talk"
+      },
+      {
+        "word": "調査",
+        "reading": "ちょうさ",
+        "en": "survey"
+      },
+      {
+        "word": "減る",
+        "reading": "へる",
+        "en": "to decrease"
+      }
+    ]
+  }
+}

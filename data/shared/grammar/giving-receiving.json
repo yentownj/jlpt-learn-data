@@ -1,0 +1,83 @@
+{
+  "slug": "giving-receiving",
+  "level": "N4",
+  "title_ja": "〜てあげる／〜てくれる／〜てもらう",
+  "reading_ja": "授受表現",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb て-form"
+    },
+    {
+      "kind": "mark",
+      "text": "あげる（I→you）｜くれる（you→me）｜もらう（I receive）"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:giving-receiving"
+  ],
+  "linked_lecture_slug": "n4-giving-receiving",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "giving-receiving_1",
+      "ruby_html": "<ruby>友達<rt>ともだち</rt></ruby>が<ruby>駅<rt>えき</rt></ruby>まで<ruby>送<rt>おく</rt></ruby>ってくれました。",
+      "plain_ja": "友達が駅まで送ってくれました。",
+      "audio_url": "/api/learn/media/courses/giving-receiving_1.mp3",
+      "vocab": [
+        {
+          "word": "送る",
+          "reading": "おくる",
+          "en": "to see off / drive someone"
+        }
+      ]
+    },
+    {
+      "id": "giving-receiving_2",
+      "ruby_html": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>作文<rt>さくぶん</rt></ruby>を<ruby>直<rt>なお</rt></ruby>してもらいました。",
+      "plain_ja": "先生に作文を直してもらいました。",
+      "audio_url": "/api/learn/media/courses/giving-receiving_2.mp3",
+      "vocab": [
+        {
+          "word": "作文",
+          "reading": "さくぶん",
+          "en": "essay"
+        },
+        {
+          "word": "直す",
+          "reading": "なおす",
+          "en": "to correct"
+        }
+      ]
+    },
+    {
+      "id": "giving-receiving_3",
+      "ruby_html": "<ruby>妹<rt>いもうと</rt></ruby>に<ruby>英語<rt>えいご</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてあげました。",
+      "plain_ja": "妹に英語を教えてあげました。",
+      "audio_url": "/api/learn/media/courses/giving-receiving_3.mp3",
+      "vocab": [
+        {
+          "word": "妹",
+          "reading": "いもうと",
+          "en": "younger sister"
+        },
+        {
+          "word": "教える",
+          "reading": "おしえる",
+          "en": "to teach"
+        }
+      ]
+    }
+  ]
+}

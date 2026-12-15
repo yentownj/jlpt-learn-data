@@ -1,0 +1,87 @@
+{
+  "slug": "particle-no",
+  "level": "N5",
+  "title_ja": "〜の〜",
+  "reading_ja": "の",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Noun 1"
+    },
+    {
+      "kind": "particle",
+      "text": "の"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun 2"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:particle-no"
+  ],
+  "linked_lecture_slug": "n5-wa-desu-basics",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "particle-no_1",
+      "ruby_html": "これは<ruby>私<rt>わたし</rt></ruby>の<ruby>傘<rt>かさ</rt></ruby>です。",
+      "plain_ja": "これは私の傘です。",
+      "audio_url": "/api/learn/media/courses/particle-no_1.mp3",
+      "vocab": [
+        {
+          "word": "傘",
+          "reading": "かさ",
+          "en": "umbrella"
+        }
+      ]
+    },
+    {
+      "id": "particle-no_2",
+      "ruby_html": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>東京<rt>とうきょう</rt></ruby><ruby>大学<rt>だいがく</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+      "plain_ja": "田中さんは東京大学の先生です。",
+      "audio_url": "/api/learn/media/courses/particle-no_2.mp3",
+      "vocab": [
+        {
+          "word": "大学",
+          "reading": "だいがく",
+          "en": "university"
+        },
+        {
+          "word": "先生",
+          "reading": "せんせい",
+          "en": "teacher"
+        }
+      ]
+    },
+    {
+      "id": "particle-no_3",
+      "ruby_html": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>があります。",
+      "plain_ja": "机の上に本があります。",
+      "audio_url": "/api/learn/media/courses/particle-no_3.mp3",
+      "vocab": [
+        {
+          "word": "机",
+          "reading": "つくえ",
+          "en": "desk"
+        },
+        {
+          "word": "上",
+          "reading": "うえ",
+          "en": "on / top"
+        }
+      ]
+    }
+  ]
+}

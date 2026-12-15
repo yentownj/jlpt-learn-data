@@ -1,0 +1,153 @@
+{
+  "lecture_id": "lec_n5_wa_desu_basics",
+  "slug": "n5-wa-desu-basics",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "28 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:wa-desu",
+    "grammar:particle-no"
+  ],
+  "linked_course_slug": "wa-desu",
+  "linked_courses": [
+    "wa-desu",
+    "particle-no"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-wa-desu-basics.webp",
+  "titles": {
+    "en": "N5 Core: XはYです, Particle の & Sentence Basics",
+    "zh-Hans": "N5 核心：XはYです、助词「の」与基础句型",
+    "zh-Hant": "N5 核心：XはYです、助词「の」与基础句型",
+    "ja": "N5基礎：〜は〜です・助詞「の」の基本"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "GaQBL4XHuSo",
+      "video_title": "【N5】Genki 1 Lesson 1 Grammar Made Clear | XはYです・Question か・の Particle",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=GaQBL4XHuSo",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "3zRXvtDnev8",
+      "video_title": "【Ｎ５文法】～です・～じゃありません（名詞肯定・否定）",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=3zRXvtDnev8",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "wa-desu",
+        "level": "N5",
+        "title_ja": "〜は〜です",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Topic (N1)"
+          },
+          {
+            "kind": "particle",
+            "text": "は"
+          },
+          {
+            "kind": "noun",
+            "text": "Predicate (N2)"
+          },
+          {
+            "kind": "mark",
+            "text": "です"
+          }
+        ],
+        "meaning_en": "As for X, it is Y (Topic marker は + Polite copula です)",
+        "meaning_ja": "「〜は〜です」は、話題（トピック）を「は」で示し、「です」でていねいに説明する基本の形です。"
+      },
+      {
+        "slug": "particle-no",
+        "level": "N5",
+        "title_ja": "〜の〜",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Noun 1"
+          },
+          {
+            "kind": "particle",
+            "text": "の"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun 2"
+          }
+        ],
+        "meaning_en": "Modifier & Possession particle (N1's N2 / N2 of N1)",
+        "meaning_ja": "2つの名詞をつないで、所有・所属・内容などを表す助詞です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "私",
+        "reading": "わたし",
+        "en": "I / me"
+      },
+      {
+        "word": "学生",
+        "reading": "がくせい",
+        "en": "student"
+      },
+      {
+        "word": "日本語",
+        "reading": "にほんご",
+        "en": "Japanese language"
+      },
+      {
+        "word": "辞書",
+        "reading": "じしょ",
+        "en": "dictionary"
+      },
+      {
+        "word": "今日",
+        "reading": "きょう",
+        "en": "today"
+      },
+      {
+        "word": "土曜日",
+        "reading": "どようび",
+        "en": "Saturday"
+      },
+      {
+        "word": "傘",
+        "reading": "かさ",
+        "en": "umbrella"
+      },
+      {
+        "word": "大学",
+        "reading": "だいがく",
+        "en": "university"
+      },
+      {
+        "word": "先生",
+        "reading": "せんせい",
+        "en": "teacher"
+      },
+      {
+        "word": "机",
+        "reading": "つくえ",
+        "en": "desk"
+      },
+      {
+        "word": "上",
+        "reading": "うえ",
+        "en": "on / top"
+      }
+    ]
+  }
+}

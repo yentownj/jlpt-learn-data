@@ -1,0 +1,157 @@
+{
+  "lecture_id": "lec_n4_node_noni",
+  "slug": "n4-node-noni",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "24 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:node-reason",
+    "grammar:noni-contrast"
+  ],
+  "linked_course_slug": "node-reason",
+  "linked_courses": [
+    "node-reason",
+    "noni-contrast"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-node-noni.webp",
+  "titles": {
+    "en": "N4 Cause vs Contrast: 〜から / 〜ので vs 〜のに",
+    "zh-Hans": "N4 原因与逆接：〜から / 〜ので 与 〜のに 辨析",
+    "zh-Hant": "N4 原因与逆接：〜から / 〜ので 与 〜のに 辨析",
+    "ja": "N4理由と逆接：「から」「ので」と「のに」の使い分け"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "CJA9SRsf1w4",
+      "video_title": "【N4】Genki II Lesson 17 Japanese Grammar Made Clear 【Chat Removed】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=CJA9SRsf1w4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "PPJBKQBdvr0",
+      "video_title": "【Ｎ４文法】～ので",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=PPJBKQBdvr0",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "vAFZfMt4O0Q",
+      "video_title": "「から」？「ので」？/Stop Using \"から\" like That!",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=vAFZfMt4O0Q",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "node-reason",
+        "level": "N4",
+        "title_ja": "〜ので（客観的理由・丁寧な原因）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj / Noun + な"
+          },
+          {
+            "kind": "mark",
+            "text": "ので"
+          }
+        ],
+        "meaning_en": "Because ~ / Since ~ (Objective, softer, polite reason)",
+        "meaning_ja": "客観的で自然な原因・理由を表します。「から」よりやわらかく、ていねいな印象になります。"
+      },
+      {
+        "slug": "noni-contrast",
+        "level": "N4",
+        "title_ja": "〜のに（逆接・意外・不満）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj / Noun + な"
+          },
+          {
+            "kind": "mark",
+            "text": "のに"
+          }
+        ],
+        "meaning_en": "Even though ~ / Despite ~ (Unexpected result or frustration)",
+        "meaning_ja": "予想とちがう結果になったときの驚き・残念な気持ち・不満を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "混む",
+        "reading": "こむ",
+        "en": "to be crowded"
+      },
+      {
+        "word": "遅れる",
+        "reading": "おくれる",
+        "en": "to be late"
+      },
+      {
+        "word": "休み",
+        "reading": "やすみ",
+        "en": "day off / holiday"
+      },
+      {
+        "word": "便利",
+        "reading": "べんり",
+        "en": "convenient"
+      },
+      {
+        "word": "人気",
+        "reading": "にんき",
+        "en": "popularity"
+      },
+      {
+        "word": "合格する",
+        "reading": "ごうかくする",
+        "en": "to pass an exam"
+      },
+      {
+        "word": "日曜日",
+        "reading": "にちようび",
+        "en": "Sunday"
+      },
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "en": "work"
+      },
+      {
+        "word": "春",
+        "reading": "はる",
+        "en": "spring"
+      }
+    ]
+  }
+}

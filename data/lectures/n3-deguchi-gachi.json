@@ -1,0 +1,105 @@
+{
+  "lecture_id": "lec_n3_deguchi_gachi",
+  "slug": "n3-deguchi-gachi",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "14 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:gachi"
+  ],
+  "linked_course_slug": "gachi",
+  "linked_courses": [
+    "gachi"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-deguchi-gachi.webp",
+  "titles": {
+    "en": "N3 Negative Tendencies: 〜がち (Prone to / Tends to)",
+    "zh-Hans": "N3 消极倾向：「〜がち」与「〜やすい」辨析",
+    "zh-Hant": "N3 消极倾向：「〜がち」与「〜やすい」辨析",
+    "ja": "N3傾向表現：〜がち"
+  },
+  "sources": {
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "BFV1_8dMlSA",
+      "video_title": "【Ｎ３文法】～がち",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=BFV1_8dMlSA",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "ONoDHftxgAI",
+      "video_title": "「ほど」2【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=ONoDHftxgAI",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "S612olweVFs",
+      "video_title": "【N3】QUARTET Lesson 5 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=S612olweVFs",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "gachi",
+        "level": "N3",
+        "title_ja": "〜がち（悪い傾向）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます-stem"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun"
+          },
+          {
+            "kind": "mark",
+            "text": "がちだ／がちの／がちな"
+          }
+        ],
+        "meaning_en": "Tend to ~ / Prone to ~ (Undesirable tendency)",
+        "meaning_ja": "よくないことが何度も起きやすい傾向や状態を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "健康",
+        "reading": "けんこう",
+        "en": "health"
+      },
+      {
+        "word": "病気",
+        "reading": "びょうき",
+        "en": "illness"
+      },
+      {
+        "word": "梅雨",
+        "reading": "つゆ",
+        "en": "rainy season"
+      },
+      {
+        "word": "曇り",
+        "reading": "くもり",
+        "en": "cloudy"
+      }
+    ]
+  }
+}

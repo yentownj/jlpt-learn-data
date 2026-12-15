@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Through [medium/person] / Throughout [entire period]",
+  "explanation": "Two core meanings: (1) Via a medium, experience, or intermediary (SNSを通して知り合った = met through SNS); (2) Throughout an entire span of time (一年を通して暖かい = warm all year round).",
+  "pitfall": "を通じて sounds slightly more formal and can describe natural/passive connections, while を通して often feels a bit more intentional; in most JLPT items they are interchangeable.",
+  "examples": [
+    {
+      "gloss": "Music through, many friends were-made.",
+      "translation": "Through music, I made many friends."
+    },
+    {
+      "gloss": "This island one-year throughout warm.",
+      "translation": "This island is warm all year round."
+    },
+    {
+      "gloss": "Work through, important things many learned.",
+      "translation": "Through my work, I learned many important things."
+    }
+  ]
+}

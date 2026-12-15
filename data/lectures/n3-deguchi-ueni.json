@@ -1,0 +1,105 @@
+{
+  "lecture_id": "lec_n3_deguchi_ueni",
+  "slug": "n3-deguchi-ueni",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "15 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:ue-ni"
+  ],
+  "linked_course_slug": "ue-ni",
+  "linked_courses": [
+    "ue-ni"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-deguchi-ueni.webp",
+  "titles": {
+    "en": "N3 Stacking Points: 〜うえに (Not only ~, on top of that ~)",
+    "zh-Hans": "N3 递进累加：「〜うえに」句型与接续规则",
+    "zh-Hant": "N3 递进累加：「〜うえに」句型与接续规则",
+    "ja": "N3累加表現：〜うえに"
+  },
+  "sources": {
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "a9ZikIHE2l4",
+      "video_title": "【Ｎ３文法】～うえに",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=a9ZikIHE2l4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "I_SLrwOLXS4",
+      "video_title": "「すら」「さえ」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=I_SLrwOLXS4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "VMAxxzsyn-o",
+      "video_title": "【N3】QUARTET Lesson 5 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=VMAxxzsyn-o",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "ue-ni",
+        "level": "N3",
+        "title_ja": "〜うえに（累加）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な ／ Noun + の"
+          },
+          {
+            "kind": "mark",
+            "text": "うえに"
+          }
+        ],
+        "meaning_en": "Not only ~, but also ~ / On top of that ~",
+        "meaning_ja": "「Aだけでなく、さらにBも」と、同じ方向（良いこと＋良いこと、悪いこと＋悪いこと）の情報を重ねるときに使います。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "安い",
+        "reading": "やすい",
+        "en": "cheap"
+      },
+      {
+        "word": "風邪",
+        "reading": "かぜ",
+        "en": "cold (illness)"
+      },
+      {
+        "word": "財布",
+        "reading": "さいふ",
+        "en": "wallet"
+      },
+      {
+        "word": "親切",
+        "reading": "しんせつ",
+        "en": "kind"
+      }
+    ]
+  }
+}

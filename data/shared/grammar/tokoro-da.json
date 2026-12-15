@@ -1,0 +1,73 @@
+{
+  "slug": "tokoro-da",
+  "level": "N3",
+  "title_ja": "〜ところだ（動作の時点）",
+  "reading_ja": "ところだ",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V-dict (about to) / V-ている (right in the middle) / V-た (just finished)"
+    },
+    {
+      "kind": "mark",
+      "text": "ところだ"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:tokoro-da"
+  ],
+  "linked_lecture_slug": "n3-sambon-tokoro",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "tokoro-da_1",
+      "ruby_html": "これから<ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べるところです。",
+      "plain_ja": "これから昼ご飯を食べるところです。",
+      "audio_url": "/api/learn/media/courses/tokoro-da_1.mp3",
+      "vocab": [
+        {
+          "word": "昼ご飯",
+          "reading": "ひるごはん",
+          "en": "lunch"
+        }
+      ]
+    },
+    {
+      "id": "tokoro-da_2",
+      "ruby_html": "<ruby>今<rt>いま</rt></ruby>ちょうどレポートを<ruby>書<rt>か</rt></ruby>いているところです。",
+      "plain_ja": "今ちょうどレポートを書いているところです。",
+      "audio_url": "/api/learn/media/courses/tokoro-da_2.mp3",
+      "vocab": [
+        {
+          "word": "ちょうど",
+          "reading": "ちょうど",
+          "en": "just / right"
+        }
+      ]
+    },
+    {
+      "id": "tokoro-da_3",
+      "ruby_html": "たった<ruby>今<rt>いま</rt></ruby>、<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたところです。",
+      "plain_ja": "たった今、駅に着いたところです。",
+      "audio_url": "/api/learn/media/courses/tokoro-da_3.mp3",
+      "vocab": [
+        {
+          "word": "たった今",
+          "reading": "たったいま",
+          "en": "just now"
+        }
+      ]
+    }
+  ]
+}

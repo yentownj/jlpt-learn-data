@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "It does not mean that ~ / Not necessarily ~ (Partial negation)",
+  "explanation": "Softens a negation by clarifying that while something might look true on the surface, it is not completely or necessarily the case ('It's not that I dislike it, I'm just full').",
+  "pitfall": "Do NOT confuse 〜わけではない ('it doesn't mean ~') with 〜わけにはいかない ('cannot do ~ due to social/moral reasons') or 〜わけがない ('there is no way ~').",
+  "examples": [
+    {
+      "gloss": "Japanese food dislike-mean-not but, sashimi a-bit weak-at.",
+      "translation": "It's not that I dislike Japanese food, I'm just not great with sashimi."
+    },
+    {
+      "gloss": "Expensive things necessarily good mean-not.",
+      "translation": "Expensive things are not necessarily good."
+    },
+    {
+      "gloss": "Free mean-not-is but, will-help.",
+      "translation": "It's not that I'm free, but I'll gladly help you."
+    }
+  ]
+}

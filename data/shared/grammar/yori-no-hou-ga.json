@@ -1,0 +1,99 @@
+{
+  "slug": "yori-no-hou-ga",
+  "level": "N5",
+  "title_ja": "AはBより〜／AとBとどちらが〜",
+  "reading_ja": "より・ほうが",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "A は B"
+    },
+    {
+      "kind": "particle",
+      "text": "より"
+    },
+    {
+      "kind": "adj",
+      "text": "Adjective"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "A のほうが"
+    },
+    {
+      "kind": "adj",
+      "text": "Adjective"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:yori-no-hou-ga"
+  ],
+  "linked_lecture_slug": "n5-comparison-tai",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "yori-no-hou-ga_1",
+      "ruby_html": "<ruby>飛行機<rt>ひこうき</rt></ruby>は<ruby>電車<rt>でんしゃ</rt></ruby>より<ruby>速<rt>はや</rt></ruby>いです。",
+      "plain_ja": "飛行機は電車より速いです。",
+      "audio_url": "/api/learn/media/courses/yori-no-hou-ga_1.mp3",
+      "vocab": [
+        {
+          "word": "飛行機",
+          "reading": "ひこうき",
+          "en": "airplane"
+        },
+        {
+          "word": "速い",
+          "reading": "はやい",
+          "en": "fast"
+        }
+      ]
+    },
+    {
+      "id": "yori-no-hou-ga_2",
+      "ruby_html": "<ruby>夏<rt>なつ</rt></ruby>と<ruby>冬<rt>ふゆ</rt></ruby>とどちらが<ruby>好<rt>す</rt></ruby>きですか。",
+      "plain_ja": "夏と冬とどちらが好きですか。",
+      "audio_url": "/api/learn/media/courses/yori-no-hou-ga_2.mp3",
+      "vocab": [
+        {
+          "word": "夏",
+          "reading": "なつ",
+          "en": "summer"
+        },
+        {
+          "word": "冬",
+          "reading": "ふゆ",
+          "en": "winter"
+        }
+      ]
+    },
+    {
+      "id": "yori-no-hou-ga_3",
+      "ruby_html": "<ruby>私<rt>わたし</rt></ruby>は<ruby>冬<rt>ふゆ</rt></ruby>のほうが<ruby>好<rt>す</rt></ruby>きです。",
+      "plain_ja": "私は冬のほうが好きです。",
+      "audio_url": "/api/learn/media/courses/yori-no-hou-ga_3.mp3",
+      "vocab": [
+        {
+          "word": "好き",
+          "reading": "すき",
+          "en": "like / fond of"
+        }
+      ]
+    }
+  ]
+}

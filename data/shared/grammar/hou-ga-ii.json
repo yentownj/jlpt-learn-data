@@ -1,0 +1,83 @@
+{
+  "slug": "hou-ga-ii",
+  "level": "N4",
+  "title_ja": "〜たほうがいい／〜ないほうがいい",
+  "reading_ja": "たほうがいい",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb た-form ／ ない-form"
+    },
+    {
+      "kind": "mark",
+      "text": "ほうがいい（です）"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:hou-ga-ii"
+  ],
+  "linked_lecture_slug": "n4-experience-advice",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "hou-ga-ii_1",
+      "ruby_html": "<ruby>熱<rt>ねつ</rt></ruby>があるなら、<ruby>病院<rt>びょういん</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ったほうがいいですよ。",
+      "plain_ja": "熱があるなら、病院へ行ったほうがいいですよ。",
+      "audio_url": "/api/learn/media/courses/hou-ga-ii_1.mp3",
+      "vocab": [
+        {
+          "word": "熱",
+          "reading": "ねつ",
+          "en": "fever"
+        },
+        {
+          "word": "病院",
+          "reading": "びょういん",
+          "en": "hospital"
+        }
+      ]
+    },
+    {
+      "id": "hou-ga-ii_2",
+      "ruby_html": "あまり<ruby>無理<rt>むり</rt></ruby>をしないほうがいいです。",
+      "plain_ja": "あまり無理をしないほうがいいです。",
+      "audio_url": "/api/learn/media/courses/hou-ga-ii_2.mp3",
+      "vocab": [
+        {
+          "word": "無理",
+          "reading": "むり",
+          "en": "overdoing / unreasonable"
+        }
+      ]
+    },
+    {
+      "id": "hou-ga-ii_3",
+      "ruby_html": "<ruby>出発<rt>しゅっぱつ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にもう一度<ruby>確認<rt>かくにん</rt></ruby>したほうがいい。",
+      "plain_ja": "出発の前にもう一度確認したほうがいい。",
+      "audio_url": "/api/learn/media/courses/hou-ga-ii_3.mp3",
+      "vocab": [
+        {
+          "word": "出発",
+          "reading": "しゅっぱつ",
+          "en": "departure"
+        },
+        {
+          "word": "確認する",
+          "reading": "かくにんする",
+          "en": "to confirm"
+        }
+      ]
+    }
+  ]
+}

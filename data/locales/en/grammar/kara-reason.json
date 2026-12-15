@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Because ~ / So ~ (Subjective reason or justification)",
+  "explanation": "Attach から right after the reason clause (either polite 〜ます/〜です or plain form). から is great for personal reasons, opinions, invitations, and requests ('Because it's hot, let's open the window').",
+  "pitfall": "In Japanese, the reason clause comes FIRST and the result comes SECOND — the reverse of English 'I stayed home because it rained'.",
+  "examples": [
+    {
+      "gloss": "Hot-is because, window let's-open.",
+      "translation": "Because it's hot, let's open the window."
+    },
+    {
+      "gloss": "Time exists-not because, taxi-by go.",
+      "translation": "Since we have no time, I will go by taxi."
+    },
+    {
+      "gloss": "Tomorrow test exists because, early sleep.",
+      "translation": "I'll go to bed early because I have a test tomorrow."
+    }
+  ]
+}

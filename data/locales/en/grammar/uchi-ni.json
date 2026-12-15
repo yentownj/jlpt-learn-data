@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "While ~ (before the state changes) / During ~ (a gradual change occurs)",
+  "explanation": "Has two major N3 uses: (1) 'Do X before state A disappears' (温かいうちに食べて = eat while it's still warm; 忘れないうちにメモする = take notes before forgetting). (2) 'While doing A, B naturally happened' (話しているうちに仲良くなった).",
+  "pitfall": "Contrast with 間に: うちに implies urgency because the window will close (cold soup, sunset, forgetting), OR a spontaneous change happening during an action.",
+  "examples": [
+    {
+      "gloss": "Food warm while, please eat.",
+      "translation": "Please eat while the food is still warm."
+    },
+    {
+      "gloss": "Forget-not while, notebook-in note-in-advance.",
+      "translation": "I'll jot it down in my notebook before I forget."
+    },
+    {
+      "gloss": "Japanese-in speaking while, gradually got-used-to.",
+      "translation": "While speaking Japanese, I gradually got used to it."
+    }
+  ]
+}

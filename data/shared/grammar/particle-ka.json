@@ -1,0 +1,82 @@
+{
+  "slug": "particle-ka",
+  "level": "N5",
+  "title_ja": "〜か（疑問・選択）",
+  "reading_ja": "か",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Polite Sentence (〜です／〜ます)"
+    },
+    {
+      "kind": "mark",
+      "text": "か"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:particle-ka"
+  ],
+  "linked_lecture_slug": "n5-particle-ka-mo",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "particle-ka_1",
+      "ruby_html": "すみません、<ruby>駅<rt>えき</rt></ruby>はどこですか。",
+      "plain_ja": "すみません、駅はどこですか。",
+      "audio_url": "/api/learn/media/courses/particle-ka_1.mp3",
+      "vocab": [
+        {
+          "word": "駅",
+          "reading": "えき",
+          "en": "station"
+        }
+      ]
+    },
+    {
+      "id": "particle-ka_2",
+      "ruby_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しますか。",
+      "plain_ja": "毎日日本語を勉強しますか。",
+      "audio_url": "/api/learn/media/courses/particle-ka_2.mp3",
+      "vocab": [
+        {
+          "word": "毎日",
+          "reading": "まいにち",
+          "en": "every day"
+        },
+        {
+          "word": "勉強する",
+          "reading": "べんきょうする",
+          "en": "to study"
+        }
+      ]
+    },
+    {
+      "id": "particle-ka_3",
+      "ruby_html": "コーヒーかお<ruby>茶<rt>ちゃ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みませんか。",
+      "plain_ja": "コーヒーかお茶を飲みませんか。",
+      "audio_url": "/api/learn/media/courses/particle-ka_3.mp3",
+      "vocab": [
+        {
+          "word": "お茶",
+          "reading": "おちゃ",
+          "en": "tea"
+        },
+        {
+          "word": "飲む",
+          "reading": "のむ",
+          "en": "to drink"
+        }
+      ]
+    }
+  ]
+}

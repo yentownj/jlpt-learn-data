@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Polite present/future & past verb endings",
+  "explanation": "Japanese does not separate present and future tense: 〜ます covers both habitual actions ('I eat') and future actions ('I will eat'). Change ます → ません (negative), ました (past), ませんでした (past negative).",
+  "pitfall": "Be careful with Group 1 (u-verbs) vs Group 2 (ru-verbs): 帰る (kaeru) ends in -eru yet is a Group 1 verb → 帰ります, NOT 帰ます!",
+  "examples": [
+    {
+      "gloss": "Every-morning 7-o'clock-at wake-up.",
+      "translation": "I wake up at 7 o'clock every morning."
+    },
+    {
+      "gloss": "Yesterday TV watched-not.",
+      "translation": "I did not watch TV yesterday."
+    },
+    {
+      "gloss": "Tomorrow friend-with movie will-watch.",
+      "translation": "I will watch a movie with a friend tomorrow."
+    }
+  ]
+}

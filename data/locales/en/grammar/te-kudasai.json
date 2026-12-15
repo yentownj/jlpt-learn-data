@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Please do ~ (Polite request / instruction)",
+  "explanation": "Attach ください to the て-form of a verb to make a polite request or give friendly instructions. Its negative counterpart 'Please do not ~' is formed with Verb ない-form + でください.",
+  "pitfall": "To superiors in formal business settings, 〜てください can sound slightly directive; prefer 〜ていただけますか or お〜ください.",
+  "examples": [
+    {
+      "gloss": "Here-at name write-please.",
+      "translation": "Please write your name here."
+    },
+    {
+      "gloss": "A-little more slowly speak-please.",
+      "translation": "Please speak a little more slowly."
+    },
+    {
+      "gloss": "Here-at photo take-not-please.",
+      "translation": "Please do not take photos here."
+    }
+  ]
+}

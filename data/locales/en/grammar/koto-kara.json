@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Because of the fact that ~ / From the fact that ~ (Origin or basis of judgment)",
+  "explanation": "Explains the origin of a name/custom ('Because it looks like X, it is called Y') or the objective evidence behind a conclusion ('From the fact that lights are off, nobody seems to be home').",
+  "pitfall": "Primarily a written/explanatory expression. Avoid using 〜ことから for casual personal excuses ('I was late because I overslept').",
+  "examples": [
+    {
+      "gloss": "This flower star's shape resembles fact-from, Star-Flower called-is.",
+      "translation": "Because this flower resembles the shape of a star, it is called 'Star Flower'."
+    },
+    {
+      "gloss": "Room's light off-is fact-from, nobody-is fact understood.",
+      "translation": "From the fact that the room light was off, I realized nobody was there."
+    },
+    {
+      "gloss": "Slight misunderstanding existed fact-from, big fight became.",
+      "translation": "Starting from a slight misunderstanding, it turned into a big argument."
+    }
+  ]
+}

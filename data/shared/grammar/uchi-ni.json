@@ -1,0 +1,86 @@
+{
+  "slug": "uchi-ni",
+  "level": "N3",
+  "title_ja": "〜うちに（状態が変わらない間）",
+  "reading_ja": "うちに",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V-dict / V-ている / V-ない"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "adj",
+      "text": "い-adj / な-adj+な / N+の"
+    },
+    {
+      "kind": "mark",
+      "text": "うちに"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:uchi-ni"
+  ],
+  "linked_lecture_slug": "n3-uchi-ni",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "uchi-ni_1",
+      "ruby_html": "<ruby>料理<rt>りょうり</rt></ruby>が<ruby>温<rt>あたた</rt></ruby>かいうちに、どうぞ<ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がってください。",
+      "plain_ja": "料理が温かいうちに、どうぞ召し上がってください。",
+      "audio_url": "/api/learn/media/courses/uchi-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "温かい",
+          "reading": "あたたかい",
+          "en": "warm"
+        },
+        {
+          "word": "召し上がる",
+          "reading": "めしあがる",
+          "en": "to eat (honorific)"
+        }
+      ]
+    },
+    {
+      "id": "uchi-ni_2",
+      "ruby_html": "<ruby>忘<rt>わす</rt></ruby>れないうちに、ノートにメモしておきます。",
+      "plain_ja": "忘れないうちに、ノートにメモしておきます。",
+      "audio_url": "/api/learn/media/courses/uchi-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "忘れる",
+          "reading": "わすれる",
+          "en": "to forget"
+        }
+      ]
+    },
+    {
+      "id": "uchi-ni_3",
+      "ruby_html": "<ruby>日本語<rt>にほんご</rt></ruby>で<ruby>話<rt>はな</rt></ruby>しているうちに、だんだん<ruby>慣<rt>な</rt></ruby>れてきた。",
+      "plain_ja": "日本語で話しているうちに、だんだん慣れてきた。",
+      "audio_url": "/api/learn/media/courses/uchi-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "慣れる",
+          "reading": "なれる",
+          "en": "to get used to"
+        }
+      ]
+    }
+  ]
+}

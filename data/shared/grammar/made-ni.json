@@ -1,0 +1,91 @@
+{
+  "slug": "made-ni",
+  "level": "N4",
+  "title_ja": "〜までに（期限）",
+  "reading_ja": "までに",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Time / Event"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V-dict"
+    },
+    {
+      "kind": "mark",
+      "text": "までに"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:made-ni"
+  ],
+  "linked_lecture_slug": "n4-sugiru-made-ni",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "made-ni_1",
+      "ruby_html": "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>金曜日<rt>きんようび</rt></ruby>までにレポートを<ruby>出<rt>だ</rt></ruby>してください。",
+      "plain_ja": "来週の金曜日までにレポートを出してください。",
+      "audio_url": "/api/learn/media/courses/made-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "金曜日",
+          "reading": "きんようび",
+          "en": "Friday"
+        },
+        {
+          "word": "出す",
+          "reading": "だす",
+          "en": "to submit"
+        }
+      ]
+    },
+    {
+      "id": "made-ni_2",
+      "ruby_html": "<ruby>授業<rt>じゅぎょう</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まるまでに<ruby>教室<rt>きょうしつ</rt></ruby>へ<ruby>入<rt>はい</rt></ruby>ってください。",
+      "plain_ja": "授業が始まるまでに教室へ入ってください。",
+      "audio_url": "/api/learn/media/courses/made-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "授業",
+          "reading": "じゅぎょう",
+          "en": "class"
+        },
+        {
+          "word": "教室",
+          "reading": "きょうしつ",
+          "en": "classroom"
+        }
+      ]
+    },
+    {
+      "id": "made-ni_3",
+      "ruby_html": "十<ruby>時<rt>じ</rt></ruby>までに<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>ります。",
+      "plain_ja": "十時までに家へ帰ります。",
+      "audio_url": "/api/learn/media/courses/made-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "帰る",
+          "reading": "かえる",
+          "en": "to return home"
+        }
+      ]
+    }
+  ]
+}

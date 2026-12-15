@@ -1,0 +1,81 @@
+{
+  "slug": "sugiru",
+  "level": "N4",
+  "title_ja": "〜すぎる（過度）",
+  "reading_ja": "すぎる",
+  "freq_stars": 4,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ます-stem"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "adj",
+      "text": "い-adj (drop い) ／ な-adj (stem)"
+    },
+    {
+      "kind": "mark",
+      "text": "すぎる"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:sugiru"
+  ],
+  "linked_lecture_slug": "n4-sugiru-made-ni",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "sugiru_1",
+      "ruby_html": "<ruby>昨日<rt>きのう</rt></ruby>はお<ruby>酒<rt>さけ</rt></ruby>を<ruby>飲<rt>の</rt></ruby>みすぎました。",
+      "plain_ja": "昨日はお酒を飲みすぎました。",
+      "audio_url": "/api/learn/media/courses/sugiru_1.mp3",
+      "vocab": [
+        {
+          "word": "お酒",
+          "reading": "おさけ",
+          "en": "alcohol"
+        }
+      ]
+    },
+    {
+      "id": "sugiru_2",
+      "ruby_html": "この<ruby>部屋<rt>へや</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>には<ruby>広<rt>ひろ</rt></ruby>すぎます。",
+      "plain_ja": "この部屋は私には広すぎます。",
+      "audio_url": "/api/learn/media/courses/sugiru_2.mp3",
+      "vocab": [
+        {
+          "word": "広い",
+          "reading": "ひろい",
+          "en": "spacious"
+        }
+      ]
+    },
+    {
+      "id": "sugiru_3",
+      "ruby_html": "<ruby>説明<rt>せつめい</rt></ruby>が<ruby>複雑<rt>ふくざつ</rt></ruby>すぎて、よく<ruby>分<rt>わ</rt></ruby>かりませんでした。",
+      "plain_ja": "説明が複雑すぎて、よく分かりませんでした。",
+      "audio_url": "/api/learn/media/courses/sugiru_3.mp3",
+      "vocab": [
+        {
+          "word": "複雑",
+          "reading": "ふくざつ",
+          "en": "complicated"
+        }
+      ]
+    }
+  ]
+}

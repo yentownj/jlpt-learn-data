@@ -1,0 +1,86 @@
+{
+  "slug": "okage-de",
+  "level": "N3",
+  "title_ja": "〜おかげで／〜おかげだ",
+  "reading_ja": "おかげで",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な ／ Noun + の"
+    },
+    {
+      "kind": "mark",
+      "text": "おかげで／おかげだ"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:okage-de"
+  ],
+  "linked_lecture_slug": "n3-okage-sei",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "okage-de_1",
+      "ruby_html": "<ruby>先生<rt>せんせい</rt></ruby>のおかげで、JLPTに<ruby>合格<rt>ごうかく</rt></ruby>できました。",
+      "plain_ja": "先生のおかげで、JLPTに合格できました。",
+      "audio_url": "/api/learn/media/courses/okage-de_1.mp3",
+      "vocab": [
+        {
+          "word": "合格",
+          "reading": "ごうかく",
+          "en": "passing an exam"
+        }
+      ]
+    },
+    {
+      "id": "okage-de_2",
+      "ruby_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>運動<rt>うんどう</rt></ruby>したおかげで、<ruby>体<rt>からだ</rt></ruby>が<ruby>丈夫<rt>じょうぶ</rt></ruby>になった。",
+      "plain_ja": "毎日運動したおかげで、体が丈夫になった。",
+      "audio_url": "/api/learn/media/courses/okage-de_2.mp3",
+      "vocab": [
+        {
+          "word": "運動する",
+          "reading": "うんどうする",
+          "en": "to exercise"
+        },
+        {
+          "word": "丈夫",
+          "reading": "じょうぶ",
+          "en": "healthy / sturdy"
+        }
+      ]
+    },
+    {
+      "id": "okage-de_3",
+      "ruby_html": "<ruby>天気<rt>てんき</rt></ruby>がよかったおかげで、いい<ruby>写真<rt>しゃしん</rt></ruby>がたくさん<ruby>撮<rt>と</rt></ruby>れた。",
+      "plain_ja": "天気がよかったおかげで、いい写真がたくさん撮れた。",
+      "audio_url": "/api/learn/media/courses/okage-de_3.mp3",
+      "vocab": [
+        {
+          "word": "天気",
+          "reading": "てんき",
+          "en": "weather"
+        }
+      ]
+    }
+  ]
+}

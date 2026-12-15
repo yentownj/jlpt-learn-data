@@ -1,0 +1,105 @@
+{
+  "lecture_id": "lec_n3_uchi_ni",
+  "slug": "n3-uchi-ni",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "20 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:uchi-ni"
+  ],
+  "linked_course_slug": "uchi-ni",
+  "linked_courses": [
+    "uchi-ni"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-uchi-ni.webp",
+  "titles": {
+    "en": "N3 Time Window: 〜うちに (While / Before it changes)",
+    "zh-Hans": "N3 时间窗口：趁着「〜うちに」核心考点精讲",
+    "zh-Hant": "N3 时间窗口：趁着「〜うちに」核心考点精讲",
+    "ja": "N3時間表現：〜うちに（変わらない間に）"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "k2glmlVkQ0Y",
+      "video_title": "【N3】QUARTET Lesson 2 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=k2glmlVkQ0Y",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "zRDINPcshiM",
+      "video_title": "【Ｎ３文法】～うちに",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=zRDINPcshiM",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "dq545ol5lKA",
+      "video_title": "「始める」・「終わる」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=dq545ol5lKA",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "uchi-ni",
+        "level": "N3",
+        "title_ja": "〜うちに（状態が変わらない間）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V-dict / V-ている / V-ない"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "adj",
+            "text": "い-adj / な-adj+な / N+の"
+          },
+          {
+            "kind": "mark",
+            "text": "うちに"
+          }
+        ],
+        "meaning_en": "While ~ (before the state changes) / During ~ (a gradual change occurs)",
+        "meaning_ja": "①「ある状態が変わらない前に〜する」、②「〜している間に自然に変化が起きる」の2つの意味があります。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "温かい",
+        "reading": "あたたかい",
+        "en": "warm"
+      },
+      {
+        "word": "召し上がる",
+        "reading": "めしあがる",
+        "en": "to eat (honorific)"
+      },
+      {
+        "word": "忘れる",
+        "reading": "わすれる",
+        "en": "to forget"
+      },
+      {
+        "word": "慣れる",
+        "reading": "なれる",
+        "en": "to get used to"
+      }
+    ]
+  }
+}

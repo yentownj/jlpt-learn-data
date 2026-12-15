@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Passive voice ('be done by ~' & adversity passive)",
+  "explanation": "Marks the receiver of an action as the topic, with the doer marked by に (先生に褒められた = was praised by the teacher). Uniquely, Japanese also has an 'adversity passive' for intransitive verbs when someone's action inconveniences you (雨に降られた = got rained on).",
+  "pitfall": "For ru-verbs, the passive form looks identical to the potential form (食べられる). Use particles to distinguish: ケーキが食べられる (potential: can eat) vs 弟にケーキを食べられた (passive: had my cake eaten by brother).",
+  "examples": [
+    {
+      "gloss": "Teacher-by praised-being, very happy-was.",
+      "translation": "I was praised by my teacher and felt very happy."
+    },
+    {
+      "gloss": "Return way-on rain-by was-fallen-on.",
+      "translation": "I got caught in the rain on my way home."
+    },
+    {
+      "gloss": "This building 100-years ago was-built.",
+      "translation": "This building was built 100 years ago."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Timing of an action: about to / right in the middle of / just finished",
+  "explanation": "The tense of the verb before ところ pinpoints the exact stage of an action: 食べるところ = just about to eat; 食べているところ = right in the middle of eating; 食べたところ = just finished eating moments ago.",
+  "pitfall": "Contrast V-たばかり vs V-たところ: たところ strictly means seconds/minutes ago, whereas たばかり is subjective ('I just arrived in Japan [last month]').",
+  "examples": [
+    {
+      "gloss": "From-now lunch eat-about-to-point-is.",
+      "translation": "I'm just about to eat lunch."
+    },
+    {
+      "gloss": "Now right report writing-point-is.",
+      "translation": "I am right in the middle of writing the report."
+    },
+    {
+      "gloss": "Just now, station-at arrived-point-is.",
+      "translation": "I have literally just arrived at the station."
+    }
+  ]
+}

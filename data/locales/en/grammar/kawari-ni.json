@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Instead of ~ / In exchange for ~ / Although ~ (trade-off)",
+  "explanation": "Covers three closely connected ideas: (1) Substitution (母のかわりに料理する = cook instead of Mom); (2) Exchange (英語を教えるかわりに日本語を教えて = teach me Japanese in return for English); (3) Trade-off ('small, but in exchange it's cheap').",
+  "pitfall": "For Noun + のかわりに, never drop の! Before verbs, use plain form (行くかわりに / 食べたかわりに).",
+  "examples": [
+    {
+      "gloss": "Today manager's instead-of I meeting-at attend.",
+      "translation": "Today I will attend the meeting in place of the department manager."
+    },
+    {
+      "gloss": "English teach in-exchange-for, Japanese teach-please.",
+      "translation": "In exchange for teaching you English, please teach me Japanese."
+    },
+    {
+      "gloss": "This apartment narrow in-return, rent very cheap.",
+      "translation": "This apartment is small, but on the other hand the rent is very cheap."
+    }
+  ]
+}

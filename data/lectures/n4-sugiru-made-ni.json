@@ -1,0 +1,142 @@
+{
+  "lecture_id": "lec_n4_sugiru_made_ni",
+  "slug": "n4-sugiru-made-ni",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "27 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:made-ni",
+    "grammar:sugiru"
+  ],
+  "linked_course_slug": "made-ni",
+  "linked_courses": [
+    "made-ni",
+    "sugiru"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-sugiru-made-ni.webp",
+  "titles": {
+    "en": "N4 Deadlines (〜までに), Excess (〜すぎる) & Politeness",
+    "zh-Hans": "N4 期限「〜までに」与过度「〜すぎる」",
+    "zh-Hant": "N4 期限「〜までに」与过度「〜すぎる」",
+    "ja": "N4期限と程度：〜までに・〜すぎる"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "j-bn8NmqwEE",
+      "video_title": "【N4】Genki II Lesson 19 Japanese Grammar Made Clear | Honorifics in Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=j-bn8NmqwEE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "tq7OQec7Dnc",
+      "video_title": "【Ｎ４文法】～までに",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=tq7OQec7Dnc",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "made-ni",
+        "level": "N4",
+        "title_ja": "〜までに（期限）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Time / Event"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "V-dict"
+          },
+          {
+            "kind": "mark",
+            "text": "までに"
+          }
+        ],
+        "meaning_en": "By [deadline] (Limit for completing a one-time action)",
+        "meaning_ja": "ある動作を終わらせる「しめきり（期限）」を表す表現です。"
+      },
+      {
+        "slug": "sugiru",
+        "level": "N4",
+        "title_ja": "〜すぎる（過度）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ます-stem"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "adj",
+            "text": "い-adj (drop い) ／ な-adj (stem)"
+          },
+          {
+            "kind": "mark",
+            "text": "すぎる"
+          }
+        ],
+        "meaning_en": "Too much ~ / Excessively ~",
+        "meaning_ja": "量や程度が普通をこえて「多すぎる・やりすぎる」ことを表す表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "金曜日",
+        "reading": "きんようび",
+        "en": "Friday"
+      },
+      {
+        "word": "出す",
+        "reading": "だす",
+        "en": "to submit"
+      },
+      {
+        "word": "授業",
+        "reading": "じゅぎょう",
+        "en": "class"
+      },
+      {
+        "word": "教室",
+        "reading": "きょうしつ",
+        "en": "classroom"
+      },
+      {
+        "word": "帰る",
+        "reading": "かえる",
+        "en": "to return home"
+      },
+      {
+        "word": "お酒",
+        "reading": "おさけ",
+        "en": "alcohol"
+      },
+      {
+        "word": "広い",
+        "reading": "ひろい",
+        "en": "spacious"
+      },
+      {
+        "word": "複雑",
+        "reading": "ふくざつ",
+        "en": "complicated"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "lecture_id": "lec_n3_deguchi_kawarini",
+  "slug": "n3-deguchi-kawarini",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "16 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:kawari-ni"
+  ],
+  "linked_course_slug": "kawari-ni",
+  "linked_courses": [
+    "kawari-ni"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-deguchi-kawarini.webp",
+  "titles": {
+    "en": "N3 Substitution & Trade-offs: 〜かわりに",
+    "zh-Hans": "N3 替代与交换：「〜かわりに」三大用法精讲",
+    "zh-Hant": "N3 替代与交换：「〜かわりに」三大用法精讲",
+    "ja": "N3対比と交換：〜かわりに"
+  },
+  "sources": {
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "YBObzpUsgiw",
+      "video_title": "【Ｎ３文法】～かわりに",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=YBObzpUsgiw",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "WYYk4JBZKxs",
+      "video_title": "「いえば」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=WYYk4JBZKxs",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "yfjh9KQvP8w",
+      "video_title": "【N3】QUARTET Lesson 6 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=yfjh9KQvP8w",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "kawari-ni",
+        "level": "N3",
+        "title_ja": "〜かわりに（代替・交換・対比）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb Plain"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun + の"
+          },
+          {
+            "kind": "mark",
+            "text": "かわりに"
+          }
+        ],
+        "meaning_en": "Instead of ~ / In exchange for ~ / Although ~ (trade-off)",
+        "meaning_ja": "①代理・交代（〜の代わりに）、②交換（お返しに）、③長所と短所のバランス（〜だが、そのかわり）の3つの意味があります。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "部長",
+        "reading": "ぶちょう",
+        "en": "department manager"
+      },
+      {
+        "word": "出席する",
+        "reading": "しゅっせきする",
+        "en": "to attend"
+      },
+      {
+        "word": "英語",
+        "reading": "えいご",
+        "en": "English"
+      },
+      {
+        "word": "狭い",
+        "reading": "せまい",
+        "en": "narrow / small"
+      },
+      {
+        "word": "家賃",
+        "reading": "やちん",
+        "en": "rent"
+      }
+    ]
+  }
+}

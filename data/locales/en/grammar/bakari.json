@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Nothing but ~ (excessive repetition) / Just finished ~",
+  "explanation": "Depending on what precedes it: (1) N / V-て + ばかりいる = 'does nothing but X' (often critical/exasperated). (2) V-た + ばかり = 'just did X recently' (subjective feeling of recency).",
+  "pitfall": "Notice the particle: with てばかりいる, the verb takes て-form (遊んでばかりいる = does nothing but play). Do NOT mix up V-たばかり (just did) with V-てばかり (always doing).",
+  "examples": [
+    {
+      "gloss": "Younger-brother every-day games doing-only-is.",
+      "translation": "My younger brother does nothing but play video games every day."
+    },
+    {
+      "gloss": "Last-week bought-just smartphone broke-regrettably.",
+      "translation": "The smartphone I just bought last week broke."
+    },
+    {
+      "gloss": "Sweet things-only eating-if, body-for good-not.",
+      "translation": "If you eat nothing but sweets, it won't be good for your health."
+    }
+  ]
+}

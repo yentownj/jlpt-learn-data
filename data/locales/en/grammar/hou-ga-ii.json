@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Had better do ~ / Should do ~ (Advice & recommendation)",
+  "explanation": "Gives concrete advice or a strong recommendation. Notice the quirk: affirmative advice uses the PAST た-form (休んだほうがいい), while negative advice uses the ない-form (無理しないほうがいい).",
+  "pitfall": "Avoid using 〜たほうがいい directly to a boss or senior, as it can sound bossy. Use 〜たらどうですか or 〜てはいかがでしょうか instead.",
+  "examples": [
+    {
+      "gloss": "Fever exists if, hospital-to went side good-is.",
+      "translation": "If you have a fever, you had better go to the hospital."
+    },
+    {
+      "gloss": "Too-much overdoing not-do side good-is.",
+      "translation": "You shouldn't push yourself too hard."
+    },
+    {
+      "gloss": "Departure's before one-more-time checked side good.",
+      "translation": "It's better to double-check before departing."
+    }
+  ]
+}

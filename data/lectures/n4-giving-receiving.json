@@ -1,0 +1,92 @@
+{
+  "lecture_id": "lec_n4_giving_receiving",
+  "slug": "n4-giving-receiving",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "31 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:giving-receiving"
+  ],
+  "linked_course_slug": "giving-receiving",
+  "linked_courses": [
+    "giving-receiving"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-giving-receiving.webp",
+  "titles": {
+    "en": "N4 Giving & Receiving Favors: てあげる・てくれる・てもらう",
+    "zh-Hans": "N4 授受表现：てあげる / てくれる / てもらう 完全攻略",
+    "zh-Hant": "N4 授受表现：てあげる / てくれる / てもらう 完全攻略",
+    "ja": "N4授受表現：〜てあげる・〜てくれる・〜てもらう"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "YiMChZ5egFc",
+      "video_title": "【N4】Genki II Lesson 16 Japanese Grammar Made Clear 【Chat Removed】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=YiMChZ5egFc",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "Teca_tEu3IM",
+      "video_title": "【Ｎ４文法】～ほうがいいです",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=Teca_tEu3IM",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "giving-receiving",
+        "level": "N4",
+        "title_ja": "〜てあげる／〜てくれる／〜てもらう",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb て-form"
+          },
+          {
+            "kind": "mark",
+            "text": "あげる（I→you）｜くれる（you→me）｜もらう（I receive）"
+          }
+        ],
+        "meaning_en": "Doing and receiving favors (Direction of kindness)",
+        "meaning_ja": "親切な行為を「してあげる・してくれる・してもらう」の3つの視点から表す、とても大切な文法です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "送る",
+        "reading": "おくる",
+        "en": "to see off / drive someone"
+      },
+      {
+        "word": "作文",
+        "reading": "さくぶん",
+        "en": "essay"
+      },
+      {
+        "word": "直す",
+        "reading": "なおす",
+        "en": "to correct"
+      },
+      {
+        "word": "妹",
+        "reading": "いもうと",
+        "en": "younger sister"
+      },
+      {
+        "word": "教える",
+        "reading": "おしえる",
+        "en": "to teach"
+      }
+    ]
+  }
+}

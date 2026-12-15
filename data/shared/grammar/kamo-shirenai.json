@@ -1,0 +1,82 @@
+{
+  "slug": "kamo-shirenai",
+  "level": "N4",
+  "title_ja": "〜かもしれない",
+  "reading_ja": "かもしれない",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj / Noun (no だ)"
+    },
+    {
+      "kind": "mark",
+      "text": "かもしれない／かもしれません"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:kamo-shirenai"
+  ],
+  "linked_lecture_slug": "n4-tsumori-kamo",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "kamo-shirenai_1",
+      "ruby_html": "<ruby>午後<rt>ごご</rt></ruby>から<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るかもしれません。",
+      "plain_ja": "午後から雨が降るかもしれません。",
+      "audio_url": "/api/learn/media/courses/kamo-shirenai_1.mp3",
+      "vocab": [
+        {
+          "word": "午後",
+          "reading": "ごご",
+          "en": "afternoon"
+        }
+      ]
+    },
+    {
+      "id": "kamo-shirenai_2",
+      "ruby_html": "<ruby>今日<rt>きょう</rt></ruby>のテストはちょっと<ruby>難<rt>むずか</rt></ruby>しいかもしれない。",
+      "plain_ja": "今日のテストはちょっと難しいかもしれない。",
+      "audio_url": "/api/learn/media/courses/kamo-shirenai_2.mp3",
+      "vocab": [
+        {
+          "word": "難しい",
+          "reading": "むずかしい",
+          "en": "difficult"
+        }
+      ]
+    },
+    {
+      "id": "kamo-shirenai_3",
+      "ruby_html": "あしたは<ruby>雨<rt>あめ</rt></ruby>かもしれませんから、<ruby>傘<rt>かさ</rt></ruby>を<ruby>持<rt>も</rt></ruby>っていきましょう。",
+      "plain_ja": "あしたは雨かもしれませんから、傘を持っていきましょう。",
+      "audio_url": "/api/learn/media/courses/kamo-shirenai_3.mp3",
+      "vocab": [
+        {
+          "word": "持つ",
+          "reading": "もつ",
+          "en": "to hold / bring"
+        }
+      ]
+    }
+  ]
+}

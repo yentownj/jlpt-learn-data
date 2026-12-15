@@ -1,0 +1,82 @@
+{
+  "slug": "kara-reason",
+  "level": "N5",
+  "title_ja": "〜から（理由）",
+  "reading_ja": "から",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Reason Clause"
+    },
+    {
+      "kind": "particle",
+      "text": "から"
+    },
+    {
+      "kind": "mark",
+      "text": "Result / Request"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:kara-reason"
+  ],
+  "linked_lecture_slug": "n5-comparison-tai",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "kara-reason_1",
+      "ruby_html": "<ruby>暑<rt>あつ</rt></ruby>いですから、<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けましょう。",
+      "plain_ja": "暑いですから、窓を開けましょう。",
+      "audio_url": "/api/learn/media/courses/kara-reason_1.mp3",
+      "vocab": [
+        {
+          "word": "暑い",
+          "reading": "あつい",
+          "en": "hot (weather)"
+        }
+      ]
+    },
+    {
+      "id": "kara-reason_2",
+      "ruby_html": "<ruby>時間<rt>じかん</rt></ruby>がありませんから、タクシーで<ruby>行<rt>い</rt></ruby>きます。",
+      "plain_ja": "時間がありませんから、タクシーで行きます。",
+      "audio_url": "/api/learn/media/courses/kara-reason_2.mp3",
+      "vocab": [
+        {
+          "word": "時間",
+          "reading": "じかん",
+          "en": "time"
+        }
+      ]
+    },
+    {
+      "id": "kara-reason_3",
+      "ruby_html": "あしたテストがあるから、<ruby>早<rt>はや</rt></ruby>く<ruby>寝<rt>ね</rt></ruby>る。",
+      "plain_ja": "あしたテストがあるから、早く寝る。",
+      "audio_url": "/api/learn/media/courses/kara-reason_3.mp3",
+      "vocab": [
+        {
+          "word": "早い",
+          "reading": "はやい",
+          "en": "early"
+        },
+        {
+          "word": "寝る",
+          "reading": "ねる",
+          "en": "to sleep"
+        }
+      ]
+    }
+  ]
+}

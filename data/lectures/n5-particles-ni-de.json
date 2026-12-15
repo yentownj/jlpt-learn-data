@@ -1,0 +1,101 @@
+{
+  "lecture_id": "lec_n5_particles_ni_de",
+  "slug": "n5-particles-ni-de",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "26 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:particle-ni-de"
+  ],
+  "linked_course_slug": "particle-ni-de",
+  "linked_courses": [
+    "particle-ni-de"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-particles-ni-de.webp",
+  "titles": {
+    "en": "N5 Particles: Time, Place & Existence (に vs で)",
+    "zh-Hans": "N5 助词：时间、地点与存在表达（に / で）",
+    "zh-Hant": "N5 助词：时间、地点与存在表达（に / で）",
+    "ja": "N5助詞：場所・時間・存在の「に」と「で」"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "knbAUQqFR68",
+      "video_title": "【N5】Genki 1 Lesson 4 Japanese Grammar Made Clear【Chat removed】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=knbAUQqFR68",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "f3LYA54uyVQ",
+      "video_title": "【Ｎ５文法】助詞：動作進行時点「に」",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=f3LYA54uyVQ",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "particle-ni-de",
+        "level": "N5",
+        "title_ja": "〜に／〜で（場所・時間・手段）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Place / Time / Tool"
+          },
+          {
+            "kind": "particle",
+            "text": "に ／ で"
+          },
+          {
+            "kind": "verb",
+            "text": "Verb"
+          }
+        ],
+        "meaning_en": "Location of existence/destination (に) vs Location of action/means (で)",
+        "meaning_ja": "「に」は存在する場所・行き先・具体的な時間、「で」は動作をする場所・交通手段や道具を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "電車",
+        "reading": "でんしゃ",
+        "en": "train"
+      },
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "en": "company"
+      },
+      {
+        "word": "図書館",
+        "reading": "としょかん",
+        "en": "library"
+      },
+      {
+        "word": "宿題",
+        "reading": "しゅくだい",
+        "en": "homework"
+      },
+      {
+        "word": "公園",
+        "reading": "こうえん",
+        "en": "park"
+      },
+      {
+        "word": "犬",
+        "reading": "いぬ",
+        "en": "dog"
+      }
+    ]
+  }
+}

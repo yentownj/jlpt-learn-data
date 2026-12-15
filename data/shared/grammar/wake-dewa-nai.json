@@ -1,0 +1,91 @@
+{
+  "slug": "wake-dewa-nai",
+  "level": "N3",
+  "title_ja": "〜わけではない",
+  "reading_ja": "わけではない",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な ／ Noun + の"
+    },
+    {
+      "kind": "mark",
+      "text": "わけではない"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:wake-dewa-nai"
+  ],
+  "linked_lecture_slug": "n3-quartet-1",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "wake-dewa-nai_1",
+      "ruby_html": "<ruby>日本<rt>にほん</rt></ruby><ruby>料理<rt>りょうり</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いなわけではないですが、<ruby>刺身<rt>さしみ</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>苦手<rt>にがて</rt></ruby>です。",
+      "plain_ja": "日本料理が嫌いなわけではないですが、刺身は少し苦手です。",
+      "audio_url": "/api/learn/media/courses/wake-dewa-nai_1.mp3",
+      "vocab": [
+        {
+          "word": "刺身",
+          "reading": "さしみ",
+          "en": "sashimi"
+        },
+        {
+          "word": "苦手",
+          "reading": "にがて",
+          "en": "not good at / dislike"
+        }
+      ]
+    },
+    {
+      "id": "wake-dewa-nai_2",
+      "ruby_html": "<ruby>高<rt>たか</rt></ruby>いものが<ruby>必<rt>かなら</rt></ruby>ずしもいいというわけではない。",
+      "plain_ja": "高いものが必ずしもいいというわけではない。",
+      "audio_url": "/api/learn/media/courses/wake-dewa-nai_2.mp3",
+      "vocab": [
+        {
+          "word": "必ずしも",
+          "reading": "かならずしも",
+          "en": "not necessarily"
+        }
+      ]
+    },
+    {
+      "id": "wake-dewa-nai_3",
+      "ruby_html": "<ruby>暇<rt>ひま</rt></ruby>なわけではありませんが、<ruby>手伝<rt>てつだ</rt></ruby>いますよ。",
+      "plain_ja": "暇なわけではありませんが、手伝いますよ。",
+      "audio_url": "/api/learn/media/courses/wake-dewa-nai_3.mp3",
+      "vocab": [
+        {
+          "word": "暇",
+          "reading": "ひま",
+          "en": "free (time)"
+        },
+        {
+          "word": "手伝う",
+          "reading": "てつだう",
+          "en": "to help"
+        }
+      ]
+    }
+  ]
+}

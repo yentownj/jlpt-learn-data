@@ -1,0 +1,91 @@
+{
+  "lecture_id": "lec_n3_sambon_zu",
+  "slug": "n3-sambon-zu",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "13 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:zu-ni"
+  ],
+  "linked_course_slug": "zu-ni",
+  "linked_courses": [
+    "zu-ni"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-sambon-zu.webp",
+  "titles": {
+    "en": "N3 Formal 'Without': 〜ず・〜ずに (and する → せずに)",
+    "zh-Hans": "N3 书面否定：「〜ずに」与「せずに」必考变形",
+    "zh-Hant": "N3 书面否定：「〜ずに」与「せずに」必考变形",
+    "ja": "N3文法：「〜ず・〜ずに」の接続と使い方"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "MxrTZRyfDlk",
+      "video_title": "「ず」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=MxrTZRyfDlk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "4fclthCjNsI",
+      "video_title": "【Ｎ３文法】～くらい・～くらいだ",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=4fclthCjNsI",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "zu-ni",
+        "level": "N3",
+        "title_ja": "〜ず／〜ずに（しないで）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb ない-stem (drop ない) + ず（に）"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "する → せず（に）"
+          }
+        ],
+        "meaning_en": "Without doing ~ (Slightly formal equivalent of 〜ないで)",
+        "meaning_ja": "「〜ないで」と同じ意味で、少し書き言葉らしい・ていねいな響きになる表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "朝ご飯",
+        "reading": "あさごはん",
+        "en": "breakfast"
+      },
+      {
+        "word": "文章",
+        "reading": "ぶんしょう",
+        "en": "text / passage"
+      },
+      {
+        "word": "諦める",
+        "reading": "あきらめる",
+        "en": "to give up"
+      },
+      {
+        "word": "最後",
+        "reading": "さいご",
+        "en": "the end"
+      }
+    ]
+  }
+}

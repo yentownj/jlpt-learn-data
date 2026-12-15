@@ -1,0 +1,91 @@
+{
+  "lecture_id": "lec_n4_passive_causative",
+  "slug": "n4-passive-causative",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "30 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:passive-form"
+  ],
+  "linked_course_slug": "passive-form",
+  "linked_courses": [
+    "passive-form"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-passive-causative.webp",
+  "titles": {
+    "en": "N4 Passive Voice (受身形): Direct & Adversity Passive",
+    "zh-Hans": "N4 被动态（受身形）：直接被动与受害被动精讲",
+    "zh-Hant": "N4 被动态（受身形）：直接被动与受害被动精讲",
+    "ja": "N4受身形：直接受身と迷惑の受身"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "eh5G78_wFAM",
+      "video_title": "【N4】Genki II Lesson 21 Japanese Grammar Made Clear 【Chat Removed】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=eh5G78_wFAM",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "dtgB4k4i0ck",
+      "video_title": "【Ｎ４文法】～すぎます・～すぎです",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=dtgB4k4i0ck",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "passive-form",
+        "level": "N4",
+        "title_ja": "受身形（〜られる）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "u-verb (u→areru) / ru-verb (る→られる) / される・こられる"
+          },
+          {
+            "kind": "mark",
+            "text": ""
+          },
+          {
+            "kind": "particle",
+            "text": "（相手）に"
+          }
+        ],
+        "meaning_en": "Passive voice ('be done by ~' & adversity passive)",
+        "meaning_ja": "人や物がある動作を受ける立場を表す「受身形」です。行為をした人には助詞「に」をつけます。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "褒める",
+        "reading": "ほめる",
+        "en": "to praise"
+      },
+      {
+        "word": "途中",
+        "reading": "とちゅう",
+        "en": "on the way"
+      },
+      {
+        "word": "建物",
+        "reading": "たてもの",
+        "en": "building"
+      },
+      {
+        "word": "建てる",
+        "reading": "たてる",
+        "en": "to build"
+      }
+    ]
+  }
+}

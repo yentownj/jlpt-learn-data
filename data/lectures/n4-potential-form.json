@@ -1,0 +1,100 @@
+{
+  "lecture_id": "lec_n4_potential_form",
+  "slug": "n4-potential-form",
+  "level": "N4",
+  "category": "grammar",
+  "duration": "26 min",
+  "jlpt_tags": [
+    "N4",
+    "grammar:potential-form"
+  ],
+  "linked_course_slug": "potential-form",
+  "linked_courses": [
+    "potential-form"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n4-potential-form.webp",
+  "titles": {
+    "en": "N4 Potential Form: Saying 'Can' in Japanese (〜られる / ことができる)",
+    "zh-Hans": "N4 可能形：表达能力与可能（〜られる / ことができる）",
+    "zh-Hant": "N4 可能形：表达能力与可能（〜られる / ことができる）",
+    "ja": "N4可能形：〜られる・〜ことができる"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "CMs_NXbOwbw",
+      "video_title": "【N4】CAN in Japanese - The Potential Form | Genki II Lesson 13 Grammar Made Clear 【Chat Removed】",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=CMs_NXbOwbw",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "piR9EADQDw4",
+      "video_title": "【Ｎ４文法】～ことができます",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=piR9EADQDw4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "potential-form",
+        "level": "N4",
+        "title_ja": "可能形（〜られる／〜ことができる）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "u-verb (u→eru) / ru-verb (る→られる) / できる"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "V-dict"
+          },
+          {
+            "kind": "mark",
+            "text": "ことができる"
+          }
+        ],
+        "meaning_en": "Can do ~ / Be able to ~ (Ability & possibility)",
+        "meaning_ja": "「〜できる」という能力や可能性を表す文法です。可能形と「〜ことができる」の2つの形があります。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "en": "skillful"
+      },
+      {
+        "word": "話す",
+        "reading": "はなす",
+        "en": "to speak"
+      },
+      {
+        "word": "借りる",
+        "reading": "かりる",
+        "en": "to borrow"
+      },
+      {
+        "word": "辛い",
+        "reading": "からい",
+        "en": "spicy"
+      },
+      {
+        "word": "料理",
+        "reading": "りょうり",
+        "en": "dish / cooking"
+      }
+    ]
+  }
+}

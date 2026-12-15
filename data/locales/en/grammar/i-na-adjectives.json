@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Conjugating い-adjectives and な-adjectives",
+  "explanation": "い-adjectives carry tense directly on their final い (高い → 高くない / 高かった). な-adjectives behave like nouns when conjugated (静かです → 静かじゃない / 静かでした) and add な before a noun (静かな町).",
+  "pitfall": "Watch out for deceptive な-adjectives that end in the sound 'i': きれい (pretty), 有名 (famous), 嫌い (disliked) are ALL な-adjectives → きれいな花, NOT きれいくない!",
+  "examples": [
+    {
+      "gloss": "This ramen very delicious-was.",
+      "translation": "This ramen was very delicious."
+    },
+    {
+      "gloss": "Here very quiet-na town is.",
+      "translation": "This is a very quiet town."
+    },
+    {
+      "gloss": "Today not-very cold-is-not.",
+      "translation": "It is not very cold today."
+    }
+  ]
+}

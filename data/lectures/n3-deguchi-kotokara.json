@@ -1,0 +1,95 @@
+{
+  "lecture_id": "lec_n3_deguchi_kotokara",
+  "slug": "n3-deguchi-kotokara",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "15 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:koto-kara"
+  ],
+  "linked_course_slug": "koto-kara",
+  "linked_courses": [
+    "koto-kara"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-deguchi-kotokara.webp",
+  "titles": {
+    "en": "N3 Origin & Evidence: 〜ことから",
+    "zh-Hans": "N3 由来与判断依据：「〜ことから」精讲",
+    "zh-Hant": "N3 由来与判断依据：「〜ことから」精讲",
+    "ja": "N3理由・由来：〜ことから"
+  },
+  "sources": {
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "Z3ojJlz0yRw",
+      "video_title": "【Ｎ３文法】～ことから・～ところから",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=Z3ojJlz0yRw",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "K9T2kem-8Yo",
+      "video_title": "「ことから」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=K9T2kem-8Yo",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "koto-kara",
+        "level": "N3",
+        "title_ja": "〜ことから（理由・由来・判断の根拠）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V / い-adj (Plain)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "な-adj + な ／ Noun + である"
+          },
+          {
+            "kind": "mark",
+            "text": "ことから"
+          }
+        ],
+        "meaning_en": "Because of the fact that ~ / From the fact that ~ (Origin or basis of judgment)",
+        "meaning_ja": "①名前の由来やきっかけ、②判断の根拠（〜という事実から〜と分かる）を表す書き言葉寄りの表現です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "似る",
+        "reading": "にる",
+        "en": "to resemble"
+      },
+      {
+        "word": "呼ぶ",
+        "reading": "よぶ",
+        "en": "to call"
+      },
+      {
+        "word": "消える",
+        "reading": "きえる",
+        "en": "to go out (light)"
+      },
+      {
+        "word": "誤解",
+        "reading": "ごかい",
+        "en": "misunderstanding"
+      }
+    ]
+  }
+}

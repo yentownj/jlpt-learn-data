@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Might ~ / Maybe ~ (Uncertain possibility, ~30–50%)",
+  "explanation": "Indicates that something is possible, though you are not certain (roughly 30–50% confidence). In casual speech, it is often shortened simply to かも.",
+  "pitfall": "Drop だ after Nouns and な-adjectives! Say 雨かもしれない (NOT 雨だかもしれない) and 簡単かもしれない (NOT 簡単だかもしれない).",
+  "examples": [
+    {
+      "gloss": "Afternoon-from rain falls might.",
+      "translation": "It might rain starting this afternoon."
+    },
+    {
+      "gloss": "Today's test a-bit difficult might-be.",
+      "translation": "Today's test might be a bit difficult."
+    },
+    {
+      "gloss": "Tomorrow rain might-be because, umbrella let's-bring.",
+      "translation": "It might rain tomorrow, so let's bring an umbrella."
+    }
+  ]
+}

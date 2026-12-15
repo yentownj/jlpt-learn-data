@@ -1,0 +1,82 @@
+{
+  "slug": "i-na-adjectives",
+  "level": "N5",
+  "title_ja": "い形容詞・な形容詞の活用",
+  "reading_ja": "形容詞",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "adj",
+      "text": "い-adj (〜い → 〜くない／〜かった)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "adj",
+      "text": "な-adj (〜な + N／〜じゃない)"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:i-na-adjectives"
+  ],
+  "linked_lecture_slug": "n5-adjectives",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "i-na-adjectives_1",
+      "ruby_html": "このラーメンはとてもおいしかったです。",
+      "plain_ja": "このラーメンはとてもおいしかったです。",
+      "audio_url": "/api/learn/media/courses/i-na-adjectives_1.mp3",
+      "vocab": [
+        {
+          "word": "おいしい",
+          "reading": "おいしい",
+          "en": "delicious"
+        }
+      ]
+    },
+    {
+      "id": "i-na-adjectives_2",
+      "ruby_html": "ここはとても<ruby>静<rt>しず</rt></ruby>かな<ruby>町<rt>まち</rt></ruby>です。",
+      "plain_ja": "ここはとても静かな町です。",
+      "audio_url": "/api/learn/media/courses/i-na-adjectives_2.mp3",
+      "vocab": [
+        {
+          "word": "静か",
+          "reading": "しずか",
+          "en": "quiet"
+        },
+        {
+          "word": "町",
+          "reading": "まち",
+          "en": "town"
+        }
+      ]
+    },
+    {
+      "id": "i-na-adjectives_3",
+      "ruby_html": "<ruby>今日<rt>きょう</rt></ruby>はあまり<ruby>寒<rt>さむ</rt></ruby>くないです。",
+      "plain_ja": "今日はあまり寒くないです。",
+      "audio_url": "/api/learn/media/courses/i-na-adjectives_3.mp3",
+      "vocab": [
+        {
+          "word": "寒い",
+          "reading": "さむい",
+          "en": "cold"
+        }
+      ]
+    }
+  ]
+}

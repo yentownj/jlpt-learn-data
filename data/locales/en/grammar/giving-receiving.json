@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Doing and receiving favors (Direction of kindness)",
+  "explanation": "Japanese tracks the direction of every favor relative to the speaker's in-group: てあげる = I (or my group) do a favor for someone; てくれる = someone does a favor for ME (or my group); てもらう = I have someone do a favor for me (subject = receiver).",
+  "pitfall": "Never use てあげる when someone does something for YOU — always use てくれる! Also avoid telling a superior 「〜てあげます」, which sounds patronizing.",
+  "examples": [
+    {
+      "gloss": "Friend station-to saw-off-for-me.",
+      "translation": "My friend kindly drove/walked me to the station."
+    },
+    {
+      "gloss": "Teacher-by essay corrected-received.",
+      "translation": "I had my teacher correct my essay."
+    },
+    {
+      "gloss": "Younger-sister-to English taught-gave.",
+      "translation": "I taught English to my younger sister."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "slug": "te-iru",
+  "level": "N5",
+  "title_ja": "〜ている（進行・状態・習慣）",
+  "reading_ja": "ている",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb て-form"
+    },
+    {
+      "kind": "mark",
+      "text": "いる／います"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:te-iru"
+  ],
+  "linked_lecture_slug": "n5-te-iru-form",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "te-iru_1",
+      "ruby_html": "<ruby>今<rt>いま</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>っています。",
+      "plain_ja": "今、雨が降っています。",
+      "audio_url": "/api/learn/media/courses/te-iru_1.mp3",
+      "vocab": [
+        {
+          "word": "雨",
+          "reading": "あめ",
+          "en": "rain"
+        },
+        {
+          "word": "降る",
+          "reading": "ふる",
+          "en": "to fall (rain/snow)"
+        }
+      ]
+    },
+    {
+      "id": "te-iru_2",
+      "ruby_html": "<ruby>姉<rt>あね</rt></ruby>は<ruby>大阪<rt>おおさか</rt></ruby>に<ruby>住<rt>す</rt></ruby>んでいます。",
+      "plain_ja": "姉は大阪に住んでいます。",
+      "audio_url": "/api/learn/media/courses/te-iru_2.mp3",
+      "vocab": [
+        {
+          "word": "姉",
+          "reading": "あね",
+          "en": "older sister"
+        },
+        {
+          "word": "住む",
+          "reading": "すむ",
+          "en": "to live"
+        }
+      ]
+    },
+    {
+      "id": "te-iru_3",
+      "ruby_html": "あの<ruby>人<rt>ひと</rt></ruby>の<ruby>名前<rt>なまえ</rt></ruby>を<ruby>知<rt>し</rt></ruby>っていますか。",
+      "plain_ja": "あの人の名前を知っていますか。",
+      "audio_url": "/api/learn/media/courses/te-iru_3.mp3",
+      "vocab": [
+        {
+          "word": "知る",
+          "reading": "しる",
+          "en": "to know"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Polite question marker & 'or' between choices",
+  "explanation": "Attach か to the end of any polite sentence to turn it into a yes/no or wh-question — no word-order inversion needed! Placing か between two nouns (A か B) means 'A or B'.",
+  "pitfall": "In casual speech with friends, adding か directly to plain forms can sound gruff or sarcastic; use rising intonation or の？ instead.",
+  "examples": [
+    {
+      "gloss": "Excuse-me, station where is-Q?",
+      "translation": "Excuse me, where is the station?"
+    },
+    {
+      "gloss": "Every-day Japanese study-Q?",
+      "translation": "Do you study Japanese every day?"
+    },
+    {
+      "gloss": "Coffee or tea drink-won't-you?",
+      "translation": "Would you like to drink coffee or tea?"
+    }
+  ]
+}

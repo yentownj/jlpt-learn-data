@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Intend to ~ / Plan to ~ (Personal intention)",
+  "explanation": "Expresses a firm plan or intention the speaker has already decided on. Two negative nuances exist: 〜ないつもりだ ('I intend NOT to do X') vs 〜つもりはない ('I have zero intention of doing X', much stronger).",
+  "pitfall": "Do not use 〜つもりですか directly to superiors when asking their plans, as it can feel probing; use 〜ご予定ですか instead.",
+  "examples": [
+    {
+      "gloss": "Next-year Japan-in work intend-to.",
+      "translation": "I plan to work in Japan next year."
+    },
+    {
+      "gloss": "Weekend anywhere go-not intend-to.",
+      "translation": "I plan not to go anywhere this weekend."
+    },
+    {
+      "gloss": "Such thing say intention existed-not.",
+      "translation": "I had no intention of saying such a thing."
+    }
+  ]
+}

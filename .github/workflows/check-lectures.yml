@@ -1,0 +1,31 @@
+name: Daily YouTube Lecture Availability Check
+
+on:
+  schedule:
+    - cron: '17 19 * * *' # 03:17 UTC+8 daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  check-lectures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run YouTube embeddability audit
+        run: python3 scripts/04_check_lectures.py
+      - name: Commit status updates if any
+        run: |
+          if [ -n "$(git status --porcelain data/lectures)" ]; then
+            git config user.name "jcode-bot"
+            git config user.email "bot@toolyoyo.com"
+            git add data/lectures
+            git commit -m "chore(lectures): update embeddable status from daily check"
+            git push
+          else
+            echo "All lecture video statuses unchanged."
+          fi

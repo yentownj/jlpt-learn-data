@@ -1,0 +1,82 @@
+{
+  "lecture_id": "lec_n3_deguchi_koso",
+  "slug": "n3-deguchi-koso",
+  "level": "N3",
+  "category": "sprint",
+  "duration": "35 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:koso"
+  ],
+  "linked_course_slug": "koso",
+  "linked_courses": [
+    "koso"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-deguchi-koso.webp",
+  "titles": {
+    "en": "N3 Emphasis (〜こそ) & Full N3 Grammar Sprint Review",
+    "zh-Hans": "N3 强调「〜こそ」与 N3 考前全语法冲刺总复习",
+    "zh-Hant": "N3 强调「〜こそ」与 N3 考前全语法冲刺总复习",
+    "ja": "N3総復習：「〜こそ」とJLPT N3文法まとめ"
+  },
+  "sources": {
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "JHzM1doYlkQ",
+      "video_title": "【Ｎ３文法】～こそ",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=JHzM1doYlkQ",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "ja": {
+      "platform": "youtube",
+      "video_id": "1CqTTAjwDps",
+      "video_title": "【JLPT直前対策！】JLPT N3 文法問題 50問 / 日本語能力試験 N3",
+      "author_name": "日本語の森",
+      "author_url": "https://www.youtube.com/@nihongonomori2013",
+      "original_url": "https://www.youtube.com/watch?v=1CqTTAjwDps",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "koso",
+        "level": "N3",
+        "title_ja": "〜こそ（強い強調）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Noun / Clause + から / て"
+          },
+          {
+            "kind": "mark",
+            "text": "こそ"
+          }
+        ],
+        "meaning_en": "Precisely ~ / It is ~ that (Strong positive emphasis)",
+        "meaning_ja": "「ほかならぬこれだ！」と一番大事なポイントを強く強調する助詞です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "こちらこそ",
+        "reading": "こちらこそ",
+        "en": "likewise / thank you too"
+      },
+      {
+        "word": "今度",
+        "reading": "こんど",
+        "en": "this time / next time"
+      },
+      {
+        "word": "やりがい",
+        "reading": "やりがい",
+        "en": "rewarding feeling"
+      }
+    ]
+  }
+}

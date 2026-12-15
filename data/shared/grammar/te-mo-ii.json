@@ -1,0 +1,77 @@
+{
+  "slug": "te-mo-ii",
+  "level": "N5",
+  "title_ja": "〜てもいいですか",
+  "reading_ja": "てもいい",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb て-form"
+    },
+    {
+      "kind": "mark",
+      "text": "もいい（ですか）"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:te-mo-ii"
+  ],
+  "linked_lecture_slug": "n5-te-form",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "te-mo-ii_1",
+      "ruby_html": "<ruby>窓<rt>まど</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けてもいいですか。",
+      "plain_ja": "窓を開けてもいいですか。",
+      "audio_url": "/api/learn/media/courses/te-mo-ii_1.mp3",
+      "vocab": [
+        {
+          "word": "窓",
+          "reading": "まど",
+          "en": "window"
+        },
+        {
+          "word": "開ける",
+          "reading": "あける",
+          "en": "to open"
+        }
+      ]
+    },
+    {
+      "id": "te-mo-ii_2",
+      "ruby_html": "<ruby>鉛筆<rt>えんぴつ</rt></ruby>で<ruby>書<rt>か</rt></ruby>いてもいいですよ。",
+      "plain_ja": "鉛筆で書いてもいいですよ。",
+      "audio_url": "/api/learn/media/courses/te-mo-ii_2.mp3",
+      "vocab": [
+        {
+          "word": "鉛筆",
+          "reading": "えんぴつ",
+          "en": "pencil"
+        }
+      ]
+    },
+    {
+      "id": "te-mo-ii_3",
+      "ruby_html": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>大<rt>おお</rt></ruby>きい<ruby>声<rt>こえ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>してはいけません。",
+      "plain_ja": "図書館で大きい声を出してはいけません。",
+      "audio_url": "/api/learn/media/courses/te-mo-ii_3.mp3",
+      "vocab": [
+        {
+          "word": "声",
+          "reading": "こえ",
+          "en": "voice"
+        }
+      ]
+    }
+  ]
+}

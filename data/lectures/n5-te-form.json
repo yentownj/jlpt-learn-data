@@ -1,0 +1,136 @@
+{
+  "lecture_id": "lec_n5_te_form",
+  "slug": "n5-te-form",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "32 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:te-kudasai",
+    "grammar:te-mo-ii"
+  ],
+  "linked_course_slug": "te-kudasai",
+  "linked_courses": [
+    "te-kudasai",
+    "te-mo-ii"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-te-form.webp",
+  "titles": {
+    "en": "N5 Essential: Mastering the て-Form, 〜てください & 〜てもいい",
+    "zh-Hans": "N5 必考：て形变化、请求「てください」与许可",
+    "zh-Hant": "N5 必考：て形变化、请求「てください」与许可",
+    "ja": "N5必須：て形・〜てください・〜てもいい"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "whHaSkKf-jU",
+      "video_title": "【N5】Genki 1 Lesson 6 Japanese Grammar Made Clear | The て Form and more",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=whHaSkKf-jU",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "VgIfyGDJSrE",
+      "video_title": "【Ｎ５文法】～ました・～ませんでした（動詞過去）",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=VgIfyGDJSrE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "te-kudasai",
+        "level": "N5",
+        "title_ja": "〜てください",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb て-form"
+          },
+          {
+            "kind": "mark",
+            "text": "ください"
+          }
+        ],
+        "meaning_en": "Please do ~ (Polite request / instruction)",
+        "meaning_ja": "相手にていねいにお願いしたり、指示を出したりするときに使う表現です。"
+      },
+      {
+        "slug": "te-mo-ii",
+        "level": "N5",
+        "title_ja": "〜てもいいですか",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb て-form"
+          },
+          {
+            "kind": "mark",
+            "text": "もいい（ですか）"
+          }
+        ],
+        "meaning_en": "May I ~? / You may ~ (Asking & granting permission)",
+        "meaning_ja": "相手に許可を求めたり、許可を与えたりするときに使います。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "名前",
+        "reading": "なまえ",
+        "en": "name"
+      },
+      {
+        "word": "書く",
+        "reading": "かく",
+        "en": "to write"
+      },
+      {
+        "word": "ゆっくり",
+        "reading": "ゆっくり",
+        "en": "slowly"
+      },
+      {
+        "word": "話す",
+        "reading": "はなす",
+        "en": "to speak"
+      },
+      {
+        "word": "写真",
+        "reading": "しゃしん",
+        "en": "photo"
+      },
+      {
+        "word": "撮る",
+        "reading": "とる",
+        "en": "to take (a photo)"
+      },
+      {
+        "word": "窓",
+        "reading": "まど",
+        "en": "window"
+      },
+      {
+        "word": "開ける",
+        "reading": "あける",
+        "en": "to open"
+      },
+      {
+        "word": "鉛筆",
+        "reading": "えんぴつ",
+        "en": "pencil"
+      },
+      {
+        "word": "声",
+        "reading": "こえ",
+        "en": "voice"
+      }
+    ]
+  }
+}

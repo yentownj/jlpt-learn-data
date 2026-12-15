@@ -1,0 +1,96 @@
+{
+  "slug": "wa-desu",
+  "level": "N5",
+  "title_ja": "〜は〜です",
+  "reading_ja": "は・です",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Topic (N1)"
+    },
+    {
+      "kind": "particle",
+      "text": "は"
+    },
+    {
+      "kind": "noun",
+      "text": "Predicate (N2)"
+    },
+    {
+      "kind": "mark",
+      "text": "です"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:wa-desu"
+  ],
+  "linked_lecture_slug": "n5-wa-desu-basics",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "wa-desu_1",
+      "ruby_html": "<ruby>私<rt>わたし</rt></ruby>は<ruby>学生<rt>がくせい</rt></ruby>です。",
+      "plain_ja": "私は学生です。",
+      "audio_url": "/api/learn/media/courses/wa-desu_1.mp3",
+      "vocab": [
+        {
+          "word": "私",
+          "reading": "わたし",
+          "en": "I / me"
+        },
+        {
+          "word": "学生",
+          "reading": "がくせい",
+          "en": "student"
+        }
+      ]
+    },
+    {
+      "id": "wa-desu_2",
+      "ruby_html": "これは<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>辞書<rt>じしょ</rt></ruby>です。",
+      "plain_ja": "これは日本語の辞書です。",
+      "audio_url": "/api/learn/media/courses/wa-desu_2.mp3",
+      "vocab": [
+        {
+          "word": "日本語",
+          "reading": "にほんご",
+          "en": "Japanese language"
+        },
+        {
+          "word": "辞書",
+          "reading": "じしょ",
+          "en": "dictionary"
+        }
+      ]
+    },
+    {
+      "id": "wa-desu_3",
+      "ruby_html": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>土曜日<rt>どようび</rt></ruby>ではありません。",
+      "plain_ja": "今日は土曜日ではありません。",
+      "audio_url": "/api/learn/media/courses/wa-desu_3.mp3",
+      "vocab": [
+        {
+          "word": "今日",
+          "reading": "きょう",
+          "en": "today"
+        },
+        {
+          "word": "土曜日",
+          "reading": "どようび",
+          "en": "Saturday"
+        }
+      ]
+    }
+  ]
+}

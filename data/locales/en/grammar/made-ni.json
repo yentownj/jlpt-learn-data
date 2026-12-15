@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "By [deadline] (Limit for completing a one-time action)",
+  "explanation": "Contrast まで ('continuously until') with までに ('at any point BEFORE or BY the deadline'). You submit a report BY Friday (金曜日までに出す), whereas you stay in the office UNTIL Friday (金曜日までいる).",
+  "pitfall": "This is one of the highest-frequency JLPT N4 traps! Continuous verbs (待つ, 勉強する, いる) take まで; punctual deadline actions (出す, 返す, 帰る) take までに.",
+  "examples": [
+    {
+      "gloss": "Next-week's Friday by report submit-please.",
+      "translation": "Please submit the report by next Friday."
+    },
+    {
+      "gloss": "Class starts by classroom-into enter-please.",
+      "translation": "Please enter the classroom before class starts."
+    },
+    {
+      "gloss": "10-o'clock by home-to return.",
+      "translation": "I will return home by 10 o'clock."
+    }
+  ]
+}

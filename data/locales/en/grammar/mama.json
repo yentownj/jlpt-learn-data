@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "As it is / Without changing the state (Left ~ing)",
+  "explanation": "Expresses doing a second action while an earlier state remains unchanged — often something unexpected or careless (電気をつけたまま寝てしまった = fell asleep with the light still on; 靴のまま入る = enter with shoes still on).",
+  "pitfall": "ALWAYS use the past た-form (つけたまま, 開けたまま) or ない-form (食べないまま), NEVER the dictionary form (×つけるまま)!",
+  "examples": [
+    {
+      "gloss": "TV turned-on-as-is slept-regrettably.",
+      "translation": "I accidentally fell asleep with the TV left on."
+    },
+    {
+      "gloss": "Shoes-as-is room-into enter-please-not.",
+      "translation": "Please do not enter the room with your shoes on."
+    },
+    {
+      "gloss": "This town 10-years ago-with same-as-is.",
+      "translation": "This town has remained the same as it was 10 years ago."
+    }
+  ]
+}

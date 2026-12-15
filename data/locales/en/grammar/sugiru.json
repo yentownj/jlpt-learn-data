@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Too much ~ / Excessively ~",
+  "explanation": "Attach すぎる (a Group 2 ru-verb → すぎます / すぎた) to a verb stem or adjective stem to show something goes beyond the right limit. For いい (good), use よすぎる (NOT いすぎる).",
+  "pitfall": "Remember to drop the final い from い-adjectives before すぎる: 高い → 高すぎる (NOT 高いすぎる), いい → よすぎる.",
+  "examples": [
+    {
+      "gloss": "Yesterday alcohol drank-too-much.",
+      "translation": "I drank too much alcohol yesterday."
+    },
+    {
+      "gloss": "This room me-for spacious-too-much-is.",
+      "translation": "This room is too big for me."
+    },
+    {
+      "gloss": "Explanation complex-too-much-and, well understood-not.",
+      "translation": "The explanation was too complicated, so I didn't understand well."
+    }
+  ]
+}

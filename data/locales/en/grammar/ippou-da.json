@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Keeps -ing more and more / Only continues in one direction",
+  "explanation": "Describes a one-way trend that keeps intensifying without stopping — frequently used for rising prices, worsening conditions, or rapid growth (増える一方だ, 悪くなる一方だ).",
+  "pitfall": "Only pairs with verbs expressing gradual directional change (増える, 減る, 上がる, 下がる, 悪くなる, 進む). Never use with static or one-off verbs like 食べる or 起きる.",
+  "examples": [
+    {
+      "gloss": "Recently, prices rise one-way-is.",
+      "translation": "Recently, prices just keep going up and up."
+    },
+    {
+      "gloss": "Work busy-become one-way-and, rest time exists-not.",
+      "translation": "Work just keeps getting busier and busier, leaving no time to rest."
+    },
+    {
+      "gloss": "This town's population every-year decrease one-way-is.",
+      "translation": "The population of this town keeps decreasing every year."
+    }
+  ]
+}

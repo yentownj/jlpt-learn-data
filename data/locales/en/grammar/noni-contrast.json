@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Even though ~ / Despite ~ (Unexpected result or frustration)",
+  "explanation": "Connects a premise with a surprising, disappointing, or ironic outcome. Same connection rule as ので: Nouns and な-adjectives take な before のに (日曜日なのに = even though it's Sunday).",
+  "pitfall": "Because のに carries surprise or dissatisfaction, the second clause states an actual fact — NEVER put commands, invitations, or requests (〜てください / 〜ましょう) after のに; use 〜ても or 〜けれど instead.",
+  "examples": [
+    {
+      "gloss": "A-lot studied even-though, test pass could-not.",
+      "translation": "Even though I studied a lot, I couldn't pass the test."
+    },
+    {
+      "gloss": "Sunday-na-even-though, work must-do.",
+      "translation": "Even though it's Sunday, I have to work."
+    },
+    {
+      "gloss": "Already spring-na-even-though, still cold isn't-it.",
+      "translation": "Even though it's already spring, it's still cold, isn't it?"
+    }
+  ]
+}

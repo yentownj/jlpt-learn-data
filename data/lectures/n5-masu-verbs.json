@@ -1,0 +1,97 @@
+{
+  "lecture_id": "lec_n5_masu_verbs",
+  "slug": "n5-masu-verbs",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "30 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:masu-form"
+  ],
+  "linked_course_slug": "masu-form",
+  "linked_courses": [
+    "masu-form"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-masu-verbs.webp",
+  "titles": {
+    "en": "N5 Verbs: ます-Form Conjugation Made Clear",
+    "zh-Hans": "N5 动词：ます形肯定与否定变形精讲",
+    "zh-Hant": "N5 动词：ます形肯定与否定变形精讲",
+    "ja": "N5動詞：〜ます・〜ませんの活用"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "ed4rmIY4mL0",
+      "video_title": "【N5】Genki 1 Lesson 3 Japanese Grammar Made Clear | ます CONJUGATION SIMPLIFIED",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=ed4rmIY4mL0",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "cygGNONmB9U",
+      "video_title": "【Ｎ５文法】～ます・～ません（動詞肯定・否定）",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=cygGNONmB9U",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "masu-form",
+        "level": "N5",
+        "title_ja": "〜ます／〜ません（動詞丁寧形）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Verb Stem (連用形)"
+          },
+          {
+            "kind": "mark",
+            "text": "ます／ません／ました／ませんでした"
+          }
+        ],
+        "meaning_en": "Polite present/future & past verb endings",
+        "meaning_ja": "動詞をていねいに言うときの基本形です。現在・習慣・未来を「ます」、過去を「ました」で表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "毎朝",
+        "reading": "まいあさ",
+        "en": "every morning"
+      },
+      {
+        "word": "起きる",
+        "reading": "おきる",
+        "en": "to wake up"
+      },
+      {
+        "word": "昨日",
+        "reading": "きのう",
+        "en": "yesterday"
+      },
+      {
+        "word": "見る",
+        "reading": "みる",
+        "en": "to watch"
+      },
+      {
+        "word": "明日",
+        "reading": "あした",
+        "en": "tomorrow"
+      },
+      {
+        "word": "映画",
+        "reading": "えいが",
+        "en": "movie"
+      }
+    ]
+  }
+}

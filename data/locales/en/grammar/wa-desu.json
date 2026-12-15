@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "As for X, it is Y (Topic marker は + Polite copula です)",
+  "explanation": "は (pronounced 'wa') sets the stage or topic of the sentence — think 'As for X...'. です politely asserts equivalence or state without requiring a verb. To make it negative, replace です with ではありません (formal) or じゃありません (conversational).",
+  "pitfall": "Do not confuse は with the subject marker が. は frames what we are talking about, and is always written with the kana は, never わ.",
+  "examples": [
+    {
+      "gloss": "As-for me, student is.",
+      "translation": "I am a student."
+    },
+    {
+      "gloss": "As-for this, Japanese's dictionary is.",
+      "translation": "This is a Japanese dictionary."
+    },
+    {
+      "gloss": "As-for today, Saturday is-not.",
+      "translation": "Today is not Saturday."
+    }
+  ]
+}

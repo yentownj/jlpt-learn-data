@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Thanks to ~ (Positive cause & gratitude)",
+  "explanation": "Attributes a GOOD outcome to a person, effort, or factor with a feeling of gratitude. Its exact opposite for a BAD outcome is 〜せいで ('because of / fault of').",
+  "pitfall": "Using 〜おかげで for a bad result sounds sarcastic! Always match positive result → おかげで, negative result → せいで on JLPT questions.",
+  "examples": [
+    {
+      "gloss": "Teacher's thanks-to, JLPT pass could.",
+      "translation": "Thanks to my teacher, I was able to pass the JLPT."
+    },
+    {
+      "gloss": "Every-day exercised thanks-to, body strong became.",
+      "translation": "Thanks to exercising every day, my body became stronger."
+    },
+    {
+      "gloss": "Weather good-was thanks-to, good photos many could-take.",
+      "translation": "Thanks to the good weather, I was able to take lots of great photos."
+    }
+  ]
+}

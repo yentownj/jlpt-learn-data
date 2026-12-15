@@ -1,0 +1,77 @@
+{
+  "slug": "ippou-da",
+  "level": "N3",
+  "title_ja": "〜一方だ（一方向の変化）",
+  "reading_ja": "いっぽうだ",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Change Verb (dict-form): 増える・減る・上がる・悪くなる"
+    },
+    {
+      "kind": "mark",
+      "text": "一方だ"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:ippou-da"
+  ],
+  "linked_lecture_slug": "n3-deguchi-ippou",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "ippou-da_1",
+      "ruby_html": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>物価<rt>ぶっか</rt></ruby>が<ruby>上<rt>あ</rt></ruby>がる<ruby>一方<rt>いっぽう</rt></ruby>だ。",
+      "plain_ja": "最近、物価が上がる一方だ。",
+      "audio_url": "/api/learn/media/courses/ippou-da_1.mp3",
+      "vocab": [
+        {
+          "word": "物価",
+          "reading": "ぶっか",
+          "en": "prices of goods"
+        },
+        {
+          "word": "上がる",
+          "reading": "あがる",
+          "en": "to rise"
+        }
+      ]
+    },
+    {
+      "id": "ippou-da_2",
+      "ruby_html": "<ruby>仕事<rt>しごと</rt></ruby>が<ruby>忙<rt>いそが</rt></ruby>しくなる<ruby>一方<rt>いっぽう</rt></ruby>で、<ruby>休<rt>やす</rt></ruby>む<ruby>時間<rt>じかん</rt></ruby>がない。",
+      "plain_ja": "仕事が忙しくなる一方で、休む時間がない。",
+      "audio_url": "/api/learn/media/courses/ippou-da_2.mp3",
+      "vocab": [
+        {
+          "word": "忙しい",
+          "reading": "いそがしい",
+          "en": "busy"
+        }
+      ]
+    },
+    {
+      "id": "ippou-da_3",
+      "ruby_html": "この<ruby>町<rt>まち</rt></ruby>の<ruby>人口<rt>じんこう</rt></ruby>は<ruby>毎年<rt>まいとし</rt></ruby><ruby>減<rt>へ</rt></ruby>る<ruby>一方<rt>いっぽう</rt></ruby>です。",
+      "plain_ja": "この町の人口は毎年減る一方です。",
+      "audio_url": "/api/learn/media/courses/ippou-da_3.mp3",
+      "vocab": [
+        {
+          "word": "人口",
+          "reading": "じんこう",
+          "en": "population"
+        }
+      ]
+    }
+  ]
+}

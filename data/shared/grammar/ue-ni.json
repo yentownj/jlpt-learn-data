@@ -1,0 +1,85 @@
+{
+  "slug": "ue-ni",
+  "level": "N3",
+  "title_ja": "〜うえに（累加）",
+  "reading_ja": "うえに",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な ／ Noun + の"
+    },
+    {
+      "kind": "mark",
+      "text": "うえに"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:ue-ni"
+  ],
+  "linked_lecture_slug": "n3-deguchi-ueni",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "ue-ni_1",
+      "ruby_html": "このレストランは<ruby>安<rt>やす</rt></ruby>いうえに、とてもおいしいです。",
+      "plain_ja": "このレストランは安いうえに、とてもおいしいです。",
+      "audio_url": "/api/learn/media/courses/ue-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "安い",
+          "reading": "やすい",
+          "en": "cheap"
+        }
+      ]
+    },
+    {
+      "id": "ue-ni_2",
+      "ruby_html": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>風邪<rt>かぜ</rt></ruby>をひいたうえに、<ruby>財布<rt>さいふ</rt></ruby>まで<ruby>落<rt>お</rt></ruby>としてしまった。",
+      "plain_ja": "今日は風邪をひいたうえに、財布まで落としてしまった。",
+      "audio_url": "/api/learn/media/courses/ue-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "風邪",
+          "reading": "かぜ",
+          "en": "cold (illness)"
+        },
+        {
+          "word": "財布",
+          "reading": "さいふ",
+          "en": "wallet"
+        }
+      ]
+    },
+    {
+      "id": "ue-ni_3",
+      "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>親切<rt>しんせつ</rt></ruby>なうえに、<ruby>仕事<rt>しごと</rt></ruby>も<ruby>早<rt>はや</rt></ruby>い。",
+      "plain_ja": "彼は親切なうえに、仕事も早い。",
+      "audio_url": "/api/learn/media/courses/ue-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "親切",
+          "reading": "しんせつ",
+          "en": "kind"
+        }
+      ]
+    }
+  ]
+}

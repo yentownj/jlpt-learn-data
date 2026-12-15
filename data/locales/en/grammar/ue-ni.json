@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Not only ~, but also ~ / On top of that ~",
+  "explanation": "Stacks two facts that point in the SAME evaluative direction — either two good points ('cheap AND delicious') or two bad points ('rainy AND forgot my umbrella').",
+  "pitfall": "Both halves MUST share the same positive or negative tone! Never combine a positive and a negative with うえに (×安いうえにおいしくない → use のに or が instead).",
+  "examples": [
+    {
+      "gloss": "This restaurant cheap on-top-of, very delicious-is.",
+      "translation": "Not only is this restaurant cheap, it is also very delicious."
+    },
+    {
+      "gloss": "Today cold caught on-top-of, wallet even dropped.",
+      "translation": "On top of catching a cold today, I even dropped my wallet."
+    },
+    {
+      "gloss": "He kind-na on-top-of, work also fast.",
+      "translation": "He is not only kind, but also fast at his work."
+    }
+  ]
+}

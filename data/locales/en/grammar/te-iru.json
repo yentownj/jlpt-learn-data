@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Ongoing action ('is -ing'), resulting state, or regular habit",
+  "explanation": "With action verbs (食べる, 降る), 〜ている means an action in progress ('is eating'). With instantaneous change-of-state verbs (結婚する, 知る, 開く), 〜ている means the resulting state ('is married', 'knows', 'is open').",
+  "pitfall": "Do NOT translate 死んでいる as 'is dying' — it means 'is dead' (the state resulting from dying). Likewise 知っています means 'I know', and its negative is 知りません (NOT 知っていません)!",
+  "examples": [
+    {
+      "gloss": "Now, rain falling-is.",
+      "translation": "It is raining right now."
+    },
+    {
+      "gloss": "Older-sister Osaka-in living-is.",
+      "translation": "My older sister lives in Osaka."
+    },
+    {
+      "gloss": "That person's name knowing-is-Q?",
+      "translation": "Do you know that person's name?"
+    }
+  ]
+}

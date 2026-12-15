@@ -1,0 +1,91 @@
+{
+  "slug": "kawari-ni",
+  "level": "N3",
+  "title_ja": "〜かわりに（代替・交換・対比）",
+  "reading_ja": "かわりに",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb Plain"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun + の"
+    },
+    {
+      "kind": "mark",
+      "text": "かわりに"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:kawari-ni"
+  ],
+  "linked_lecture_slug": "n3-deguchi-kawarini",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "kawari-ni_1",
+      "ruby_html": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>部長<rt>ぶちょう</rt></ruby>のかわりに<ruby>私<rt>わたし</rt></ruby>が<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>出席<rt>しゅっせき</rt></ruby>します。",
+      "plain_ja": "今日は部長のかわりに私が会議に出席します。",
+      "audio_url": "/api/learn/media/courses/kawari-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "部長",
+          "reading": "ぶちょう",
+          "en": "department manager"
+        },
+        {
+          "word": "出席する",
+          "reading": "しゅっせきする",
+          "en": "to attend"
+        }
+      ]
+    },
+    {
+      "id": "kawari-ni_2",
+      "ruby_html": "<ruby>英語<rt>えいご</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えるかわりに、<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>教<rt>おし</rt></ruby>えてください。",
+      "plain_ja": "英語を教えるかわりに、日本語を教えてください。",
+      "audio_url": "/api/learn/media/courses/kawari-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "英語",
+          "reading": "えいご",
+          "en": "English"
+        }
+      ]
+    },
+    {
+      "id": "kawari-ni_3",
+      "ruby_html": "このアパートは<ruby>狭<rt>せま</rt></ruby>いかわりに、<ruby>家賃<rt>やちん</rt></ruby>がとても<ruby>安<rt>やす</rt></ruby>い。",
+      "plain_ja": "このアパートは狭いかわりに、家賃がとても安い。",
+      "audio_url": "/api/learn/media/courses/kawari-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "狭い",
+          "reading": "せまい",
+          "en": "narrow / small"
+        },
+        {
+          "word": "家賃",
+          "reading": "やちん",
+          "en": "rent"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "slug": "koto-kara",
+  "level": "N3",
+  "title_ja": "〜ことから（理由・由来・判断の根拠）",
+  "reading_ja": "ことから",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj + な ／ Noun + である"
+    },
+    {
+      "kind": "mark",
+      "text": "ことから"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:koto-kara"
+  ],
+  "linked_lecture_slug": "n3-deguchi-kotokara",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "koto-kara_1",
+      "ruby_html": "この<ruby>花<rt>はな</rt></ruby>は<ruby>星<rt>ほし</rt></ruby>の<ruby>形<rt>かたち</rt></ruby>に<ruby>似<rt>に</rt></ruby>ていることから、「スターフラワー」と<ruby>呼<rt>よ</rt></ruby>ばれている。",
+      "plain_ja": "この花は星の形に似ていることから、「スターフラワー」と呼ばれている。",
+      "audio_url": "/api/learn/media/courses/koto-kara_1.mp3",
+      "vocab": [
+        {
+          "word": "似る",
+          "reading": "にる",
+          "en": "to resemble"
+        },
+        {
+          "word": "呼ぶ",
+          "reading": "よぶ",
+          "en": "to call"
+        }
+      ]
+    },
+    {
+      "id": "koto-kara_2",
+      "ruby_html": "<ruby>部屋<rt>へや</rt></ruby>の<ruby>電気<rt>でんき</rt></ruby>が<ruby>消<rt>き</rt></ruby>えていることから、<ruby>誰<rt>だれ</rt></ruby>もいないことが<ruby>分<rt>わ</rt></ruby>かった。",
+      "plain_ja": "部屋の電気が消えていることから、誰もいないことが分かった。",
+      "audio_url": "/api/learn/media/courses/koto-kara_2.mp3",
+      "vocab": [
+        {
+          "word": "消える",
+          "reading": "きえる",
+          "en": "to go out (light)"
+        }
+      ]
+    },
+    {
+      "id": "koto-kara_3",
+      "ruby_html": "ちょっとした<ruby>誤解<rt>ごかい</rt></ruby>があったことから、<ruby>大<rt>おお</rt></ruby>きなけんかになってしまった。",
+      "plain_ja": "ちょっとした誤解があったことから、大きなけんかになってしまった。",
+      "audio_url": "/api/learn/media/courses/koto-kara_3.mp3",
+      "vocab": [
+        {
+          "word": "誤解",
+          "reading": "ごかい",
+          "en": "misunderstanding"
+        }
+      ]
+    }
+  ]
+}

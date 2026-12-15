@@ -1,0 +1,83 @@
+{
+  "slug": "ni-yoruto",
+  "level": "N3",
+  "title_ja": "〜によると／〜によれば",
+  "reading_ja": "によると",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Information Source (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "によると／によれば 〜そうだ／〜ということだ"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:ni-yoruto"
+  ],
+  "linked_lecture_slug": "n3-sambon-yoruto",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "ni-yoruto_1",
+      "ruby_html": "<ruby>天気予報<rt>てんきよほう</rt></ruby>によると、<ruby>明日<rt>あした</rt></ruby>は<ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>るそうです。",
+      "plain_ja": "天気予報によると、明日は雪が降るそうです。",
+      "audio_url": "/api/learn/media/courses/ni-yoruto_1.mp3",
+      "vocab": [
+        {
+          "word": "天気予報",
+          "reading": "てんきよほう",
+          "en": "weather forecast"
+        },
+        {
+          "word": "雪",
+          "reading": "ゆき",
+          "en": "snow"
+        }
+      ]
+    },
+    {
+      "id": "ni-yoruto_2",
+      "ruby_html": "<ruby>友達<rt>ともだち</rt></ruby>の<ruby>話<rt>はなし</rt></ruby>によると、あの<ruby>店<rt>みせ</rt></ruby>のケーキはとてもおいしいらしい。",
+      "plain_ja": "友達の話によると、あの店のケーキはとてもおいしいらしい。",
+      "audio_url": "/api/learn/media/courses/ni-yoruto_2.mp3",
+      "vocab": [
+        {
+          "word": "話",
+          "reading": "はなし",
+          "en": "story / talk"
+        }
+      ]
+    },
+    {
+      "id": "ni-yoruto_3",
+      "ruby_html": "<ruby>調査<rt>ちょうさ</rt></ruby>によれば、<ruby>若者<rt>わかもの</rt></ruby>の<ruby>読書<rt>どくしょ</rt></ruby><ruby>時間<rt>じかん</rt></ruby>が<ruby>減<rt>へ</rt></ruby>っているということだ。",
+      "plain_ja": "調査によれば、若者の読書時間が減っているということだ。",
+      "audio_url": "/api/learn/media/courses/ni-yoruto_3.mp3",
+      "vocab": [
+        {
+          "word": "調査",
+          "reading": "ちょうさ",
+          "en": "survey"
+        },
+        {
+          "word": "減る",
+          "reading": "へる",
+          "en": "to decrease"
+        }
+      ]
+    }
+  ]
+}

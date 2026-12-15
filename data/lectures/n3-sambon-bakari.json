@@ -1,0 +1,94 @@
+{
+  "lecture_id": "lec_n3_sambon_bakari",
+  "slug": "n3-sambon-bakari",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "15 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:bakari"
+  ],
+  "linked_course_slug": "bakari",
+  "linked_courses": [
+    "bakari"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-sambon-bakari.webp",
+  "titles": {
+    "en": "N3 Repetition & Recency: 〜ばかり (Nothing but / Just finished)",
+    "zh-Hans": "N3 高频句型：「〜ばかり」多义用法精析",
+    "zh-Hant": "N3 高频句型：「〜ばかり」多义用法精析",
+    "ja": "N3文法：「〜ばかり」の用法まとめ"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "5OdWJLASEOQ",
+      "video_title": "「ばかり」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=5OdWJLASEOQ",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "BHJ-UZLENPc",
+      "video_title": "【N3】QUARTET Lesson 3 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=BHJ-UZLENPc",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "bakari",
+        "level": "N3",
+        "title_ja": "〜ばかり（限定・直後・進行）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Noun / V-て"
+          },
+          {
+            "kind": "mark",
+            "text": "ばかり（only / nothing but）"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "verb",
+            "text": "V-た"
+          },
+          {
+            "kind": "mark",
+            "text": "ばかり（just did）"
+          }
+        ],
+        "meaning_en": "Nothing but ~ (excessive repetition) / Just finished ~",
+        "meaning_ja": "①「そればかり繰り返している（批判・あきれ）」と、②「〜したばかり（感覚的にまだ新しい）」の2用法が N3 の超頻出です。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "弟",
+        "reading": "おとうと",
+        "en": "younger brother"
+      },
+      {
+        "word": "壊れる",
+        "reading": "こわれる",
+        "en": "to break"
+      },
+      {
+        "word": "甘い",
+        "reading": "あまい",
+        "en": "sweet"
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "slug": "node-reason",
+  "level": "N4",
+  "title_ja": "〜ので（客観的理由・丁寧な原因）",
+  "reading_ja": "ので",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "な-adj / Noun + な"
+    },
+    {
+      "kind": "mark",
+      "text": "ので"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:node-reason"
+  ],
+  "linked_lecture_slug": "n4-node-noni",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "node-reason_1",
+      "ruby_html": "<ruby>道<rt>みち</rt></ruby>が<ruby>混<rt>こ</rt></ruby>んでいたので、<ruby>少<rt>すこ</rt></ruby>し<ruby>遅<rt>おく</rt></ruby>れました。",
+      "plain_ja": "道が混んでいたので、少し遅れました。",
+      "audio_url": "/api/learn/media/courses/node-reason_1.mp3",
+      "vocab": [
+        {
+          "word": "混む",
+          "reading": "こむ",
+          "en": "to be crowded"
+        },
+        {
+          "word": "遅れる",
+          "reading": "おくれる",
+          "en": "to be late"
+        }
+      ]
+    },
+    {
+      "id": "node-reason_2",
+      "ruby_html": "<ruby>明日<rt>あした</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みなので、<ruby>家<rt>いえ</rt></ruby>でのんびりします。",
+      "plain_ja": "明日は休みなので、家でのんびりします。",
+      "audio_url": "/api/learn/media/courses/node-reason_2.mp3",
+      "vocab": [
+        {
+          "word": "休み",
+          "reading": "やすみ",
+          "en": "day off / holiday"
+        }
+      ]
+    },
+    {
+      "id": "node-reason_3",
+      "ruby_html": "ここは<ruby>駅<rt>えき</rt></ruby>に<ruby>近<rt>ちか</rt></ruby>くて<ruby>便利<rt>べんり</rt></ruby>なので、<ruby>人気<rt>にんき</rt></ruby>があります。",
+      "plain_ja": "ここは駅に近くて便利なので、人気があります。",
+      "audio_url": "/api/learn/media/courses/node-reason_3.mp3",
+      "vocab": [
+        {
+          "word": "便利",
+          "reading": "べんり",
+          "en": "convenient"
+        },
+        {
+          "word": "人気",
+          "reading": "にんき",
+          "en": "popularity"
+        }
+      ]
+    }
+  ]
+}

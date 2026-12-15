@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Location of existence/destination (に) vs Location of action/means (で)",
+  "explanation": "Use に for static existence (いる/ある), specific clock/calendar points in time (七時に), and movement destinations (学校に行く). Use で for the stage where an action happens (図書館で勉強する) or the tool/transport used (電車で行く).",
+  "pitfall": "Never use で with います/あります for static existence (say 部屋に猫がいます), unless an event takes place there (駅でパーティーがあります).",
+  "examples": [
+    {
+      "gloss": "Every-day train-by company-to go.",
+      "translation": "I go to work by train every day."
+    },
+    {
+      "gloss": "Library-at homework did.",
+      "translation": "I did my homework at the library."
+    },
+    {
+      "gloss": "Park-in dogs two-counters exist.",
+      "translation": "There are two dogs in the park."
+    }
+  ]
+}

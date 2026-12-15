@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Without doing ~ (Slightly formal equivalent of 〜ないで)",
+  "explanation": "Replace ない with ず (or ずに) to mean 'without doing X'. Crucial irregular form: する becomes せず(に) (NOT しずに!). 来る becomes こず(に).",
+  "pitfall": "Watch out for する → せずに! It is one of the single most tested conjugation items in JLPT N3.",
+  "examples": [
+    {
+      "gloss": "Breakfast eat-without house left.",
+      "translation": "I left the house without eating breakfast."
+    },
+    {
+      "gloss": "Dictionary use-without this passage read-try-please.",
+      "translation": "Please try reading this passage without using a dictionary."
+    },
+    {
+      "gloss": "Give-up-without end-until let's-do-our-best.",
+      "translation": "Let's keep going until the end without giving up."
+    }
+  ]
+}

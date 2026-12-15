@@ -1,0 +1,82 @@
+{
+  "slug": "conditional-tara-ba",
+  "level": "N4",
+  "title_ja": "〜たら／〜ば（条件表現）",
+  "reading_ja": "たら・ば",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / Adj / N (Past た-form) + ら"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "Verb ば-form (u→eba / ru→reba)"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:conditional-tara-ba"
+  ],
+  "linked_lecture_slug": "n4-conditionals",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "conditional-tara-ba_1",
+      "ruby_html": "<ruby>駅<rt>えき</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたら、<ruby>電話<rt>でんわ</rt></ruby>してください。",
+      "plain_ja": "駅に着いたら、電話してください。",
+      "audio_url": "/api/learn/media/courses/conditional-tara-ba_1.mp3",
+      "vocab": [
+        {
+          "word": "着く",
+          "reading": "つく",
+          "en": "to arrive"
+        },
+        {
+          "word": "電話する",
+          "reading": "でんわする",
+          "en": "to call"
+        }
+      ]
+    },
+    {
+      "id": "conditional-tara-ba_2",
+      "ruby_html": "<ruby>安<rt>やす</rt></ruby>ければ、<ruby>買<rt>か</rt></ruby>いたいです。",
+      "plain_ja": "安ければ、買いたいです。",
+      "audio_url": "/api/learn/media/courses/conditional-tara-ba_2.mp3",
+      "vocab": [
+        {
+          "word": "安い",
+          "reading": "やすい",
+          "en": "cheap"
+        }
+      ]
+    },
+    {
+      "id": "conditional-tara-ba_3",
+      "ruby_html": "<ruby>時間<rt>じかん</rt></ruby>があったら、また<ruby>遊<rt>あそ</rt></ruby>びましょう。",
+      "plain_ja": "時間があったら、また遊びましょう。",
+      "audio_url": "/api/learn/media/courses/conditional-tara-ba_3.mp3",
+      "vocab": [
+        {
+          "word": "遊ぶ",
+          "reading": "あそぶ",
+          "en": "to hang out / play"
+        }
+      ]
+    }
+  ]
+}

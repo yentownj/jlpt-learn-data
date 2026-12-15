@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Because ~ / Since ~ (Objective, softer, polite reason)",
+  "explanation": "Like から, ので states a cause or reason, but feels more objective, matter-of-fact, and softer when apologizing or asking favors. Crucial rule: Nouns and な-adjectives MUST take な before ので (雨なので, 静かなので).",
+  "pitfall": "Never write だので! Always switch だ → な before ので (学生なので, 便利なので). Avoid pairing ので with strong commands (〜しろ).",
+  "examples": [
+    {
+      "gloss": "Road was-crowded since, a-little was-late.",
+      "translation": "Because the road was congested, I was a little late."
+    },
+    {
+      "gloss": "Tomorrow holiday-na-since, home-at relax.",
+      "translation": "Since tomorrow is a day off, I'll relax at home."
+    },
+    {
+      "gloss": "Here station-to close-and convenient-na-since, popular is.",
+      "translation": "Because it is close to the station and convenient, it is popular."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Modifier & Possession particle (N1's N2 / N2 of N1)",
+  "explanation": "の links two nouns so that the first noun narrows down, owns, or describes the second noun. Unlike English 'of', the modifier ALWAYS comes first in Japanese (日本 の 大学 = Japan's university).",
+  "pitfall": "Do not insert の between an い-adjective and a noun (say 新しい本, never 新しいの本).",
+  "examples": [
+    {
+      "gloss": "As-for this, my umbrella is.",
+      "translation": "This is my umbrella."
+    },
+    {
+      "gloss": "As-for Tanaka, Tokyo University's teacher is.",
+      "translation": "Mr. Tanaka is a professor at the University of Tokyo."
+    },
+    {
+      "gloss": "Desk's top-at book exists.",
+      "translation": "There is a book on the desk."
+    }
+  ]
+}

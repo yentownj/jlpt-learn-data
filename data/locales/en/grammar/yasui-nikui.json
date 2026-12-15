@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Easy to ~ / Hard to ~ (Inherent ease or tendency)",
+  "explanation": "Attach やすい (easy / prone to) or にくい (hard / awkward to) to the Verb ます-stem. The resulting compound behaves just like an い-adjective (書きやすいペン = an easy-to-write-with pen). やすい can also mean 'tends to' (風邪をひきやすい = catches colds easily).",
+  "pitfall": "Do not use 〜やすい for skills that require external opportunity; it describes the inherent property of the thing or action itself.",
+  "examples": [
+    {
+      "gloss": "This pen very write-easy-is.",
+      "translation": "This pen is very easy to write with."
+    },
+    {
+      "gloss": "These shoes a-little walk-hard-are.",
+      "translation": "These shoes are a bit hard to walk in."
+    },
+    {
+      "gloss": "White clothes get-dirty-easily.",
+      "translation": "White clothes get dirty easily."
+    }
+  ]
+}

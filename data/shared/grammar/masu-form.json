@@ -1,0 +1,88 @@
+{
+  "slug": "masu-form",
+  "level": "N5",
+  "title_ja": "〜ます／〜ません（動詞丁寧形）",
+  "reading_ja": "ます・ません",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb Stem (連用形)"
+    },
+    {
+      "kind": "mark",
+      "text": "ます／ません／ました／ませんでした"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:masu-form"
+  ],
+  "linked_lecture_slug": "n5-masu-verbs",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "masu-form_1",
+      "ruby_html": "<ruby>毎朝<rt>まいあさ</rt></ruby>七<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。",
+      "plain_ja": "毎朝七時に起きます。",
+      "audio_url": "/api/learn/media/courses/masu-form_1.mp3",
+      "vocab": [
+        {
+          "word": "毎朝",
+          "reading": "まいあさ",
+          "en": "every morning"
+        },
+        {
+          "word": "起きる",
+          "reading": "おきる",
+          "en": "to wake up"
+        }
+      ]
+    },
+    {
+      "id": "masu-form_2",
+      "ruby_html": "<ruby>昨日<rt>きのう</rt></ruby>はテレビを<ruby>見<rt>み</rt></ruby>ませんでした。",
+      "plain_ja": "昨日はテレビを見ませんでした。",
+      "audio_url": "/api/learn/media/courses/masu-form_2.mp3",
+      "vocab": [
+        {
+          "word": "昨日",
+          "reading": "きのう",
+          "en": "yesterday"
+        },
+        {
+          "word": "見る",
+          "reading": "みる",
+          "en": "to watch"
+        }
+      ]
+    },
+    {
+      "id": "masu-form_3",
+      "ruby_html": "<ruby>明日<rt>あした</rt></ruby><ruby>友達<rt>ともだち</rt></ruby>と<ruby>映画<rt>えいが</rt></ruby>を<ruby>見<rt>み</rt></ruby>ます。",
+      "plain_ja": "明日友達と映画を見ます。",
+      "audio_url": "/api/learn/media/courses/masu-form_3.mp3",
+      "vocab": [
+        {
+          "word": "明日",
+          "reading": "あした",
+          "en": "tomorrow"
+        },
+        {
+          "word": "映画",
+          "reading": "えいが",
+          "en": "movie"
+        }
+      ]
+    }
+  ]
+}

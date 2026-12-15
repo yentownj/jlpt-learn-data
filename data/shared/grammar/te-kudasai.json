@@ -1,0 +1,87 @@
+{
+  "slug": "te-kudasai",
+  "level": "N5",
+  "title_ja": "〜てください",
+  "reading_ja": "てください",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb て-form"
+    },
+    {
+      "kind": "mark",
+      "text": "ください"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:te-kudasai"
+  ],
+  "linked_lecture_slug": "n5-te-form",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "te-kudasai_1",
+      "ruby_html": "ここに<ruby>名前<rt>なまえ</rt></ruby>を<ruby>書<rt>か</rt></ruby>いてください。",
+      "plain_ja": "ここに名前を書いてください。",
+      "audio_url": "/api/learn/media/courses/te-kudasai_1.mp3",
+      "vocab": [
+        {
+          "word": "名前",
+          "reading": "なまえ",
+          "en": "name"
+        },
+        {
+          "word": "書く",
+          "reading": "かく",
+          "en": "to write"
+        }
+      ]
+    },
+    {
+      "id": "te-kudasai_2",
+      "ruby_html": "もう少しゆっくり<ruby>話<rt>はな</rt></ruby>してください。",
+      "plain_ja": "もう少しゆっくり話してください。",
+      "audio_url": "/api/learn/media/courses/te-kudasai_2.mp3",
+      "vocab": [
+        {
+          "word": "ゆっくり",
+          "reading": "ゆっくり",
+          "en": "slowly"
+        },
+        {
+          "word": "話す",
+          "reading": "はなす",
+          "en": "to speak"
+        }
+      ]
+    },
+    {
+      "id": "te-kudasai_3",
+      "ruby_html": "ここで<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>らないでください。",
+      "plain_ja": "ここで写真を撮らないでください。",
+      "audio_url": "/api/learn/media/courses/te-kudasai_3.mp3",
+      "vocab": [
+        {
+          "word": "写真",
+          "reading": "しゃしん",
+          "en": "photo"
+        },
+        {
+          "word": "撮る",
+          "reading": "とる",
+          "en": "to take (a photo)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "lecture_id": "lec_n3_sambon_tokoro",
+  "slug": "n3-sambon-tokoro",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "16 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:tokoro-da"
+  ],
+  "linked_course_slug": "tokoro-da",
+  "linked_courses": [
+    "tokoro-da"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-sambon-tokoro.webp",
+  "titles": {
+    "en": "N3 Action Timing: 〜ところだ (About to / In the middle / Just did)",
+    "zh-Hans": "N3 动作时点：「〜ところだ」三种时态精讲",
+    "zh-Hant": "N3 动作时点：「〜ところだ」三种时态精讲",
+    "ja": "N3文法：「〜ところだ」3つの時点の使い分け"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "guAcFgz4-Fc",
+      "video_title": "「ところ」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=guAcFgz4-Fc",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "CdIaLr3-vik",
+      "video_title": "【N3】QUARTET Lesson 3 Part 1 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=CdIaLr3-vik",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "tokoro-da",
+        "level": "N3",
+        "title_ja": "〜ところだ（動作の時点）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V-dict (about to) / V-ている (right in the middle) / V-た (just finished)"
+          },
+          {
+            "kind": "mark",
+            "text": "ところだ"
+          }
+        ],
+        "meaning_en": "Timing of an action: about to / right in the middle of / just finished",
+        "meaning_ja": "動作が「これから始まる」「今まさにしている」「ちょうど終わった」という時点をピンポイントで表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "昼ご飯",
+        "reading": "ひるごはん",
+        "en": "lunch"
+      },
+      {
+        "word": "ちょうど",
+        "reading": "ちょうど",
+        "en": "just / right"
+      },
+      {
+        "word": "たった今",
+        "reading": "たったいま",
+        "en": "just now"
+      }
+    ]
+  }
+}

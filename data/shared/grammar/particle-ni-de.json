@@ -1,0 +1,92 @@
+{
+  "slug": "particle-ni-de",
+  "level": "N5",
+  "title_ja": "〜に／〜で（場所・時間・手段）",
+  "reading_ja": "に・で",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Place / Time / Tool"
+    },
+    {
+      "kind": "particle",
+      "text": "に ／ で"
+    },
+    {
+      "kind": "verb",
+      "text": "Verb"
+    }
+  ],
+  "jlpt_tags": [
+    "N5",
+    "grammar:particle-ni-de"
+  ],
+  "linked_lecture_slug": "n5-particles-ni-de",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "particle-ni-de_1",
+      "ruby_html": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>会社<rt>かいしゃ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+      "plain_ja": "毎日電車で会社に行きます。",
+      "audio_url": "/api/learn/media/courses/particle-ni-de_1.mp3",
+      "vocab": [
+        {
+          "word": "電車",
+          "reading": "でんしゃ",
+          "en": "train"
+        },
+        {
+          "word": "会社",
+          "reading": "かいしゃ",
+          "en": "company"
+        }
+      ]
+    },
+    {
+      "id": "particle-ni-de_2",
+      "ruby_html": "<ruby>図書館<rt>としょかん</rt></ruby>で<ruby>宿題<rt>しゅくだい</rt></ruby>をしました。",
+      "plain_ja": "図書館で宿題をしました。",
+      "audio_url": "/api/learn/media/courses/particle-ni-de_2.mp3",
+      "vocab": [
+        {
+          "word": "図書館",
+          "reading": "としょかん",
+          "en": "library"
+        },
+        {
+          "word": "宿題",
+          "reading": "しゅくだい",
+          "en": "homework"
+        }
+      ]
+    },
+    {
+      "id": "particle-ni-de_3",
+      "ruby_html": "<ruby>公園<rt>こうえん</rt></ruby>に<ruby>犬<rt>いぬ</rt></ruby>が二<ruby>匹<rt>ひき</rt></ruby>います。",
+      "plain_ja": "公園に犬が二匹います。",
+      "audio_url": "/api/learn/media/courses/particle-ni-de_3.mp3",
+      "vocab": [
+        {
+          "word": "公園",
+          "reading": "こうえん",
+          "en": "park"
+        },
+        {
+          "word": "犬",
+          "reading": "いぬ",
+          "en": "dog"
+        }
+      ]
+    }
+  ]
+}

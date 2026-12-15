@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Can do ~ / Be able to ~ (Ability & possibility)",
+  "explanation": "Japanese expresses ability either via the compact Potential Form (話す→話せる, 食べる→食べられる) or the analytical pattern V-dict + ことができる. Note that direct objects frequently take が instead of を (日本語が話せる).",
+  "pitfall": "In casual speech, ru-verbs often drop ら (食べれる — ら抜き言葉). Understand it in conversation, but NEVER choose ら抜き forms on the JLPT exam — always pick 食べられる / 見られる!",
+  "examples": [
+    {
+      "gloss": "Maria Japanese skillfully can-speak.",
+      "translation": "Maria can speak Japanese well."
+    },
+    {
+      "gloss": "This library-at books 10-volumes up-to borrow-can.",
+      "translation": "You can borrow up to ten books at this library."
+    },
+    {
+      "gloss": "Spicy food also can-eat-Q?",
+      "translation": "Can you eat spicy food too?"
+    }
+  ]
+}

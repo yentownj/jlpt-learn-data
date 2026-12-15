@@ -1,0 +1,78 @@
+{
+  "slug": "tsumori-da",
+  "level": "N4",
+  "title_ja": "〜つもりだ（予定・意志）",
+  "reading_ja": "つもりだ",
+  "freq_stars": 4,
+  "registers": [
+    "Polite",
+    "Casual",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb dict-form ／ ない-form"
+    },
+    {
+      "kind": "mark",
+      "text": "つもりだ／つもりです"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:tsumori-da"
+  ],
+  "linked_lecture_slug": "n4-tsumori-kamo",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "tsumori-da_1",
+      "ruby_html": "<ruby>来年<rt>らいねん</rt></ruby>は<ruby>日本<rt>にほん</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>くつもりです。",
+      "plain_ja": "来年は日本で働くつもりです。",
+      "audio_url": "/api/learn/media/courses/tsumori-da_1.mp3",
+      "vocab": [
+        {
+          "word": "来年",
+          "reading": "らいねん",
+          "en": "next year"
+        },
+        {
+          "word": "働く",
+          "reading": "はたらく",
+          "en": "to work"
+        }
+      ]
+    },
+    {
+      "id": "tsumori-da_2",
+      "ruby_html": "<ruby>週末<rt>しゅうまつ</rt></ruby>はどこにも<ruby>行<rt>い</rt></ruby>かないつもりです。",
+      "plain_ja": "週末はどこにも行かないつもりです。",
+      "audio_url": "/api/learn/media/courses/tsumori-da_2.mp3",
+      "vocab": [
+        {
+          "word": "週末",
+          "reading": "しゅうまつ",
+          "en": "weekend"
+        }
+      ]
+    },
+    {
+      "id": "tsumori-da_3",
+      "ruby_html": "そんなことを<ruby>言<rt>い</rt></ruby>うつもりはありませんでした。",
+      "plain_ja": "そんなことを言うつもりはありませんでした。",
+      "audio_url": "/api/learn/media/courses/tsumori-da_3.mp3",
+      "vocab": [
+        {
+          "word": "言う",
+          "reading": "いう",
+          "en": "to say"
+        }
+      ]
+    }
+  ]
+}

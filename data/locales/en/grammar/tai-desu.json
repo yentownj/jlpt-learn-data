@@ -1,0 +1,21 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Want to do ~ (First-person desire)",
+  "explanation": "Attach たい to the verb ます-stem to express what YOU want to do. Once attached, the whole verb+たい conjugates exactly like an い-adjective (食べたい → 食べたくない / 食べたかった). Object particle を can optionally switch to が.",
+  "pitfall": "Use 〜たい only for your own desires or direct questions to 'you'. For a third person ('He wants to go'), use 〜たがっている or 〜たいと言っている.",
+  "examples": [
+    {
+      "gloss": "Japan-to travel-for go-want-to.",
+      "translation": "I want to travel to Japan."
+    },
+    {
+      "gloss": "Today anything eat-want-not.",
+      "translation": "I don't want to eat anything today."
+    },
+    {
+      "gloss": "Cold water drink-want-to.",
+      "translation": "I want to drink cold water."
+    }
+  ]
+}

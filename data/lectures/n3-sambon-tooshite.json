@@ -1,0 +1,87 @@
+{
+  "lecture_id": "lec_n3_sambon_tooshite",
+  "slug": "n3-sambon-tooshite",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "14 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:tooshite-tsuujite"
+  ],
+  "linked_course_slug": "tooshite-tsuujite",
+  "linked_courses": [
+    "tooshite-tsuujite"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-sambon-tooshite.webp",
+  "titles": {
+    "en": "N3 Medium & Full Span: 〜を通して・〜を通じて",
+    "zh-Hans": "N3 媒介与全程：「〜を通して / 〜を通じて」辨析",
+    "zh-Hant": "N3 媒介与全程：「〜を通して / 〜を通じて」辨析",
+    "ja": "N3文法：「〜を通して」「〜を通じて」"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "njKDAKUb8SI",
+      "video_title": "「通して」・「通じて」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=njKDAKUb8SI",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "Y2xoyrUbw8E",
+      "video_title": "【N3】QUARTET Lesson 6 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=Y2xoyrUbw8E",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "tooshite-tsuujite",
+        "level": "N3",
+        "title_ja": "〜を通して／〜を通じて",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Medium / Person / Period (Noun)"
+          },
+          {
+            "kind": "mark",
+            "text": "を通して ／ を通じて"
+          }
+        ],
+        "meaning_en": "Through [medium/person] / Throughout [entire period]",
+        "meaning_ja": "①手段・きっかけ（〜を仲立ちにして）、②全期間ずっと（一年中〜）の2つの意味を表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "音楽",
+        "reading": "おんがく",
+        "en": "music"
+      },
+      {
+        "word": "島",
+        "reading": "しま",
+        "en": "island"
+      },
+      {
+        "word": "一年",
+        "reading": "いちねん",
+        "en": "one year"
+      },
+      {
+        "word": "学ぶ",
+        "reading": "まなぶ",
+        "en": "to learn"
+      }
+    ]
+  }
+}

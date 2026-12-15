@@ -1,0 +1,90 @@
+{
+  "lecture_id": "lec_n3_sambon_mama",
+  "slug": "n3-sambon-mama",
+  "level": "N3",
+  "category": "grammar",
+  "duration": "15 min",
+  "jlpt_tags": [
+    "N3",
+    "grammar:mama"
+  ],
+  "linked_course_slug": "mama",
+  "linked_courses": [
+    "mama"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n3-sambon-mama.webp",
+  "titles": {
+    "en": "N3 Unchanged State: 〜まま Explained in Easy Japanese",
+    "zh-Hans": "N3 状态保持：「〜まま」全日语精讲与中级拓展",
+    "zh-Hant": "N3 状态保持：「〜まま」全日语精讲与中级拓展",
+    "ja": "N3文法：「〜まま」をやさしい日本語で完全解説"
+  },
+  "sources": {
+    "ja": {
+      "platform": "youtube",
+      "video_id": "O8Lq5rLjsq4",
+      "video_title": "「まま」【JLPT N3】",
+      "author_name": "三本塾 -Sambon Juku-",
+      "author_url": "https://www.youtube.com/@sambonjuku",
+      "original_url": "https://www.youtube.com/watch?v=O8Lq5rLjsq4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "en": {
+      "platform": "youtube",
+      "video_id": "I-FhbIViHX4",
+      "video_title": "【N3】QUARTET Lesson 2 Part 2 | Intermediate Japanese",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=I-FhbIViHX4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "mama",
+        "level": "N3",
+        "title_ja": "〜まま（状態維持）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "V-た / V-ない"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "noun",
+            "text": "Noun + の ／ い-adj / な-adj+な"
+          },
+          {
+            "kind": "mark",
+            "text": "まま"
+          }
+        ],
+        "meaning_en": "As it is / Without changing the state (Left ~ing)",
+        "meaning_ja": "ある状態が変わらずにそのまま続いていることを表します。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "つける",
+        "reading": "つける",
+        "en": "to turn on"
+      },
+      {
+        "word": "靴",
+        "reading": "くつ",
+        "en": "shoes"
+      },
+      {
+        "word": "同じ",
+        "reading": "おなじ",
+        "en": "same"
+      }
+    ]
+  }
+}

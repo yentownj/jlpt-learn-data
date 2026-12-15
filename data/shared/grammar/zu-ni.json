@@ -1,0 +1,81 @@
+{
+  "slug": "zu-ni",
+  "level": "N3",
+  "title_ja": "〜ず／〜ずに（しないで）",
+  "reading_ja": "ずに",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ない-stem (drop ない) + ず（に）"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "する → せず（に）"
+    }
+  ],
+  "jlpt_tags": [
+    "N3",
+    "grammar:zu-ni"
+  ],
+  "linked_lecture_slug": "n3-sambon-zu",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "zu-ni_1",
+      "ruby_html": "<ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby>を<ruby>食<rt>た</rt></ruby>べずに<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>た。",
+      "plain_ja": "朝ご飯を食べずに家を出た。",
+      "audio_url": "/api/learn/media/courses/zu-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "朝ご飯",
+          "reading": "あさごはん",
+          "en": "breakfast"
+        }
+      ]
+    },
+    {
+      "id": "zu-ni_2",
+      "ruby_html": "<ruby>辞書<rt>じしょ</rt></ruby>を<ruby>使<rt>つか</rt></ruby>わずにこの<ruby>文章<rt>ぶんしょう</rt></ruby>を<ruby>読<rt>よ</rt></ruby>んでみてください。",
+      "plain_ja": "辞書を使わずにこの文章を読んでみてください。",
+      "audio_url": "/api/learn/media/courses/zu-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "文章",
+          "reading": "ぶんしょう",
+          "en": "text / passage"
+        }
+      ]
+    },
+    {
+      "id": "zu-ni_3",
+      "ruby_html": "<ruby>諦<rt>あきら</rt></ruby>めずに<ruby>最後<rt>さいご</rt></ruby>まで<ruby>頑張<rt>がんば</rt></ruby>りましょう。",
+      "plain_ja": "諦めずに最後まで頑張りましょう。",
+      "audio_url": "/api/learn/media/courses/zu-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "諦める",
+          "reading": "あきらめる",
+          "en": "to give up"
+        },
+        {
+          "word": "最後",
+          "reading": "さいご",
+          "en": "the end"
+        }
+      ]
+    }
+  ]
+}

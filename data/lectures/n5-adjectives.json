@@ -1,0 +1,91 @@
+{
+  "lecture_id": "lec_n5_adjectives",
+  "slug": "n5-adjectives",
+  "level": "N5",
+  "category": "grammar",
+  "duration": "27 min",
+  "jlpt_tags": [
+    "N5",
+    "grammar:i-na-adjectives"
+  ],
+  "linked_course_slug": "i-na-adjectives",
+  "linked_courses": [
+    "i-na-adjectives"
+  ],
+  "cover_image": "/api/learn/media/lectures/covers/n5-adjectives.webp",
+  "titles": {
+    "en": "N5 Adjectives: い-Adjectives & な-Adjectives Conjugation",
+    "zh-Hans": "N5 形容词：い形容词与な形容词变形全解",
+    "zh-Hant": "N5 形容词：い形容词与な形容词变形全解",
+    "ja": "N5形容詞：い形容詞・な形容詞の活用"
+  },
+  "sources": {
+    "en": {
+      "platform": "youtube",
+      "video_id": "zCzxXKFTYps",
+      "video_title": "【N5】Genki 1 Lesson 5 Japanese Grammar Made Clear | Japanese Adjectives",
+      "author_name": "ToKini Andy",
+      "author_url": "https://www.youtube.com/@ToKiniAndy",
+      "original_url": "https://www.youtube.com/watch?v=zCzxXKFTYps",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    },
+    "zh-Hant": {
+      "platform": "youtube",
+      "video_id": "GByt-fO-sRA",
+      "video_title": "【Ｎ５文法】～いです・～くないです（い形容詞肯定・否定）",
+      "author_name": "出口日語",
+      "author_url": "https://www.youtube.com/@deguchi",
+      "original_url": "https://www.youtube.com/watch?v=GByt-fO-sRA",
+      "status": "active",
+      "last_checked_at": "2026-12-15T11:41:07Z"
+    }
+  },
+  "companion": {
+    "grammar_cards": [
+      {
+        "slug": "i-na-adjectives",
+        "level": "N5",
+        "title_ja": "い形容詞・な形容詞の活用",
+        "formation": [
+          {
+            "kind": "adj",
+            "text": "い-adj (〜い → 〜くない／〜かった)"
+          },
+          {
+            "kind": "mark",
+            "text": "｜"
+          },
+          {
+            "kind": "adj",
+            "text": "な-adj (〜な + N／〜じゃない)"
+          }
+        ],
+        "meaning_en": "Conjugating い-adjectives and な-adjectives",
+        "meaning_ja": "日本語の形容詞には「い形容詞」と「な形容詞」の2種類があり、否定形や過去形の作り方がちがいます。"
+      }
+    ],
+    "vocab": [
+      {
+        "word": "おいしい",
+        "reading": "おいしい",
+        "en": "delicious"
+      },
+      {
+        "word": "静か",
+        "reading": "しずか",
+        "en": "quiet"
+      },
+      {
+        "word": "町",
+        "reading": "まち",
+        "en": "town"
+      },
+      {
+        "word": "寒い",
+        "reading": "さむい",
+        "en": "cold"
+      }
+    ]
+  }
+}

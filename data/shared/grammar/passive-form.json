@@ -1,0 +1,82 @@
+{
+  "slug": "passive-form",
+  "level": "N4",
+  "title_ja": "受身形（〜られる）",
+  "reading_ja": "うけみけい",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "u-verb (u→areru) / ru-verb (る→られる) / される・こられる"
+    },
+    {
+      "kind": "mark",
+      "text": ""
+    },
+    {
+      "kind": "particle",
+      "text": "（相手）に"
+    }
+  ],
+  "jlpt_tags": [
+    "N4",
+    "grammar:passive-form"
+  ],
+  "linked_lecture_slug": "n4-passive-causative",
+  "available_locales": [
+    "en",
+    "ja"
+  ],
+  "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
+  "examples": [
+    {
+      "id": "passive-form_1",
+      "ruby_html": "<ruby>先生<rt>せんせい</rt></ruby>に<ruby>褒<rt>ほ</rt></ruby>められて、とてもうれしかったです。",
+      "plain_ja": "先生に褒められて、とてもうれしかったです。",
+      "audio_url": "/api/learn/media/courses/passive-form_1.mp3",
+      "vocab": [
+        {
+          "word": "褒める",
+          "reading": "ほめる",
+          "en": "to praise"
+        }
+      ]
+    },
+    {
+      "id": "passive-form_2",
+      "ruby_html": "<ruby>帰<rt>かえ</rt></ruby>る<ruby>途中<rt>とちゅう</rt></ruby>で<ruby>雨<rt>あめ</rt></ruby>に<ruby>降<rt>ふ</rt></ruby>られました。",
+      "plain_ja": "帰る途中で雨に降られました。",
+      "audio_url": "/api/learn/media/courses/passive-form_2.mp3",
+      "vocab": [
+        {
+          "word": "途中",
+          "reading": "とちゅう",
+          "en": "on the way"
+        }
+      ]
+    },
+    {
+      "id": "passive-form_3",
+      "ruby_html": "この<ruby>建物<rt>たてもの</rt></ruby>は100<ruby>年<rt>ねん</rt></ruby><ruby>前<rt>まえ</rt></ruby>に<ruby>建<rt>た</rt></ruby>てられました。",
+      "plain_ja": "この建物は100年前に建てられました。",
+      "audio_url": "/api/learn/media/courses/passive-form_3.mp3",
+      "vocab": [
+        {
+          "word": "建物",
+          "reading": "たてもの",
+          "en": "building"
+        },
+        {
+          "word": "建てる",
+          "reading": "たてる",
+          "en": "to build"
+        }
+      ]
+    }
+  ]
+}
