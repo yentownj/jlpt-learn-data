@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Hanya melulu ~ / Baru saja ~ (〜ばかり)",
+  "explanation": "Dua fungsi utama N3: (1) N / Vて + ばかりいる = terus-terusan hanya melakukan hal itu (bernada kesal); (2) Vた + ばかり = baru saja selesai (secara subjektif).",
+  "pitfall": "Jangan tertukar antara 「てばかり」 (melulu melakukan) dan 「たばかり」 (baru saja selesai).",
+  "examples": [
+    {
+      "translation": "Adik laki-laki saya setiap hari hanya melulu main game."
+    },
+    {
+      "translation": "Smartphone yang baru saya beli minggu lalu sudah rusak."
+    },
+    {
+      "translation": "Kalau hanya makan makanan manis terus, tidak baik untuk kesehatan lho."
+    }
+  ]
+}

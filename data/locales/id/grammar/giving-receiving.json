@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Memberi & menerima kebaikan (てあげる・てくれる・てもらう)",
+  "explanation": "Arah kebaikan dibedakan tegas: 「てあげる」 (saya membantu orang lain), 「てくれる」 (orang lain membantu saya), 「てもらう」 (saya menerima bantuan dari seseorang dengan partikel 「に」).",
+  "pitfall": "Jangan pernah memakai 「てあげる」 saat orang lain membantu Anda — selalu gunakan 「てくれる」!",
+  "examples": [
+    {
+      "translation": "Teman saya baik hati mengantar saya ke stasiun."
+    },
+    {
+      "translation": "Saya meminta guru mengoreksi karangan saya."
+    },
+    {
+      "translation": "Saya mengajari adik perempuan bahasa Inggris."
+    }
+  ]
+}

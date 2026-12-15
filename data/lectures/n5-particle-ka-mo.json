@@ -28,7 +28,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=ftXNzFRpDbk",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -38,7 +38,37 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=_T3dW_uSJwI",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "ko": {
+      "platform": "youtube",
+      "video_id": "xvbXIG2gNbY",
+      "video_title": "[기초일본어#41. 코소아도1탄'この、その、あの、どの、これ、それ、あれ、どれ’] 무료 일본어",
+      "author_name": "유하다요",
+      "author_url": "https://www.youtube.com/@yuhadayo",
+      "original_url": "https://www.youtube.com/watch?v=xvbXIG2gNbY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "id": {
+      "platform": "youtube",
+      "video_id": "sBVwINRzTKA",
+      "video_title": "【Bunpo JLPT N5】Kata Tunjuk: Kore, Sore, Are, Dore? - Belajar Bahasa Jepang",
+      "author_name": "Kunihashi Arianto 【Sensei】",
+      "author_url": "https://www.youtube.com/@KunihashiSensei",
+      "original_url": "https://www.youtube.com/watch?v=sBVwINRzTKA",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "th": {
+      "platform": "youtube",
+      "video_id": "-QpXItp-tsY",
+      "video_title": "สอนหลักไวยากรณ์ภาษาญี่ปุ่น JLPT N5 แบบเร่งรัด",
+      "author_name": "เรียนภาษาญี่ปุ่นกับพี่ริว",
+      "author_url": "https://www.youtube.com/@RyusoSense",
+      "original_url": "https://www.youtube.com/watch?v=-QpXItp-tsY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Theo như [nguồn tin] thì nghe nói ~ (〜によると／によれば)",
+  "explanation": "Dùng để trích dẫn nguồn thông tin (dự báo thời tiết, báo chí, bạn bè). Cuối câu gần như luôn đi cặp với mẫu truyền đạt 「〜そうだ／〜ということだ／〜らしい」.",
+  "pitfall": "Mẹo thi JLPT N3: thấy 「〜によると」 ở đầu câu, hãy tìm ngay đuôi truyền đạt ở cuối câu!",
+  "examples": [
+    {
+      "translation": "Theo dự báo thời tiết, nghe nói ngày mai trời sẽ có tuyết rơi."
+    },
+    {
+      "translation": "Theo lời bạn tôi kể, bánh ngọt ở quán kia có vẻ rất ngon."
+    },
+    {
+      "translation": "Theo khảo sát, thời gian đọc sách của giới trẻ đang giảm đi."
+    }
+  ]
+}

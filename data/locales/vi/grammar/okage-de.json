@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Nhờ có ~ (Nguyên nhân mang lại kết quả tốt 〜おかげで)",
+  "explanation": "Diễn tả lòng biết ơn đối với người hoặc yếu tố đem lại kết quả tích cực. Ngược lại, kết quả xấu phải dùng 「〜せいで」 (tại vì).",
+  "pitfall": "Không dùng 「おかげで」 cho kết quả tiêu cực trong bài thi JLPT vì sẽ mang sắc thái mỉa mai.",
+  "examples": [
+    {
+      "translation": "Nhờ có thầy giáo, tôi đã đỗ kỳ thi JLPT."
+    },
+    {
+      "translation": "Nhờ tập thể dục mỗi ngày nên cơ thể tôi đã khỏe mạnh hơn."
+    },
+    {
+      "translation": "Nhờ thời tiết đẹp nên tôi đã chụp được rất nhiều ảnh đẹp."
+    }
+  ]
+}

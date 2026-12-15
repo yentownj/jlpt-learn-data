@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "When it comes to ~ (singling out the most extreme/worst case)",
+  "explanation": "Singles out an extreme example — almost always negative — to show just how bad the situation has gotten.",
+  "pitfall": "Singles out an extreme example — almost always negative — to show just how bad the situation has gotten.",
+  "examples": [
+    {
+      "translation": "Every division is in the red this year, and as for Branch A, sales fell by more than half."
+    },
+    {
+      "translation": "My forgetfulness has been terrible lately — yesterday I even left my house keys at work."
+    },
+    {
+      "translation": "He is frequently late, and this week he was late three times."
+    }
+  ]
+}

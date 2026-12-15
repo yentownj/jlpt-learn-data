@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Selama ~ / Sejauh yang diketahui / Sebisa mungkin (〜限り)",
+  "explanation": "Tiga fungsi inti N2: (1) selama kondisi tetap berlaku (元気な限り); (2) sejauh jangkauan informasi (私の知る限りでは); (3) semaksimal mungkin (できる限り).",
+  "pitfall": "Bentuk negatif 「〜ない限り」 ('selama tidak...') adalah langganan soal JLPT N2!",
+  "examples": [
+    {
+      "translation": "Selama masih sehat, saya ingin terus bekerja."
+    },
+    {
+      "translation": "Sejauh yang saya ketahui, rencana itu belum diputuskan."
+    },
+    {
+      "translation": "Kami akan menanganinya secepat mungkin."
+    }
+  ]
+}

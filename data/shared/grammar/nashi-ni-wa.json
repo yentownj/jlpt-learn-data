@@ -1,0 +1,84 @@
+{
+  "slug": "nashi-ni-wa",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜なしには〜ない（如果没有……就绝不可能……）",
+  "reading_ja": "なしには",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Essential Noun"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V-dict + こと"
+    },
+    {
+      "kind": "mark",
+      "text": "なしには 〜ない"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:nashi-ni-wa"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "nashi-ni-wa_1",
+      "ruby_html": "<ruby>国民<rt>こくみん</rt></ruby>の<ruby>理解<rt>りかい</rt></ruby>なしには、この<ruby>改革<rt>かいかく</rt></ruby>は<ruby>成功<rt>せいこう</rt></ruby>しないだろう。",
+      "plain_ja": "国民の理解なしには、この改革は成功しないだろう。",
+      "audio_url": "/api/learn/media/courses/nashi-ni-wa_1.mp3",
+      "vocab": [
+        {
+          "word": "改革",
+          "reading": "かいかく",
+          "en": "reform"
+        }
+      ]
+    },
+    {
+      "id": "nashi-ni-wa_2",
+      "ruby_html": "<ruby>事前<rt>じぜん</rt></ruby>の<ruby>許可<rt>きょか</rt></ruby>なしには、ここへ<ruby>立<rt>た</rt></ruby>ち<ruby>入<rt>い</rt></ruby>ることはできない。",
+      "plain_ja": "事前の許可なしには、ここへ立ち入ることはできない。",
+      "audio_url": "/api/learn/media/courses/nashi-ni-wa_2.mp3",
+      "vocab": [
+        {
+          "word": "立ち入る",
+          "reading": "たちいる",
+          "en": "to enter / trespass"
+        }
+      ]
+    },
+    {
+      "id": "nashi-ni-wa_3",
+      "ruby_html": "<ruby>彼女<rt>かのじょ</rt></ruby>の<ruby>協力<rt>きょうりょく</rt></ruby>なしには、<ruby>今<rt>いま</rt></ruby>の<ruby>成果<rt>せいか</rt></ruby>は<ruby>得<rt>え</rt></ruby>られなかった。",
+      "plain_ja": "彼女の協力なしには、今の成果は得られなかった。",
+      "audio_url": "/api/learn/media/courses/nashi-ni-wa_3.mp3",
+      "vocab": [
+        {
+          "word": "成果",
+          "reading": "せいか",
+          "en": "results / achievement"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Rất có nguy cơ sẽ ~ (Hậu quả xấu 〜かねない)",
+  "explanation": "Gắn sau gốc thể ます của động từ để cảnh báo rằng nếu cứ tiếp tục như hiện tại thì rất dễ dẫn đến hậu quả tiêu cực (tai nạn, đổ bệnh, thất bại).",
+  "pitfall": "Chỉ dùng cho kết quả XẤU! Đừng nhầm với 「〜かねる」 (khó lòng làm được / từ chối khéo).",
+  "examples": [
+    {
+      "translation": "Cứ cố quá sức như vậy thì rất dễ đổ bệnh đấy."
+    },
+    {
+      "translation": "Một chút bất cẩn nhỏ có thể dẫn tới tai nạn lớn."
+    },
+    {
+      "translation": "Nếu cứ bỏ mặc thế này, vấn đề rất có thể sẽ nghiêm trọng hơn nữa."
+    }
+  ]
+}

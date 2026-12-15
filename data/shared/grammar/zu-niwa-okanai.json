@@ -1,0 +1,79 @@
+{
+  "slug": "zu-niwa-okanai",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜ずにはおかない（必定会……/绝不会善罢甘休）",
+  "reading_ja": "ずにはおかない",
+  "freq_stars": 5,
+  "registers": [
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Verb ない形词干 + ずにはおかない"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "する → せずにはおかない"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:zu-niwa-okanai"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "zu-niwa-okanai_1",
+      "ruby_html": "その<ruby>映画<rt>えいが</rt></ruby>のラストは、<ruby>見<rt>み</rt></ruby>る<ruby>人<rt>ひと</rt></ruby>を<ruby>感動<rt>かんどう</rt></ruby>させずにはおかない。",
+      "plain_ja": "その映画のラストは、見る人を感動させずにはおかない。",
+      "audio_url": "/api/learn/media/courses/zu-niwa-okanai_1.mp3",
+      "vocab": [
+        {
+          "word": "感動",
+          "reading": "かんどう",
+          "en": "deep emotion"
+        }
+      ]
+    },
+    {
+      "id": "zu-niwa-okanai_2",
+      "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>のユーモアは、<ruby>誰<rt>だれ</rt></ruby>をも<ruby>笑<rt>わら</rt></ruby>わせずにはおかない。",
+      "plain_ja": "彼のユーモアは、誰をも笑わせずにはおかない。",
+      "audio_url": "/api/learn/media/courses/zu-niwa-okanai_2.mp3",
+      "vocab": [
+        {
+          "word": "笑わせる",
+          "reading": "わらわせる",
+          "en": "to make someone laugh"
+        }
+      ]
+    },
+    {
+      "id": "zu-niwa-okanai_3",
+      "ruby_html": "これだけの<ruby>不正<rt>ふせい</rt></ruby>があったのだから、<ruby>真相<rt>しんそう</rt></ruby>を<ruby>明<rt>あき</rt></ruby>らかにせずにはおかない。",
+      "plain_ja": "これだけの不正があったのだから、真相を明らかにせずにはおかない。",
+      "audio_url": "/api/learn/media/courses/zu-niwa-okanai_3.mp3",
+      "vocab": [
+        {
+          "word": "不正",
+          "reading": "ふせい",
+          "en": "misconduct"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Ignoring ~ / Paying no heed to ~ (acting independently of others' concerns)",
+  "explanation": "Shows someone or something proceeding completely unaffected by surrounding worry, opposition, or expectations.",
+  "pitfall": "Shows someone or something proceeding completely unaffected by surrounding worry, opposition, or expectations.",
+  "examples": [
+    {
+      "translation": "Ignoring his parents' worries, the son set off alone around the world."
+    },
+    {
+      "translation": "Regardless of surrounding opposition, the plan proceeded as scheduled."
+    },
+    {
+      "translation": "Apart from the city noise, this garden remains serene."
+    }
+  ]
+}

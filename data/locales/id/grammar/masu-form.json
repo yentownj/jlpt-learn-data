@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Bentuk sopan kata kerja 〜ます／〜ません",
+  "explanation": "「〜ます」 dipakai untuk kebiasaan sekarang sekaligus rencana masa depan. Bentuknya: ます (positif), ません (negatif), ました (lampau), ませんでした (lampau negatif).",
+  "pitfall": "Waspadai kata kerja Grup 1 berakhiran -iru/-eru seperti 「帰る→帰ります」 dan 「走る→走ります」.",
+  "examples": [
+    {
+      "translation": "Setiap pagi saya bangun pukul 7."
+    },
+    {
+      "translation": "Kemarin saya tidak menonton TV."
+    },
+    {
+      "translation": "Besok saya akan menonton film bersama teman."
+    }
+  ]
+}

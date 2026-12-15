@@ -1,0 +1,75 @@
+{
+  "slug": "o-yosoni",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜をよそに（不顾……/置之度外）",
+  "reading_ja": "をよそに",
+  "freq_stars": 5,
+  "registers": [
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Surroundings / Worry / Opposition (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "をよそに"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:o-yosoni"
+  ],
+  "linked_lecture_slug": "n1-sambon-yosoni",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "o-yosoni_1",
+      "ruby_html": "<ruby>親<rt>おや</rt></ruby>の<ruby>心配<rt>しんぱい</rt></ruby>をよそに、<ruby>息子<rt>むすこ</rt></ruby>は<ruby>一人<rt>ひとり</rt></ruby>で<ruby>世界一周<rt>せかいいっしゅう</rt></ruby>の<ruby>旅<rt>たび</rt></ruby>に<ruby>出<rt>で</rt></ruby>た。",
+      "plain_ja": "親の心配をよそに、息子は一人で世界一周の旅に出た。",
+      "audio_url": "/api/learn/media/courses/o-yosoni_1.mp3",
+      "vocab": [
+        {
+          "word": "世界一周",
+          "reading": "せかいいっしゅう",
+          "en": "trip around the world"
+        }
+      ]
+    },
+    {
+      "id": "o-yosoni_2",
+      "ruby_html": "<ruby>周囲<rt>しゅうい</rt></ruby>の<ruby>反対<rt>はんたい</rt></ruby>をよそに、<ruby>計画<rt>けいかく</rt></ruby>は<ruby>予定<rt>よてい</rt></ruby>どおり<ruby>進<rt>すす</rt></ruby>められた。",
+      "plain_ja": "周囲の反対をよそに、計画は予定どおり進められた。",
+      "audio_url": "/api/learn/media/courses/o-yosoni_2.mp3",
+      "vocab": [
+        {
+          "word": "周囲",
+          "reading": "しゅうい",
+          "en": "surroundings"
+        }
+      ]
+    },
+    {
+      "id": "o-yosoni_3",
+      "ruby_html": "<ruby>都会<rt>とかい</rt></ruby>の<ruby>騒音<rt>そうおん</rt></ruby>をよそに、この<ruby>庭園<rt>ていえん</rt></ruby>だけは<ruby>静<rt>しず</rt></ruby>かだ。",
+      "plain_ja": "都会の騒音をよそに、この庭園だけは静かだ。",
+      "audio_url": "/api/learn/media/courses/o-yosoni_3.mp3",
+      "vocab": [
+        {
+          "word": "騒音",
+          "reading": "そうおん",
+          "en": "noise"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Trợ từ sở hữu và bổ nghĩa の ('của')",
+  "explanation": "「AのB」 ngược thứ tự so với tiếng Việt: danh từ đứng trước A bổ nghĩa cho danh từ đứng sau B (ví dụ: 日本の大学 = đại học của Nhật Bản).",
+  "pitfall": "Không chèn 「の」 giữa tính từ đuôi い và danh từ (sai: 新しいの本 → đúng: 新しい本).",
+  "examples": [
+    {
+      "translation": "Đây là chiếc ô của tôi."
+    },
+    {
+      "translation": "Thầy Tanaka là giáo viên của Đại học Tokyo."
+    },
+    {
+      "translation": "Trên bàn có một quyển sách."
+    }
+  ]
+}

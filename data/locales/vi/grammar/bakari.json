@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Chỉ toàn làm ~ / Vừa mới ~ (〜ばかり)",
+  "explanation": "Hai nghĩa quan trọng ở N3: (1) N / Vて + ばかりいる = suốt ngày chỉ làm mỗi việc đó (chỉ trích/ngán ngẩm); (2) Vた + ばかり = vừa mới làm gần đây (theo cảm giác chủ quan).",
+  "pitfall": "Không nhầm lẫn 「Vてばかり」 (suốt ngày làm) với 「Vたばかり」 (vừa mới làm xong).",
+  "examples": [
+    {
+      "translation": "Em trai tôi ngày nào cũng chỉ toàn chơi game."
+    },
+    {
+      "translation": "Chiếc điện thoại tôi vừa mới mua tuần trước đã bị hỏng rồi."
+    },
+    {
+      "translation": "Nếu chỉ toàn ăn đồ ngọt thì không tốt cho sức khỏe đâu."
+    }
+  ]
+}

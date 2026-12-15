@@ -1,0 +1,76 @@
+{
+  "slug": "ikan-de",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜いかんで／〜いかんにかかわらず",
+  "reading_ja": "いかんで",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Variable Factor (Noun + の)"
+    },
+    {
+      "kind": "mark",
+      "text": "いかんで（は）／いかんだ／いかんにかかわらず"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:ikan-de"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ikan-de_1",
+      "ruby_html": "<ruby>検査<rt>けんさ</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>いかんでは、<ruby>入院<rt>にゅういん</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>になるかもしれない。",
+      "plain_ja": "検査の結果いかんでは、入院が必要になるかもしれない。",
+      "audio_url": "/api/learn/media/courses/ikan-de_1.mp3",
+      "vocab": [
+        {
+          "word": "検査",
+          "reading": "けんさ",
+          "en": "medical test"
+        }
+      ]
+    },
+    {
+      "id": "ikan-de_2",
+      "ruby_html": "<ruby>理由<rt>りゆう</rt></ruby>のいかんにかかわらず、<ruby>期限<rt>きげん</rt></ruby>を<ruby>過<rt>す</rt></ruby>ぎた<ruby>申請<rt>しんせい</rt></ruby>は<ruby>受<rt>う</rt></ruby>け<ruby>付<rt>つ</rt></ruby>けません。",
+      "plain_ja": "理由のいかんにかかわらず、期限を過ぎた申請は受け付けません。",
+      "audio_url": "/api/learn/media/courses/ikan-de_2.mp3",
+      "vocab": [
+        {
+          "word": "申請",
+          "reading": "しんせい",
+          "en": "application"
+        }
+      ]
+    },
+    {
+      "id": "ikan-de_3",
+      "ruby_html": "プロジェクトが<ruby>成功<rt>せいこう</rt></ruby>するかは、<ruby>今後<rt>こんご</rt></ruby>の<ruby>対応<rt>たいおう</rt></ruby>いかんだ。",
+      "plain_ja": "プロジェクトが成功するかは、今後の対応いかんだ。",
+      "audio_url": "/api/learn/media/courses/ikan-de_3.mp3",
+      "vocab": [
+        {
+          "word": "今後",
+          "reading": "こんご",
+          "en": "from now on"
+        }
+      ]
+    }
+  ]
+}

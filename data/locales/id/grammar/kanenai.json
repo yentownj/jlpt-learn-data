@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Berisiko bisa ~ / Jangan-jangan akan ~ (Akibat buruk 〜かねない)",
+  "explanation": "Menempel pada akar bentuk-ます untuk memperingatkan bahwa jika dibiarkan, dampak buruk (kecelakaan, sakit, gagal) sangat mungkin terjadi.",
+  "pitfall": "Hanya untuk hasil NEGATIF! Jangan tertukar dengan 「〜かねる」 ('sulit untuk melakukan / menolak halus').",
+  "examples": [
+    {
+      "translation": "Kalau terus memaksakan diri begitu, kesehatanmu bisa rusak lho."
+    },
+    {
+      "translation": "Kecerobohan kecil bisa berujung pada kecelakaan besar."
+    },
+    {
+      "translation": "Jika dibiarkan begini, masalahnya bisa semakin parah."
+    }
+  ]
+}

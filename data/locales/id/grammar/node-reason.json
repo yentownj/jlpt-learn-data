@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Karena ~ (Alasan objektif & sopan 〜ので)",
+  "explanation": "Lebih lembut, objektif, dan sopan dibanding 「から」, sangat cocok saat meminta maaf atau meminta izin.",
+  "pitfall": "Kata benda dan kata sifat-な WAJIB memakai 「な」 sebelum 「ので」 (benar: 休みなので / 便利なので).",
+  "examples": [
+    {
+      "translation": "Karena jalanan macet, saya sedikit terlambat."
+    },
+    {
+      "translation": "Karena besok libur, saya akan bersantai di rumah."
+    },
+    {
+      "translation": "Karena dekat stasiun dan praktis, tempat ini populer."
+    }
+  ]
+}

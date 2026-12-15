@@ -28,7 +28,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=ZguoC5edy3c",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "ja": {
       "platform": "youtube",
@@ -38,7 +38,17 @@
       "author_url": "https://www.youtube.com/@sambonjuku",
       "original_url": "https://www.youtube.com/watch?v=19Tr1sAKYaM",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "vi": {
+      "platform": "youtube",
+      "video_id": "wpF2a1-Q4a4",
+      "video_title": "Trọn bộ ngữ pháp JLPT N3 đầy đủ nhất: Ôn sạch 9 chương cực dễ nhớ| Dũng Mori",
+      "author_name": "Dũng Mori",
+      "author_url": "https://www.youtube.com/@DungMori",
+      "original_url": "https://www.youtube.com/watch?v=wpF2a1-Q4a4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Đã từng làm ~ (Kinh nghiệm quá khứ 〜たことがある)",
+  "explanation": "Ghép động từ thể た + 「ことがある」 để nói về trải nghiệm đã từng có ít nhất một lần trong đời. Chưa từng làm dùng 「〜たことがない」.",
+  "pitfall": "Luôn dùng thể quá khứ た; nếu dùng thể từ điển (Vる + ことがある) nghĩa sẽ đổi thành 'thỉnh thoảng có lúc ~'!",
+  "examples": [
+    {
+      "translation": "Bạn đã từng leo núi Phú Sĩ chưa?"
+    },
+    {
+      "translation": "Tôi vẫn chưa từng ăn natto."
+    },
+    {
+      "translation": "Tôi mới từng đi Kyoto đúng một lần."
+    }
+  ]
+}

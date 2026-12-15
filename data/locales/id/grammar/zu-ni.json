@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Tanpa melakukan ~ (Bentuk formal dari 〜ないで: 〜ずに)",
+  "explanation": "Mengganti 「ない」 dengan 「ず(に)」 untuk nuansa lebih formal/tertulis daripada 「〜ないで」.",
+  "pitfall": "Bentuk tak beraturan wajib hafal di JLPT N3: 「する」 berubah menjadi 「せずに」 (BUKAN ×しずに)!",
+  "examples": [
+    {
+      "translation": "Saya berangkat dari rumah tanpa sarapan."
+    },
+    {
+      "translation": "Cobalah baca teks ini tanpa menggunakan kamus."
+    },
+    {
+      "translation": "Mari berjuang sampai akhir tanpa menyerah."
+    }
+  ]
+}

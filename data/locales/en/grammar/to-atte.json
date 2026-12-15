@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Because of the special occasion/fact that ~ (naturally drawing big reaction)",
+  "explanation": "Explains an extraordinary turnout or reaction by citing a special, rare, or exciting reason — common in news reporting.",
+  "pitfall": "Explains an extraordinary turnout or reaction by citing a special, rare, or exciting reason — common in news reporting.",
+  "examples": [
+    {
+      "translation": "Being the popular singer's first concert in 10 years, tickets sold out in an instant."
+    },
+    {
+      "translation": "With admission being free, the venue bustled with families."
+    },
+    {
+      "translation": "Being the first day of the long holiday, the expressway is heavily congested."
+    }
+  ]
+}

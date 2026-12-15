@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Konjugasi kata sifat-い dan kata sifat-な",
+  "explanation": "Kata sifat-い berubah langsung di akhiran い (高くない・高かった). Kata sifat-な menambahkan 「な」 sebelum kata benda (静かな町) dan berkonjugasi seperti kata benda.",
+  "pitfall": "Hati-hati dengan kata sifat-な yang berbunyi 'i': 「きれい」, 「有名」, 「きらい」 semuanya adalah kata sifat-な!",
+  "examples": [
+    {
+      "translation": "Ramen ini sangat enak."
+    },
+    {
+      "translation": "Ini adalah kota yang sangat tenang."
+    },
+    {
+      "translation": "Hari ini tidak terlalu dingin."
+    }
+  ]
+}

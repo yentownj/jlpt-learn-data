@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Membedakan partikel 「に」 (keberadaan/tujuan) vs 「で」 (lokasi aksi/alat)",
+  "explanation": "Gunakan 「に」 untuk keberadaan statis (いる/ある), waktu spesifik, dan tujuan; gunakan 「で」 untuk tempat berlangsungnya aktivitas atau alat transportasi.",
+  "pitfall": "Untuk keberadaan statis selalu pakai 「に」, kecuali jika menyatakan lokasi diadakannya sebuah acara (駅でパーティーがある).",
+  "examples": [
+    {
+      "translation": "Setiap hari saya pergi ke kantor naik kereta."
+    },
+    {
+      "translation": "Saya mengerjakan PR di perpustakaan."
+    },
+    {
+      "translation": "Ada dua ekor anjing di taman."
+    }
+  ]
+}

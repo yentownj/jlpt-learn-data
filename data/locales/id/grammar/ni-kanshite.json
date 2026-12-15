@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Mengenai ~ / Terkait dengan ~ (Formal: 〜に関して／〜に関する)",
+  "explanation": "Padanan resmi tertulis dari 「〜について」 untuk berita, pengumuman, dan email bisnis. Sebelum kata benda harus berubah menjadi 「〜に関する + Kata benda」.",
+  "pitfall": "Perhatikan bentuk pewatas kata benda: pakai 「〜に関する」, bukan 「〜に関して」 langsung di depan kata benda!",
+  "examples": [
+    {
+      "translation": "Penyelidikan lebih rinci sedang dilakukan mengenai insiden ini."
+    },
+    {
+      "translation": "Pertanyaan terkait ujian silakan diajukan ke meja resepsionis."
+    },
+    {
+      "translation": "Mengenai layanan baru, silakan periksa di situs web kami."
+    }
+  ]
+}

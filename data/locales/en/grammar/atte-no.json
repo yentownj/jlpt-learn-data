@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Only possible thanks to ~ / Exists solely because of ~ (N1 あっての N2)",
+  "explanation": "Connects two nouns to declare N1 the indispensable foundation without which N2 cannot exist.",
+  "pitfall": "Connects two nouns to declare N1 the indispensable foundation without which N2 cannot exist.",
+  "examples": [
+    {
+      "translation": "Work is only possible if you have your health, so don't overdo it."
+    },
+    {
+      "translation": "We must never forget that our business exists only thanks to our customers."
+    },
+    {
+      "translation": "We are who we are only because of our fans' support."
+    }
+  ]
+}

@@ -28,7 +28,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=eh5G78_wFAM",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -38,7 +38,17 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=dtgB4k4i0ck",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "ko": {
+      "platform": "youtube",
+      "video_id": "DtNHCL8V60M",
+      "video_title": "[기초일본어#47. ~라면,다면 가정법2탄なら、たら] 무료 일본어",
+      "author_name": "유하다요",
+      "author_url": "https://www.youtube.com/@yuhadayo",
+      "original_url": "https://www.youtube.com/watch?v=DtNHCL8V60M",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

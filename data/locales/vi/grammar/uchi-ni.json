@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Trong lúc ~ (trước khi trạng thái thay đổi) (〜うちに)",
+  "explanation": "Có 2 nghĩa lớn ở N3: (1) tranh thủ làm trước khi trạng thái biến mất (温かいうちに = ăn khi còn nóng; 忘れないうちに = ghi trước khi quên); (2) trong lúc làm A thì B tự nhiên xảy ra.",
+  "pitfall": "Dạng 「Vない + うちに」 (trước khi kịp...) xuất hiện dày đặc trong đề JLPT N3.",
+  "examples": [
+    {
+      "translation": "Xin mời dùng bữa khi món ăn còn đang nóng."
+    },
+    {
+      "translation": "Tôi sẽ ghi chú vào vở trước khi quên mất."
+    },
+    {
+      "translation": "Trong lúc nói chuyện bằng tiếng Nhật, tôi đã dần quen hơn."
+    }
+  ]
+}

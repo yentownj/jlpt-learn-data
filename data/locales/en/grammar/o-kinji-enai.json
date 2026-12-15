@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Cannot suppress / Cannot help feeling ~ (formal emotional response)",
+  "explanation": "Elevated written expression meaning one cannot hold back a surge of emotion (shock, sympathy, outrage, tears).",
+  "pitfall": "Elevated written expression meaning one cannot hold back a surge of emotion (shock, sympathy, outrage, tears).",
+  "examples": [
+    {
+      "translation": "Learning of the disaster victims' plight, I cannot help feeling deep sympathy."
+    },
+    {
+      "translation": "Hearing the truth behind that incident, I could not hide my shock."
+    },
+    {
+      "translation": "I cannot suppress my anger at such an irresponsible remark."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Bukan berarti ~ / Tidak selalu ~ (Negasi parsial 〜わけではない)",
+  "explanation": "Meluruskan kesalahpahaman secara halus. Pasangan paling sering keluar di JLPT N3: 「必ずしも〜わけではない」 ('tidak selalu berarti ~').",
+  "pitfall": "Bedakan dengan 「わけがない」 ('mustahil') dan 「わけにはいかない」 ('tidak bisa karena kewajiban').",
+  "examples": [
+    {
+      "translation": "Bukan berarti saya benci masakan Jepang, hanya saja saya kurang cocok dengan sashimi."
+    },
+    {
+      "translation": "Barang mahal tidak selalu berarti bagus."
+    },
+    {
+      "translation": "Bukan berarti saya sedang senggang, tapi saya akan membantu."
+    }
+  ]
+}

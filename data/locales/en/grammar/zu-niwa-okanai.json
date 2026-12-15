@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Never fails to ~ / Inevitably makes people ~ / Determined to ~",
+  "explanation": "Strong literary pattern meaning either something inevitably moves/impacts everyone who experiences it, or the speaker is determined to see X done.",
+  "pitfall": "Strong literary pattern meaning either something inevitably moves/impacts everyone who experiences it, or the speaker is determined to see X done.",
+  "examples": [
+    {
+      "translation": "The ending of that film never fails to deeply move viewers."
+    },
+    {
+      "translation": "His humor never fails to make everyone laugh."
+    },
+    {
+      "translation": "Given such misconduct, we will not rest until the truth is uncovered."
+    }
+  ]
+}

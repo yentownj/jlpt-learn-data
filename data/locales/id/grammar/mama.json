@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Tetap dalam keadaan ~ / Dibiarkan ~ (〜まま)",
+  "explanation": "Menyatakan suatu kondisi tetap tidak berubah saat aksi berikutnya terjadi (tertidur dengan TV masih menyala).",
+  "pitfall": "Kata kerja WAJIB memakai bentuk lampau た (つけたまま) atau ない, tidak pernah bentuk kamus!",
+  "examples": [
+    {
+      "translation": "Saya ketiduran dengan TV masih menyala."
+    },
+    {
+      "translation": "Tolong jangan masuk kamar dengan sepatu masih dipakai."
+    },
+    {
+      "translation": "Kota ini tetap sama persis seperti 10 tahun lalu."
+    }
+  ]
+}

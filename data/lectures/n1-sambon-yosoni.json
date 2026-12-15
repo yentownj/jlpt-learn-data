@@ -6,11 +6,11 @@
   "duration": "15 min",
   "jlpt_tags": [
     "N1",
-    "grammar:ippou-de"
+    "grammar:o-yosoni"
   ],
-  "linked_course_slug": "ippou-de",
+  "linked_course_slug": "o-yosoni",
   "linked_courses": [
-    "ippou-de"
+    "o-yosoni"
   ],
   "cover_image": "/api/learn/media/lectures/covers/n1-sambon-yosoni.webp",
   "titles": {
@@ -28,52 +28,44 @@
       "author_url": "https://www.youtube.com/@sambonjuku",
       "original_url": "https://www.youtube.com/watch?v=oDAA99uVwO0",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {
     "grammar_cards": [
       {
-        "slug": "ippou-de",
-        "level": "N2",
-        "title_ja": "〜一方で（は）（另一方面・对比并存）",
+        "slug": "o-yosoni",
+        "level": "N1",
+        "title_ja": "〜をよそに（不顾……/置之度外）",
         "formation": [
           {
-            "kind": "verb",
-            "text": "V / い-adj (Plain)"
-          },
-          {
-            "kind": "mark",
-            "text": "｜"
-          },
-          {
             "kind": "noun",
-            "text": "な-adj + な / Noun + の・である"
+            "text": "Surroundings / Worry / Opposition (Noun)"
           },
           {
             "kind": "mark",
-            "text": "一方で（は）"
+            "text": "をよそに"
           }
         ],
-        "meaning_en": "On the one hand ~, on the other hand ~ (contrast or dual roles)",
-        "meaning_ja": "一つの物事の二つの側面（長所と短所、二つの役割など）を対比して述べる書き言葉です。"
+        "meaning_en": "Ignoring ~ / Paying no heed to ~ (acting independently of others' concerns)",
+        "meaning_ja": "周囲の心配・反対・期待などをまったく気にせず、別の動きをすることを表す書き言葉です。"
       }
     ],
     "vocab": [
       {
-        "word": "流出",
-        "reading": "りゅうしゅつ",
-        "en": "leakage"
+        "word": "世界一周",
+        "reading": "せかいいっしゅう",
+        "en": "trip around the world"
       },
       {
-        "word": "小説",
-        "reading": "しょうせつ",
-        "en": "novel"
+        "word": "周囲",
+        "reading": "しゅうい",
+        "en": "surroundings"
       },
       {
-        "word": "都市部",
-        "reading": "としぶ",
-        "en": "urban areas"
+        "word": "騒音",
+        "reading": "そうおん",
+        "en": "noise"
       }
     ]
   }

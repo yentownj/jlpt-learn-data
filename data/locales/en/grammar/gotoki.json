@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Like ~ (literary simile) / Mere ~ like me (humble or dismissive)",
+  "explanation": "Classical literary pattern: (1) poetic simile 'like ~' (ごとく / ごとき); (2) humble or dismissive 'a mere ~ like me' (私ごとき).",
+  "pitfall": "Classical literary pattern: (1) poetic simile 'like ~' (ごとく / ごとき); (2) humble or dismissive 'a mere ~ like me' (私ごとき).",
+  "examples": [
+    {
+      "translation": "Is someone as humble as me truly worthy of such a major role?"
+    },
+    {
+      "translation": "He appeared like a storm and vanished in an instant."
+    },
+    {
+      "translation": "Just as predicted, everything unfolded as planned."
+    }
+  ]
+}

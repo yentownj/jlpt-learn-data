@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Phân biệt trợ từ 「に」 (tồn tại/đích đến) và 「で」 (nơi hành động/phương tiện)",
+  "explanation": "Dùng 「に」 cho nơi tồn tại tĩnh (いる/ある), mốc thời gian cụ thể (7時に) và điểm đến; dùng 「で」 cho nơi diễn ra hành động (図書館で勉強する) hoặc phương tiện (電車で行く).",
+  "pitfall": "Không dùng 「で」 với tồn tại tĩnh, ngoại trừ khi nói sự kiện diễn ra tại địa điểm đó (駅でパーティーがある).",
+  "examples": [
+    {
+      "translation": "Mỗi ngày tôi đi làm bằng tàu điện."
+    },
+    {
+      "translation": "Tôi đã làm bài tập ở thư viện."
+    },
+    {
+      "translation": "Trong công viên có hai con chó."
+    }
+  ]
+}

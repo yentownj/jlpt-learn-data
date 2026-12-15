@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "No sooner do I ~ than ~ (endless frustrating cycle)",
+  "explanation": "Describes a frustratingly repetitive cycle where your effort is undone the moment you finish (forgetting words right as you memorize them).",
+  "pitfall": "Describes a frustratingly repetitive cycle where your effort is undone the moment you finish (forgetting words right as you memorize them).",
+  "examples": [
+    {
+      "translation": "No sooner do I memorize new words than I forget them one after another."
+    },
+    {
+      "translation": "The moment I tidy the room, the kids scatter their toys all over again."
+    },
+    {
+      "translation": "As fast as my paycheck comes in, it disappears on living expenses."
+    }
+  ]
+}

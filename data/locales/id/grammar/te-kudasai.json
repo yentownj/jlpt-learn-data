@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Tolong lakukan ~ (Permintaan sopan 〜てください)",
+  "explanation": "Tempelkan 「ください」 setelah bentuk-て kata kerja untuk meminta atau mengarahkan dengan sopan. Larangan sopan menggunakan bentuk-ない + 「でください」.",
+  "pitfall": "Kepada atasan, gunakan 「〜ていただけますか」 agar terdengar lebih hormat.",
+  "examples": [
+    {
+      "translation": "Tolong tulis nama Anda di sini."
+    },
+    {
+      "translation": "Tolong bicara sedikit lebih pelan."
+    },
+    {
+      "translation": "Tolong jangan mengambil foto di sini."
+    }
+  ]
+}

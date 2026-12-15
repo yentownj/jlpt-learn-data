@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Jauh dari bisa ~ / Tidak ada waktu untuk ~ (〜どころではない)",
+  "explanation": "Menegaskan bahwa kondisi saat ini terlalu sibuk atau genting sehingga melakukan X sama sekali tidak mungkin dipikirkan.",
+  "pitfall": "Kata benda langsung disambung tanpa 「の」 (contoh: 旅行どころではない).",
+  "examples": [
+    {
+      "translation": "Minggu ini menjelang tenggat waktu, jangankan liburan, istirahat pun susah."
+    },
+    {
+      "translation": "Demam saya terlalu tinggi sehingga sama sekali tak sanggup belajar."
+    },
+    {
+      "translation": "Di sini jangankan sejuk, justru terasa dingin."
+    }
+  ]
+}

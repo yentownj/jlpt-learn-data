@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Situated in [a special era/crisis/position] (even amid ~)",
+  "explanation": "Elevated equivalent of において emphasizing a remarkable era, hardship, or critical position. 〜にあっても means 'even amid such adversity'.",
+  "pitfall": "Elevated equivalent of において emphasizing a remarkable era, hardship, or critical position. 〜にあっても means 'even amid such adversity'.",
+  "examples": [
+    {
+      "translation": "No matter how harsh the circumstances, they never gave up hope."
+    },
+    {
+      "translation": "In today's increasingly digital era, handwritten letters carry a special warmth."
+    },
+    {
+      "translation": "In a critical situation, she made a calm decision."
+    }
+  ]
+}

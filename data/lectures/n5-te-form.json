@@ -25,12 +25,12 @@
     "en": {
       "platform": "youtube",
       "video_id": "whHaSkKf-jU",
-      "video_title": "N5必須：て形・〜てください・〜てもいい",
+      "video_title": "【N5】Genki 1 Lesson 6 Japanese Grammar Made Clear | The て Form and more",
       "author_name": "ToKini Andy",
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=whHaSkKf-jU",
-      "status": "disabled",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -40,7 +40,27 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=VgIfyGDJSrE",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "ko": {
+      "platform": "youtube",
+      "video_id": "uZRxnjeJDr4",
+      "video_title": "[기초일본어#48. ~하지 않고ないで、なくて] 무료 일본어",
+      "author_name": "유하다요",
+      "author_url": "https://www.youtube.com/@yuhadayo",
+      "original_url": "https://www.youtube.com/watch?v=uZRxnjeJDr4",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "th": {
+      "platform": "youtube",
+      "video_id": "tueLjZDsYgY",
+      "video_title": "สอนหลักไวยากรณ์ภาษาญี่ปุ่น JLPT N5 แบบเร่งรัด",
+      "author_name": "เรียนภาษาญี่ปุ่นกับพี่ริว",
+      "author_url": "https://www.youtube.com/@RyusoSense",
+      "original_url": "https://www.youtube.com/watch?v=tueLjZDsYgY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

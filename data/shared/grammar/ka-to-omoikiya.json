@@ -1,0 +1,76 @@
+{
+  "slug": "ka-to-omoikiya",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜かと思いきや（原以为……没想到竟然……）",
+  "reading_ja": "かとおもいきや",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Sentence Plain Form (V / Adj / Nだ)"
+    },
+    {
+      "kind": "mark",
+      "text": "かと思いきや"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:ka-to-omoikiya"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ka-to-omoikiya_1",
+      "ruby_html": "<ruby>雨<rt>あめ</rt></ruby>がやんだかと<ruby>思<rt>おも</rt></ruby>いきや、また<ruby>激<rt>はげ</rt></ruby>しく<ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>した。",
+      "plain_ja": "雨がやんだかと思いきや、また激しく降り出した。",
+      "audio_url": "/api/learn/media/courses/ka-to-omoikiya_1.mp3",
+      "vocab": [
+        {
+          "word": "激しく",
+          "reading": "はげしく",
+          "en": "intensely"
+        }
+      ]
+    },
+    {
+      "id": "ka-to-omoikiya_2",
+      "ruby_html": "もう<ruby>負<rt>ま</rt></ruby>けかと<ruby>思<rt>おも</rt></ruby>いきや、<ruby>最後<rt>さいご</rt></ruby>の1<ruby>分<rt>ぷん</rt></ruby>で<ruby>逆転<rt>ぎゃくてん</rt></ruby><ruby>勝利<rt>しょうり</rt></ruby>した。",
+      "plain_ja": "もう負けかと思いきや、最後の1分で逆転勝利した。",
+      "audio_url": "/api/learn/media/courses/ka-to-omoikiya_2.mp3",
+      "vocab": [
+        {
+          "word": "逆転",
+          "reading": "ぎゃくてん",
+          "en": "comeback / reversal"
+        }
+      ]
+    },
+    {
+      "id": "ka-to-omoikiya_3",
+      "ruby_html": "<ruby>難<rt>むずか</rt></ruby>しい<ruby>問題<rt>もんだい</rt></ruby>かと<ruby>思<rt>おも</rt></ruby>いきや、<ruby>意外<rt>いがい</rt></ruby>と<ruby>簡単<rt>かんたん</rt></ruby>に<ruby>解<rt>と</rt></ruby>けた。",
+      "plain_ja": "難しい問題かと思いきや、意外と簡単に解けた。",
+      "audio_url": "/api/learn/media/courses/ka-to-omoikiya_3.mp3",
+      "vocab": [
+        {
+          "word": "意外と",
+          "reading": "いがいと",
+          "en": "surprisingly"
+        }
+      ]
+    }
+  ]
+}

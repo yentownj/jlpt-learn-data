@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "By means of ~ / Effective as of [date] (formal announcements)",
+  "explanation": "Formal written/ceremonial equivalent of で: marks either an official method/attitude (書面をもって) or an official closing/ending date (本日をもって).",
+  "pitfall": "Formal written/ceremonial equivalent of で: marks either an official method/attitude (書面をもって) or an official closing/ending date (本日をもって).",
+  "examples": [
+    {
+      "translation": "As of today, we are closing applications for this fiscal year."
+    },
+    {
+      "translation": "Exam results will be notified formally in writing."
+    },
+    {
+      "translation": "We will respond to customer requests with utmost sincerity."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Precisely because ~ (elevated written emphasis)",
+  "explanation": "Formal literary equivalent of からこそ, spotlighting the single indispensable reason behind a major outcome.",
+  "pitfall": "Formal literary equivalent of からこそ, spotlighting the single indispensable reason behind a major outcome.",
+  "examples": [
+    {
+      "translation": "Precisely because I care about your future, I tell you harsh truths."
+    },
+    {
+      "translation": "It is only because of everyone's support that I've come this far."
+    },
+    {
+      "translation": "Precisely because of sustained effort, today's glory exists."
+    }
+  ]
+}

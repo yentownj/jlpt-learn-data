@@ -1,0 +1,76 @@
+{
+  "slug": "ba-koso",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜ばこそ（正因为……才……）",
+  "reading_ja": "ばこそ",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "Vば形 / い-adjければ / N・な-adjであれば"
+    },
+    {
+      "kind": "mark",
+      "text": "こそ"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:ba-koso"
+  ],
+  "linked_lecture_slug": "n1-mori-bakoso",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ba-koso_1",
+      "ruby_html": "あなたの<ruby>将来<rt>しょうらい</rt></ruby>を<ruby>思<rt>おも</rt></ruby>えばこそ、<ruby>厳<rt>きび</rt></ruby>しいことも<ruby>言<rt>い</rt></ruby>うのだ。",
+      "plain_ja": "あなたの将来を思えばこそ、厳しいことも言うのだ。",
+      "audio_url": "/api/learn/media/courses/ba-koso_1.mp3",
+      "vocab": [
+        {
+          "word": "将来",
+          "reading": "しょうらい",
+          "en": "future"
+        }
+      ]
+    },
+    {
+      "id": "ba-koso_2",
+      "ruby_html": "みんなの<ruby>支<rt>ささ</rt></ruby>えがあればこそ、ここまで<ruby>続<rt>つづ</rt></ruby>けられた。",
+      "plain_ja": "みんなの支えがあればこそ、ここまで続けられた。",
+      "audio_url": "/api/learn/media/courses/ba-koso_2.mp3",
+      "vocab": [
+        {
+          "word": "支え",
+          "reading": "ささえ",
+          "en": "support"
+        }
+      ]
+    },
+    {
+      "id": "ba-koso_3",
+      "ruby_html": "<ruby>努力<rt>どりょく</rt></ruby>を<ruby>重<rt>かさ</rt></ruby>ねたからこそ、<ruby>今日<rt>きょう</rt></ruby>の<ruby>栄光<rt>えいこう</rt></ruby>がある。",
+      "plain_ja": "努力を重ねたからこそ、今日の栄光がある。",
+      "audio_url": "/api/learn/media/courses/ba-koso_3.mp3",
+      "vocab": [
+        {
+          "word": "栄光",
+          "reading": "えいこう",
+          "en": "glory"
+        }
+      ]
+    }
+  ]
+}

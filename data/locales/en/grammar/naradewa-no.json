@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Unique to ~ / Found nowhere else but ~ (high praise)",
+  "explanation": "Praises a special quality, flavor, or charm that can only be experienced through N and nowhere else.",
+  "pitfall": "Praises a special quality, flavor, or charm that can only be experienced through N and nowhere else.",
+  "examples": [
+    {
+      "translation": "This is a flavor unique to fresh local ingredients."
+    },
+    {
+      "translation": "I was moved by the attentive service unique to a long-established shop."
+    },
+    {
+      "translation": "Such imaginative thinking is truly unique to him."
+    }
+  ]
+}

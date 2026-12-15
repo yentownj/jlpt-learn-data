@@ -28,7 +28,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=CMs_NXbOwbw",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -38,7 +38,27 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=piR9EADQDw4",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "vi": {
+      "platform": "youtube",
+      "video_id": "ft4Ilau0Vcc",
+      "video_title": "[JLPT N4] Tổng hợp toàn bộ NGỮ PHÁP N4 trọng tâm thi JLPT| Tự học tiếng Nhật Online cùng Dũng Mori",
+      "author_name": "Dũng Mori",
+      "author_url": "https://www.youtube.com/@DungMori",
+      "original_url": "https://www.youtube.com/watch?v=ft4Ilau0Vcc",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "th": {
+      "platform": "youtube",
+      "video_id": "TBFQJXyQ46U",
+      "video_title": "ไวยากรณ์ญี่ปุ่น N4｜ryusoclass",
+      "author_name": "เรียนภาษาญี่ปุ่นกับพี่ริว",
+      "author_url": "https://www.youtube.com/@RyusoSense",
+      "original_url": "https://www.youtube.com/watch?v=TBFQJXyQ46U",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

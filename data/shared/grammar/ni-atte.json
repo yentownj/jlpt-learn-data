@@ -1,0 +1,75 @@
+{
+  "slug": "ni-atte",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜にあって（身处……特殊时代/逆境之中）",
+  "reading_ja": "にあって",
+  "freq_stars": 4,
+  "registers": [
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Era / Crisis / Situation (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "にあって（も）"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:ni-atte"
+  ],
+  "linked_lecture_slug": "n1-sambon-yosoni",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-atte_1",
+      "ruby_html": "どんなに<ruby>厳<rt>きび</rt></ruby>しい<ruby>状況<rt>じょうきょう</rt></ruby>にあっても、<ruby>希望<rt>きぼう</rt></ruby>を<ruby>捨<rt>す</rt></ruby>てなかった。",
+      "plain_ja": "どんなに厳しい状況にあっても、希望を捨てなかった。",
+      "audio_url": "/api/learn/media/courses/ni-atte_1.mp3",
+      "vocab": [
+        {
+          "word": "希望",
+          "reading": "きぼう",
+          "en": "hope"
+        }
+      ]
+    },
+    {
+      "id": "ni-atte_2",
+      "ruby_html": "デジタル<ruby>化<rt>か</rt></ruby>が<ruby>進<rt>すす</rt></ruby>む<ruby>現代<rt>げんだい</rt></ruby>にあって、<ruby>手書<rt>てが</rt></ruby>きの<ruby>手紙<rt>てがみ</rt></ruby>には<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>温<rt>あたた</rt></ruby>かみがある。",
+      "plain_ja": "デジタル化が進む現代にあって、手書きの手紙には特別な温かみがある。",
+      "audio_url": "/api/learn/media/courses/ni-atte_2.mp3",
+      "vocab": [
+        {
+          "word": "温かみ",
+          "reading": "あたたかみ",
+          "en": "warmth"
+        }
+      ]
+    },
+    {
+      "id": "ni-atte_3",
+      "ruby_html": "<ruby>危機的<rt>ききてき</rt></ruby>な<ruby>局面<rt>きょくめん</rt></ruby>にあって、<ruby>彼女<rt>かのじょ</rt></ruby>は<ruby>冷静<rt>れいせい</rt></ruby>な<ruby>判断<rt>はんたん</rt></ruby>を<ruby>下<rt>くだ</rt></ruby>した。",
+      "plain_ja": "危機的な局面にあって、彼女は冷静な判断を下した。",
+      "audio_url": "/api/learn/media/courses/ni-atte_3.mp3",
+      "vocab": [
+        {
+          "word": "局面",
+          "reading": "きょくめん",
+          "en": "phase / situation"
+        }
+      ]
+    }
+  ]
+}

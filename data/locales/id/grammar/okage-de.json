@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Berkat ~ (Penyebab hasil positif 〜おかげで)",
+  "explanation": "Mengungkapkan rasa terima kasih atas penyebab yang membawa hasil baik. Untuk hasil buruk, gunakan lawannya yaitu 「〜せいで」.",
+  "pitfall": "Jangan gunakan 「おかげで」 untuk hasil negatif di ujian JLPT karena terdengar menyindir.",
+  "examples": [
+    {
+      "translation": "Berkat guru, saya bisa lulus JLPT."
+    },
+    {
+      "translation": "Berkat berolahraga setiap hari, tubuh saya menjadi kuat."
+    },
+    {
+      "translation": "Berkat cuaca yang cerah, saya bisa mengambil banyak foto bagus."
+    }
+  ]
+}

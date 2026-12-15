@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Không có nghĩa là ~ / Không hẳn là ~ (Phủ định một phần 〜わけではない)",
+  "explanation": "Dùng để phủ định nhẹ nhàng hoặc giải thích tránh hiểu lầm. Cặp từ cực kỳ hay ra thi JLPT N3: 「必ずしも〜わけではない」 (không nhất thiết là...).",
+  "pitfall": "Phân biệt rõ với 「わけがない」 (không đời nào) và 「わけにはいかない」 (vì lý do đạo đức/quy tắc nên không thể).",
+  "examples": [
+    {
+      "translation": "Không phải tôi ghét món Nhật, chỉ là tôi hơi khó ăn sashimi thôi."
+    },
+    {
+      "translation": "Đồ đắt tiền không nhất thiết lúc nào cũng tốt."
+    },
+    {
+      "translation": "Không phải tôi rảnh đâu, nhưng tôi sẽ giúp bạn."
+    }
+  ]
+}

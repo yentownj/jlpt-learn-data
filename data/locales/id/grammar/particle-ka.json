@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Partikel tanya か ('apakah') & pilihan ('atau')",
+  "explanation": "Tambahkan 「か」 di akhir kalimat sopan untuk membentuk pertanyaan tanpa mengubah urutan kata. Di antara dua kata benda (AかB) berarti 'A atau B'.",
+  "pitfall": "Dalam percakapan santai dengan teman, hindari menempelkan 「か」 pada bentuk biasa agar tidak terdengar kasar.",
+  "examples": [
+    {
+      "translation": "Permisi, di mana stasiunnya?"
+    },
+    {
+      "translation": "Apakah Anda belajar bahasa Jepang setiap hari?"
+    },
+    {
+      "translation": "Maukah Anda minum kopi atau teh?"
+    }
+  ]
+}

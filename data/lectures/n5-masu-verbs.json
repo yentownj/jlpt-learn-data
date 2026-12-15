@@ -28,7 +28,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=ed4rmIY4mL0",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -38,7 +38,37 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=cygGNONmB9U",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "vi": {
+      "platform": "youtube",
+      "video_id": "1EJ63d6LnPk",
+      "video_title": "[Mới nhất] Tổng hợp trọn bộ ngữ pháp N5| Tự học tiếng Nhật miễn phí",
+      "author_name": "Dũng Mori",
+      "author_url": "https://www.youtube.com/@DungMori",
+      "original_url": "https://www.youtube.com/watch?v=1EJ63d6LnPk",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "id": {
+      "platform": "youtube",
+      "video_id": "1XnhSz13JMQ",
+      "video_title": "【Bunpo JLPT N5】Kinou wa Ame deshita - Belajar Bahasa Jepang",
+      "author_name": "Kunihashi Arianto 【Sensei】",
+      "author_url": "https://www.youtube.com/@KunihashiSensei",
+      "original_url": "https://www.youtube.com/watch?v=1XnhSz13JMQ",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "th": {
+      "platform": "youtube",
+      "video_id": "gHyJvihXmlQ",
+      "video_title": "สอนหลักไวยากรณ์ภาษาญี่ปุ่น JLPT N5 แบบเร่งรัด",
+      "author_name": "เรียนภาษาญี่ปุ่นกับพี่ริว",
+      "author_url": "https://www.youtube.com/@RyusoSense",
+      "original_url": "https://www.youtube.com/watch?v=gHyJvihXmlQ",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

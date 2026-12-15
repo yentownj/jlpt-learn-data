@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Partikel kepemilikan & penjelas の ('milik / dari')",
+  "explanation": "Menghubungkan dua kata benda 「AのB」 dengan urutan terbalik dari bahasa Indonesia: A menerangkan B (日本の大学 = universitas di Jepang).",
+  "pitfall": "Jangan menyisipkan 「の」 setelah kata sifat-い sebelum kata benda (benar: 新しい本).",
+  "examples": [
+    {
+      "translation": "Ini adalah payung saya."
+    },
+    {
+      "translation": "Pak Tanaka adalah guru di Universitas Tokyo."
+    },
+    {
+      "translation": "Ada buku di atas meja."
+    }
+  ]
+}

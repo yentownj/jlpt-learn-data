@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Không thể làm ~ (vì đạo lý, lời hứa hoặc trách nhiệm) (〜わけにはいかない)",
+  "explanation": "Dù về mặt thể chất có thể làm được, nhưng do lời hứa, quy tắc xã hội hay lương tâm nên không thể làm vậy. Dạng phủ định kép 「〜ないわけにはいかない」 nghĩa là 'không thể không làm'.",
+  "pitfall": "Phân biệt với 「〜わけがない」 (không đời nào xảy ra theo logic).",
+  "examples": [
+    {
+      "translation": "Vì có cuộc hẹn quan trọng nên hôm nay tôi không thể nghỉ được."
+    },
+    {
+      "translation": "Cất công được mời nên tôi không thể không đi."
+    },
+    {
+      "translation": "Đây là bí mật nên tôi không thể nói với ai cả."
+    }
+  ]
+}

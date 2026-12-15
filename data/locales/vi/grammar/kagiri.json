@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Chừng nào còn ~ / Theo phạm vi ~ / Hết sức có thể (〜限り)",
+  "explanation": "Ba cách dùng trọng tâm ở N2: (1) chừng nào điều kiện còn duy trì (元気な限り); (2) trong phạm vi biết được (私の知る限りでは); (3) hết mức có thể (できる限り).",
+  "pitfall": "Mẫu phủ định 「〜ない限り」 (trừ khi / chừng nào chưa...) ra thi N2 cực nhiều!",
+  "examples": [
+    {
+      "translation": "Chừng nào còn khỏe mạnh, tôi vẫn muốn tiếp tục làm việc."
+    },
+    {
+      "translation": "Theo như tôi được biết thì kế hoạch đó vẫn chưa được quyết định."
+    },
+    {
+      "translation": "Chúng tôi sẽ xử lý nhanh nhất có thể."
+    }
+  ]
+}

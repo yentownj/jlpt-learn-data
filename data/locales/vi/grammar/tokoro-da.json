@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Sắp sửa ~ / Đang đúng lúc ~ / Vừa mới ~ (〜ところだ)",
+  "explanation": "Thì của động từ trước 「ところ」 chốt đúng thời điểm hành động: Vる (sắp làm), Vている (đang làm dở), Vた (vừa mới làm xong tức thì).",
+  "pitfall": "Phân biệt với 「〜たばかり」: 「たところ」 chỉ vừa xong vài giây/phút trước, còn 「たばかり」 mang tính chủ quan (kể cả tháng trước).",
+  "examples": [
+    {
+      "translation": "Tôi vừa đúng lúc sắp ăn trưa."
+    },
+    {
+      "translation": "Bây giờ tôi đang đúng lúc viết báo cáo."
+    },
+    {
+      "translation": "Tôi vừa mới đến nhà ga tức thì."
+    }
+  ]
+}

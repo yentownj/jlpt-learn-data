@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Paling lambat / Sebelum [tenggat] (Batas waktu 〜までに)",
+  "explanation": "Berbeda dari 「まで」 ('terus sampai'), 「までに」 menetapkan batas waktu penyelesaian satu aksi (mengumpulkan laporan, pulang).",
+  "pitfall": "Kunci ujian JLPT N4: kata kerja berkelanjutan (待つ, いる) pakai 「まで」; aksi selesai sekali (出す, 返す) pakai 「までに」!",
+  "examples": [
+    {
+      "translation": "Tolong kumpulkan laporan paling lambat Jumat depan."
+    },
+    {
+      "translation": "Tolong masuk kelas sebelum pelajaran dimulai."
+    },
+    {
+      "translation": "Saya akan pulang ke rumah sebelum pukul 10."
+    }
+  ]
+}

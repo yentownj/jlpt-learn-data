@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Just when I thought ~, unexpectedly ~ (surprising plot twist)",
+  "explanation": "Expresses an abrupt, unexpected twist that overturns what the speaker had just assumed was happening.",
+  "pitfall": "Expresses an abrupt, unexpected twist that overturns what the speaker had just assumed was happening.",
+  "examples": [
+    {
+      "translation": "Just when I thought the rain had stopped, it started pouring again."
+    },
+    {
+      "translation": "Just when we thought we'd lost, we pulled off a comeback victory in the final minute."
+    },
+    {
+      "translation": "I thought it was a tough problem, yet surprisingly I solved it easily."
+    }
+  ]
+}

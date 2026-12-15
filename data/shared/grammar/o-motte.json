@@ -1,0 +1,76 @@
+{
+  "slug": "o-motte",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜をもって（以……为手段 / 以……为时间节点）",
+  "reading_ja": "をもって",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Means / Deadline / Date (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "をもって（もちまして）"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:o-motte"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "o-motte_1",
+      "ruby_html": "<ruby>本日<rt>ほんじつ</rt></ruby>をもちまして、<ruby>今年度<rt>こんねんど</rt></ruby>の<ruby>受付<rt>うけつけ</rt></ruby>を<ruby>終了<rt>しゅうりょう</rt></ruby>いたします。",
+      "plain_ja": "本日をもちまして、今年度の受付を終了いたします。",
+      "audio_url": "/api/learn/media/courses/o-motte_1.mp3",
+      "vocab": [
+        {
+          "word": "今年度",
+          "reading": "こんねんど",
+          "en": "this fiscal year"
+        }
+      ]
+    },
+    {
+      "id": "o-motte_2",
+      "ruby_html": "<ruby>試験<rt>しけん</rt></ruby>の<ruby>結果<rt>けっか</rt></ruby>は<ruby>書面<rt>しょめん</rt></ruby>をもってご<ruby>通知<rt>つうち</rt></ruby>いたします。",
+      "plain_ja": "試験の結果は書面をもってご通知いたします。",
+      "audio_url": "/api/learn/media/courses/o-motte_2.mp3",
+      "vocab": [
+        {
+          "word": "書面",
+          "reading": "しょめん",
+          "en": "in writing"
+        }
+      ]
+    },
+    {
+      "id": "o-motte_3",
+      "ruby_html": "<ruby>誠意<rt>せいい</rt></ruby>をもって<ruby>お客様<rt>きゃくさま</rt></ruby>の<ruby>要望<rt>ようぼう</rt></ruby>にお<ruby>応<rt>こた</rt></ruby>えします。",
+      "plain_ja": "誠意をもってお客様の要望にお応えします。",
+      "audio_url": "/api/learn/media/courses/o-motte_3.mp3",
+      "vocab": [
+        {
+          "word": "誠意",
+          "reading": "せいい",
+          "en": "sincerity"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Ngay khi ~ sẽ lập tức ~ (Vます+次第) / Tùy thuộc vào ~ (N+次第だ)",
+  "explanation": "Mẫu câu vàng trong công sở N2: (1) Vます + 次第 = ngay sau khi xong A sẽ lập tức làm B (chỉ dùng cho kế hoạch tương lai); (2) N + 次第だ = hoàn toàn tùy thuộc vào N.",
+  "pitfall": "Vế sau của 「Vます + 次第」 tuyệt đối không dùng thì quá khứ.",
+  "examples": [
+    {
+      "translation": "Ngay khi có kết quả, tôi sẽ liên hệ qua email ngay ạ."
+    },
+    {
+      "translation": "Ngay khi chuẩn bị xong, chúng ta hãy bắt đầu cuộc họp nhé."
+    },
+    {
+      "translation": "Thành công hay không hoàn toàn tùy thuộc vào nỗ lực của bạn."
+    }
+  ]
+}

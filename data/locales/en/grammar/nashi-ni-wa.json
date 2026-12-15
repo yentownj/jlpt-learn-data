@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Without ~, it is impossible to ~ (indispensable condition)",
+  "explanation": "Formal written double-negative emphasis stating that without N, the outcome cannot possibly be achieved. Must pair with a negative predicate.",
+  "pitfall": "Formal written double-negative emphasis stating that without N, the outcome cannot possibly be achieved. Must pair with a negative predicate.",
+  "examples": [
+    {
+      "translation": "Without public understanding, this reform will likely not succeed."
+    },
+    {
+      "translation": "Without prior permission, one cannot enter here."
+    },
+    {
+      "translation": "Without her cooperation, we could never have achieved these results."
+    }
+  ]
+}

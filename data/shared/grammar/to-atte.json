@@ -1,0 +1,84 @@
+{
+  "slug": "to-atte",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜とあって（正因为是特殊的……，难怪……）",
+  "reading_ja": "とあって",
+  "freq_stars": 4,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "verb",
+      "text": "V / い-adj (Plain)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun / な-adj (no だ)"
+    },
+    {
+      "kind": "mark",
+      "text": "とあって"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:to-atte"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "to-atte_1",
+      "ruby_html": "<ruby>人気<rt>にんき</rt></ruby><ruby>歌手<rt>かしゅ</rt></ruby>の10<ruby>年<rt>ねん</rt></ruby>ぶりのライブとあって、チケットは<ruby>一瞬<rt>いっしゅん</rt></ruby>で<ruby>売<rt>う</rt></ruby>り<ruby>切<rt>き</rt></ruby>れた。",
+      "plain_ja": "人気歌手の10年ぶりのライブとあって、チケットは一瞬で売り切れた。",
+      "audio_url": "/api/learn/media/courses/to-atte_1.mp3",
+      "vocab": [
+        {
+          "word": "売り切れる",
+          "reading": "うりきれる",
+          "en": "to sell out"
+        }
+      ]
+    },
+    {
+      "id": "to-atte_2",
+      "ruby_html": "<ruby>入場<rt>にゅうじょう</rt></ruby><ruby>無料<rt>むりょう</rt></ruby>とあって、<ruby>会場<rt>かいじょう</rt></ruby>は<ruby>多<rt>おお</rt></ruby>くの<ruby>家族連<rt>かぞくづ</rt></ruby>れでにぎわった。",
+      "plain_ja": "入場無料とあって、会場は多くの家族連れでにぎわった。",
+      "audio_url": "/api/learn/media/courses/to-atte_2.mp3",
+      "vocab": [
+        {
+          "word": "にぎわう",
+          "reading": "にぎわう",
+          "en": "to be bustling"
+        }
+      ]
+    },
+    {
+      "id": "to-atte_3",
+      "ruby_html": "<ruby>大型<rt>おおがた</rt></ruby><ruby>連休<rt>れんきゅう</rt></ruby>の<ruby>初日<rt>しょにち</rt></ruby>とあって、<ruby>高速道路<rt>こうそくどうろ</rt></ruby>は<ruby>大渋滞<rt>だいじゅうたい</rt></ruby>だ。",
+      "plain_ja": "大型連休の初日とあって、高速道路は大渋滞だ。",
+      "audio_url": "/api/learn/media/courses/to-atte_3.mp3",
+      "vocab": [
+        {
+          "word": "連休",
+          "reading": "れんきゅう",
+          "en": "consecutive holidays"
+        }
+      ]
+    }
+  ]
+}

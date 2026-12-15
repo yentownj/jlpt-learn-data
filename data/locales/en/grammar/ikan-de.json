@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Depending on ~ (formal 次第) / Regardless of ~ (いかんにかかわらず)",
+  "explanation": "Formal N1 counterpart of 次第. Also very frequent in the fixed phrase 〜いかんにかかわらず ('regardless of the outcome/reason').",
+  "pitfall": "Formal N1 counterpart of 次第. Also very frequent in the fixed phrase 〜いかんにかかわらず ('regardless of the outcome/reason').",
+  "examples": [
+    {
+      "translation": "Depending on the test results, hospitalization may become necessary."
+    },
+    {
+      "translation": "Regardless of the reason, applications past the deadline will not be accepted."
+    },
+    {
+      "translation": "Whether the project succeeds depends on how we respond going forward."
+    }
+  ]
+}

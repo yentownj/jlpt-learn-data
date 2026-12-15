@@ -40,7 +40,11 @@
     "zh-Hans",
     "zh-Hant",
     "en",
-    "ja"
+    "ja",
+    "ko",
+    "vi",
+    "th",
+    "id"
   ],
   "license": "Original JCode curriculum inspired by open-license Japanese pedagogy (Yokubi CC BY 4.0 / Sakubi CC0).",
   "examples": [

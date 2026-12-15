@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Mà không làm ~ (Dạng trang trọng của 〜ないで: 〜ずに)",
+  "explanation": "Thay 「ない」 ở động từ thể ない bằng 「ず(に)」. Mang sắc thái trang trọng và gọn gàng hơn 「〜ないで」.",
+  "pitfall": "Bẫy chia động từ hay ra thi nhất ở N3: 「する」 đổi thành 「せずに」 (tuyệt đối không viết ×しずに)!",
+  "examples": [
+    {
+      "translation": "Tôi đã ra khỏi nhà mà không ăn sáng."
+    },
+    {
+      "translation": "Xin hãy thử đọc đoạn văn này mà không dùng từ điển."
+    },
+    {
+      "translation": "Chúng ta hãy cố gắng đến cùng mà không bỏ cuộc nhé."
+    }
+  ]
+}

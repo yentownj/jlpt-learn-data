@@ -28,7 +28,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=zCzxXKFTYps",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -38,7 +38,17 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=GByt-fO-sRA",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "ko": {
+      "platform": "youtube",
+      "video_id": "dPqgcIx4efE",
+      "video_title": "[기초일본어#51. ~하게 ~く、~に] 무료 일본어",
+      "author_name": "유하다요",
+      "author_url": "https://www.youtube.com/@yuhadayo",
+      "original_url": "https://www.youtube.com/watch?v=dPqgcIx4efE",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

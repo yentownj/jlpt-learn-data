@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "A adalah B (Partikel topik は + kopula sopan です)",
+  "explanation": "Partikel 「は」 (dibaca 'wa') menandai topik pembicaraan, sedangkan 「です」 diletakkan di akhir kalimat sebagai bentuk sopan. Bentuk negatifnya: 「ではありません／じゃありません」.",
+  "pitfall": "Selalu ditulis 「は」 meski dibaca 'wa', dan bedakan fungsinya dari partikel subjek 「が」.",
+  "examples": [
+    {
+      "translation": "Saya adalah pelajar."
+    },
+    {
+      "translation": "Ini adalah kamus bahasa Jepang."
+    },
+    {
+      "translation": "Hari ini bukan hari Sabtu."
+    }
+  ]
+}

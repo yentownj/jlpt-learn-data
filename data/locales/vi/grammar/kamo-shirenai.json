@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Có lẽ ~ / Biết đâu ~ (Phỏng đoán 〜かもしれない)",
+  "explanation": "Diễn tả khả năng có thể xảy ra nhưng không chắc chắn (~30–50%). Trong văn nói hay rút gọn thành 「〜かも」.",
+  "pitfall": "Bỏ 「だ」 sau danh từ và tính từ な (đúng: 雨かもしれない, sai: 雨だかもしれない).",
+  "examples": [
+    {
+      "translation": "Từ chiều trời có thể sẽ mưa."
+    },
+    {
+      "translation": "Bài kiểm tra hôm nay có lẽ hơi khó."
+    },
+    {
+      "translation": "Ngày mai có thể mưa nên chúng ta mang theo ô nhé."
+    }
+  ]
+}

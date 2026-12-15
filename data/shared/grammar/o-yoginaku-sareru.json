@@ -1,0 +1,75 @@
+{
+  "slug": "o-yoginaku-sareru",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜を余儀なくされる（被迫不得不……）",
+  "reading_ja": "をよぎなくされる",
+  "freq_stars": 5,
+  "registers": [
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Action Noun (中止・変更・避難・撤退)"
+    },
+    {
+      "kind": "mark",
+      "text": "を余儀なくされる"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:o-yoginaku-sareru"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "o-yoginaku-sareru_1",
+      "ruby_html": "<ruby>記録的<rt>きろくてき</rt></ruby>な<ruby>大雨<rt>おおあめ</rt></ruby>で、イベントは<ruby>中止<rt>ちゅうし</rt></ruby>を<ruby>余儀<rt>よぎ</rt></ruby>なくされた。",
+      "plain_ja": "記録的な大雨で、イベントは中止を余儀なくされた。",
+      "audio_url": "/api/learn/media/courses/o-yoginaku-sareru_1.mp3",
+      "vocab": [
+        {
+          "word": "記録的",
+          "reading": "きろくてき",
+          "en": "record-breaking"
+        }
+      ]
+    },
+    {
+      "id": "o-yoginaku-sareru_2",
+      "ruby_html": "<ruby>経営<rt>けいえい</rt></ruby><ruby>悪化<rt>あっか</rt></ruby>により、<ruby>老舗<rt>しにせ</rt></ruby>の<ruby>店<rt>みせ</rt></ruby>が<ruby>閉店<rt>へいてん</rt></ruby>を<ruby>余儀<rt>よぎ</rt></ruby>なくされた。",
+      "plain_ja": "経営悪化により、老舗の店が閉店を余儀なくされた。",
+      "audio_url": "/api/learn/media/courses/o-yoginaku-sareru_2.mp3",
+      "vocab": [
+        {
+          "word": "老舗",
+          "reading": "しにせ",
+          "en": "long-established shop"
+        }
+      ]
+    },
+    {
+      "id": "o-yoginaku-sareru_3",
+      "ruby_html": "<ruby>予想外<rt>よそうがい</rt></ruby>のトラブルで、<ruby>計画<rt>けいかく</rt></ruby>の<ruby>大幅<rt>おおはば</rt></ruby>な<ruby>変更<rt>へんこう</rt></ruby>を<ruby>余儀<rt>よぎ</rt></ruby>なくされている。",
+      "plain_ja": "予想外のトラブルで、計画の大幅な変更を余儀なくされている。",
+      "audio_url": "/api/learn/media/courses/o-yoginaku-sareru_3.mp3",
+      "vocab": [
+        {
+          "word": "大幅",
+          "reading": "おおはば",
+          "en": "drastic / large-scale"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Padahal ~ / Meskipun ~ tetapi ~ (Kontras kecewa 〜のに)",
+  "explanation": "Menunjukkan hasil yang bertolak belakang dari harapan dengan nuansa kaget atau kecewa. Kata benda & kata sifat-な memakai 「〜なのに」.",
+  "pitfall": "Klausa belakang tidak boleh berupa ajakan atau perintah (〜てください / 〜ましょう).",
+  "examples": [
+    {
+      "translation": "Padahal sudah belajar banyak, tetapi tidak lulus ujian."
+    },
+    {
+      "translation": "Padahal hari Minggu, tetapi harus bekerja."
+    },
+    {
+      "translation": "Padahal sudah musim semi, tetapi masih dingin ya."
+    }
+  ]
+}

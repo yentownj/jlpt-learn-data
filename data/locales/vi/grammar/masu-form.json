@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Thể lịch sự động từ 〜ます／〜ません (Hiện tại, tương lai, quá khứ)",
+  "explanation": "「〜ます」 diễn tả cả thói quen hiện tại lẫn dự định tương lai. Chia 4 dạng: ます (khẳng định), ません (phủ định), ました (quá khứ), ませんでした (quá khứ phủ định).",
+  "pitfall": "Cẩn thận các động từ nhóm 1 giả dạng nhóm 2 như 「帰る→帰ります」「走る→走ります」「切る→切ります」.",
+  "examples": [
+    {
+      "translation": "Mỗi sáng tôi thức dậy lúc 7 giờ."
+    },
+    {
+      "translation": "Hôm qua tôi đã không xem TV."
+    },
+    {
+      "translation": "Ngày mai tôi sẽ đi xem phim với bạn."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Selagi ~ (sebelum keadaan berubah) (〜うちに)",
+  "explanation": "Memiliki dua makna utama N3: (1) segera lakukan sebelum kondisi berubah (makan selagi hangat / catat sebelum lupa); (2) perubahan alami terjadi saat melakukan A.",
+  "pitfall": "Pola 「Vない + うちに」 ('sebelum sempat...') sangat sering muncul di soal JLPT N3.",
+  "examples": [
+    {
+      "translation": "Silakan dinikmati selagi makanannya masih hangat."
+    },
+    {
+      "translation": "Saya akan mencatatnya di buku sebelum lupa."
+    },
+    {
+      "translation": "Selagi terus berbicara bahasa Jepang, saya perlahan mulai terbiasa."
+    }
+  ]
+}

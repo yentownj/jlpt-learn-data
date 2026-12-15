@@ -30,7 +30,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=RjF-k28kMkw",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -40,7 +40,27 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=ep3WyLddZvs",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "ko": {
+      "platform": "youtube",
+      "video_id": "cK6km7aRV4k",
+      "video_title": "[기초일본어#49. ~하지 않으면 안된다 ～なければならない、～なければいけない] 무료 일본어",
+      "author_name": "유하다요",
+      "author_url": "https://www.youtube.com/@yuhadayo",
+      "original_url": "https://www.youtube.com/watch?v=cK6km7aRV4k",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "th": {
+      "platform": "youtube",
+      "video_id": "zZNrL0Ggc48",
+      "video_title": "สอนหลักไวยากรณ์ภาษาญี่ปุ่น JLPT N4 แบบเร่งรัด",
+      "author_name": "เรียนภาษาญี่ปุ่นกับพี่ริว",
+      "author_url": "https://www.youtube.com/@RyusoSense",
+      "original_url": "https://www.youtube.com/watch?v=zZNrL0Ggc48",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

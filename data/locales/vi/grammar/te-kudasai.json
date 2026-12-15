@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Xin hãy làm ~ (Yêu cầu lịch sự 〜てください)",
+  "explanation": "Ghép 「ください」 sau động từ thể て để nhờ vả hoặc hướng dẫn lịch sự. Dạng phủ định 'xin đừng ~' dùng động từ thể ない + 「でください」.",
+  "pitfall": "Với cấp trên trong môi trường công sở, dùng 「〜ていただけますか」 sẽ lịch sự hơn.",
+  "examples": [
+    {
+      "translation": "Xin hãy viết tên của bạn vào đây."
+    },
+    {
+      "translation": "Xin hãy nói chậm hơn một chút."
+    },
+    {
+      "translation": "Xin đừng chụp ảnh ở đây."
+    }
+  ]
+}

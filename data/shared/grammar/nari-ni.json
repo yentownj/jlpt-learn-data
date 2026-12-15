@@ -1,0 +1,77 @@
+{
+  "slug": "nari-ni",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜なりに／〜なりの（按照……自身的水准尽力）",
+  "reading_ja": "なりに",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Spoken",
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Person / Role (私・子ども・初心者)"
+    },
+    {
+      "kind": "mark",
+      "text": "なりに／なりの + Noun"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:nari-ni"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "nari-ni_1",
+      "ruby_html": "<ruby>私<rt>わたし</rt></ruby>なりに<ruby>一生懸命<rt>いっしょうけんめい</rt></ruby><ruby>考<rt>かんが</rt></ruby>えて、<ruby>答え<rt>こたえ</rt></ruby>を<ruby>出<rt>だ</rt></ruby>しました。",
+      "plain_ja": "私なりに一生懸命考えて、答えを出しました。",
+      "audio_url": "/api/learn/media/courses/nari-ni_1.mp3",
+      "vocab": [
+        {
+          "word": "一生懸命",
+          "reading": "いっしょうけんめい",
+          "en": "with all one's might"
+        }
+      ]
+    },
+    {
+      "id": "nari-ni_2",
+      "ruby_html": "<ruby>子<rt>こ</rt></ruby>どもには<ruby>子<rt>こ</rt></ruby>どもなりの<ruby>悩<rt>なや</rt></ruby>みがあるものだ。",
+      "plain_ja": "子どもには子どもなりの悩みがあるものだ。",
+      "audio_url": "/api/learn/media/courses/nari-ni_2.mp3",
+      "vocab": [
+        {
+          "word": "悩み",
+          "reading": "なやみ",
+          "en": "worry / trouble"
+        }
+      ]
+    },
+    {
+      "id": "nari-ni_3",
+      "ruby_html": "<ruby>初心者<rt>しょしんしゃ</rt></ruby>なりに<ruby>工夫<rt>くふう</rt></ruby>して<ruby>作品<rt>さくひん</rt></ruby>を<ruby>仕上<rt>しあ</rt></ruby>げた。",
+      "plain_ja": "初心者なりに工夫して作品を仕上げた。",
+      "audio_url": "/api/learn/media/courses/nari-ni_3.mp3",
+      "vocab": [
+        {
+          "word": "工夫",
+          "reading": "くふう",
+          "en": "ingenuity"
+        }
+      ]
+    }
+  ]
+}

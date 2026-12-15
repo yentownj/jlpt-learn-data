@@ -6,10 +6,12 @@
   "duration": "12 min",
   "jlpt_tags": [
     "N1",
+    "grammar:ba-koso",
     "grammar:koso"
   ],
-  "linked_course_slug": "koso",
+  "linked_course_slug": "ba-koso",
   "linked_courses": [
+    "ba-koso",
     "koso"
   ],
   "cover_image": "/api/learn/media/lectures/covers/n1-mori-bakoso.webp",
@@ -28,11 +30,28 @@
       "author_url": "https://www.youtube.com/@nihongonomori2013",
       "original_url": "https://www.youtube.com/watch?v=IwXe2ijhbmE",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {
     "grammar_cards": [
+      {
+        "slug": "ba-koso",
+        "level": "N1",
+        "title_ja": "〜ばこそ（正因为……才……）",
+        "formation": [
+          {
+            "kind": "verb",
+            "text": "Vば形 / い-adjければ / N・な-adjであれば"
+          },
+          {
+            "kind": "mark",
+            "text": "こそ"
+          }
+        ],
+        "meaning_en": "Precisely because ~ (elevated written emphasis)",
+        "meaning_ja": "「〜からこそ」の改まった書き言葉表現で、理由を強く強調します。"
+      },
       {
         "slug": "koso",
         "level": "N3",
@@ -52,6 +71,21 @@
       }
     ],
     "vocab": [
+      {
+        "word": "将来",
+        "reading": "しょうらい",
+        "en": "future"
+      },
+      {
+        "word": "支え",
+        "reading": "ささえ",
+        "en": "support"
+      },
+      {
+        "word": "栄光",
+        "reading": "えいこう",
+        "en": "glory"
+      },
       {
         "word": "こちらこそ",
         "reading": "こちらこそ",

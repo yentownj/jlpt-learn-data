@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Nên làm ~ / Không nên làm ~ (Lời khuyên 〜たほうがいい)",
+  "explanation": "Đưa ra lời khuyên cụ thể: khẳng định dùng thể quá khứ 「た形 + ほうがいい」, phủ định dùng 「ない形 + ほうがいい」.",
+  "pitfall": "Tránh dùng trực tiếp với cấp trên vì nghe hơi áp đặt; hãy đổi sang 「〜たらどうですか」.",
+  "examples": [
+    {
+      "translation": "Nếu bị sốt thì bạn nên đi bệnh viện nhé."
+    },
+    {
+      "translation": "Bạn không nên cố sức quá đâu."
+    },
+    {
+      "translation": "Trước khi khởi hành nên kiểm tra lại một lần nữa."
+    }
+  ]
+}

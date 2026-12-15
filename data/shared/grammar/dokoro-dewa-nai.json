@@ -36,7 +36,11 @@
     "zh-Hans",
     "zh-Hant",
     "en",
-    "ja"
+    "ja",
+    "ko",
+    "vi",
+    "th",
+    "id"
   ],
   "has_premium_deep_dive": true,
   "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",

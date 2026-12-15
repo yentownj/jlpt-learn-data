@@ -1,0 +1,76 @@
+{
+  "slug": "tomo-naruto",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜ともなると／〜ともなれば",
+  "reading_ja": "ともなると",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "High Level / Major Scale / Season (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "ともなると／ともなれば"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:tomo-naruto"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "tomo-naruto_1",
+      "ruby_html": "<ruby>一流<rt>いちりゅう</rt></ruby><ruby>企業<rt>きぎょう</rt></ruby>の<ruby>社長<rt>しゃちょう</rt></ruby>ともなると、1<ruby>日<rt>にち</rt></ruby>のスケジュールが<ruby>分刻<rt>ふんきざ</rt></ruby>みだ。",
+      "plain_ja": "一流企業の社長ともなると、1日のスケジュールが分刻みだ。",
+      "audio_url": "/api/learn/media/courses/tomo-naruto_1.mp3",
+      "vocab": [
+        {
+          "word": "一流",
+          "reading": "いちりゅう",
+          "en": "top-tier"
+        }
+      ]
+    },
+    {
+      "id": "tomo-naruto_2",
+      "ruby_html": "12<ruby>月<rt>がつ</rt></ruby>ともなれば、<ruby>朝晩<rt>あさばん</rt></ruby>は<ruby>息<rt>いき</rt></ruby>が<ruby>白<rt>しろ</rt></ruby>くなるほど<ruby>寒<rt>さむ</rt></ruby>い。",
+      "plain_ja": "12月ともなれば、朝晩は息が白くなるほど寒い。",
+      "audio_url": "/api/learn/media/courses/tomo-naruto_2.mp3",
+      "vocab": [
+        {
+          "word": "息",
+          "reading": "いき",
+          "en": "breath"
+        }
+      ]
+    },
+    {
+      "id": "tomo-naruto_3",
+      "ruby_html": "<ruby>世界大会<rt>せかいたいかい</rt></ruby>ともなると、<ruby>選手<rt>せんしゅ</rt></ruby>たちの<ruby>実力<rt>じつりょく</rt></ruby>は<ruby>桁違<rt>けたちが</rt></ruby>いだ。",
+      "plain_ja": "世界大会ともなると、選手たちの実力は桁違いだ。",
+      "audio_url": "/api/learn/media/courses/tomo-naruto_3.mp3",
+      "vocab": [
+        {
+          "word": "桁違い",
+          "reading": "けたちがいの",
+          "en": "on a completely different scale"
+        }
+      ]
+    }
+  ]
+}

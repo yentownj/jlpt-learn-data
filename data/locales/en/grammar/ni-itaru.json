@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Reach the point of ~ / All the way down to ~ (including every last detail)",
+  "explanation": "Formal written pattern meaning (1) culminating in a major outcome after a process, or (2) covering an extreme range right down to tiny details (〜に至るまで).",
+  "pitfall": "Formal written pattern meaning (1) culminating in a major outcome after a process, or (2) covering an extreme range right down to tiny details (〜に至るまで).",
+  "examples": [
+    {
+      "translation": "After lengthy debate, they finally reached an agreement."
+    },
+    {
+      "translation": "Everything in this hotel, from interior design down to tableware, is unified in Japanese style."
+    },
+    {
+      "translation": "They are thoroughly investigating the chain of events leading up to the accident."
+    }
+  ]
+}

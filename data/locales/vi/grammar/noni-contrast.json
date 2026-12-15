@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Mặc dù ~ vậy mà ~ (Nghịch tiếp bất ngờ/tiếc nuối 〜のに)",
+  "explanation": "Diễn tả kết quả trái ngược với kỳ vọng kèm cảm giác ngạc nhiên, tiếc nuối hoặc bất mãn. Danh từ và tính từ な dùng 「〜なのに」.",
+  "pitfall": "Vế sau không được dùng câu mệnh lệnh, rủ rê hay nhờ vả (〜てください / 〜ましょう).",
+  "examples": [
+    {
+      "translation": "Mặc dù đã học rất nhiều nhưng tôi vẫn không đỗ kỳ thi."
+    },
+    {
+      "translation": "Mặc dù là Chủ Nhật nhưng tôi vẫn phải làm việc."
+    },
+    {
+      "translation": "Đã là mùa xuân rồi mà trời vẫn còn lạnh nhỉ."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "naradewa-no",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜ならではの（唯有……才独具的魅力）",
+  "reading_ja": "ならではの",
+  "freq_stars": 5,
+  "registers": [
+    "Polite",
+    "Written",
+    "Spoken"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Unique Place / Season / Person (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "ならではの + Noun / ならではだ"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:naradewa-no"
+  ],
+  "linked_lecture_slug": "n1-mori-bakoso",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "naradewa-no_1",
+      "ruby_html": "これは<ruby>地元<rt>じもと</rt></ruby>の<ruby>新鮮<rt>しんせん</rt></ruby>な<ruby>食材<rt>しょくざい</rt></ruby>ならではの<ruby>味<rt>あじ</rt></ruby>ですね。",
+      "plain_ja": "これは地元の新鮮な食材ならではの味ですね。",
+      "audio_url": "/api/learn/media/courses/naradewa-no_1.mp3",
+      "vocab": [
+        {
+          "word": "食材",
+          "reading": "しょくざい",
+          "en": "ingredients"
+        }
+      ]
+    },
+    {
+      "id": "naradewa-no_2",
+      "ruby_html": "<ruby>老舗<rt>しにせ</rt></ruby>ならではのきめ<ruby>細<rt>こま</rt></ruby>やかなサービスに<ruby>感動<rt>かんどう</rt></ruby>した。",
+      "plain_ja": "老舗ならではのきめ細やかなサービスに感動した。",
+      "audio_url": "/api/learn/media/courses/naradewa-no_2.mp3",
+      "vocab": [
+        {
+          "word": "きめ細かい",
+          "reading": "きめこまかい",
+          "en": "meticulous"
+        }
+      ]
+    },
+    {
+      "id": "naradewa-no_3",
+      "ruby_html": "<ruby>発想<rt>はっそう</rt></ruby>の<ruby>面白<rt>おもしろ</rt></ruby>さは、やはり<ruby>彼<rt>かれ</rt></ruby>ならではだ。",
+      "plain_ja": "発想の面白さは、やはり彼ならではだ。",
+      "audio_url": "/api/learn/media/courses/naradewa-no_3.mp3",
+      "vocab": [
+        {
+          "word": "発想",
+          "reading": "はっそう",
+          "en": "idea / conception"
+        }
+      ]
+    }
+  ]
+}

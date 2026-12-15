@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Trước [thời hạn] (Hạn chót hoàn thành 〜までに)",
+  "explanation": "Phân biệt rõ với 「まで」 (liên tục đến): 「までに」 chỉ thời hạn chót để hoàn tất một hành động dứt điểm (nộp báo cáo, trả sách, về nhà).",
+  "pitfall": "Bẫy cực phổ biến ở JLPT N4: động từ kéo dài (待つ, いる) đi với 「まで」; động từ dứt điểm (出す, 返す) đi với 「までに」!",
+  "examples": [
+    {
+      "translation": "Xin hãy nộp báo cáo trước thứ Sáu tuần sau."
+    },
+    {
+      "translation": "Xin hãy vào lớp trước khi giờ học bắt đầu."
+    },
+    {
+      "translation": "Tôi sẽ về nhà trước 10 giờ."
+    }
+  ]
+}

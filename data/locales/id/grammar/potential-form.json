@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Bentuk potensial: Bisa / Dapat melakukan ~ (〜られる／〜ことができる)",
+  "explanation": "Menyatakan kemampuan atau kemungkinan. Partikel objek 「を」 sering berubah menjadi 「が」 pada bentuk potensial (日本語が話せる).",
+  "pitfall": "Pada ujian JLPT selalu pilih bentuk baku 「食べられる／見られる」, jangan pilih bentuk singkat 「食べれる」!",
+  "examples": [
+    {
+      "translation": "Maria bisa berbicara bahasa Jepang dengan mahir."
+    },
+    {
+      "translation": "Di perpustakaan ini Anda dapat meminjam hingga 10 buku."
+    },
+    {
+      "translation": "Apakah Anda bisa makan makanan pedas?"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Mungkin ~ / Barangkali ~ (Dugaan 〜かもしれない)",
+  "explanation": "Menyatakan kemungkinan yang belum pasti (sekitar 30–50%). Dalam percakapan santai sering disingkat menjadi 「〜かも」.",
+  "pitfall": "Hilangkan 「だ」 setelah kata benda dan kata sifat-な (benar: 雨かもしれない, salah: 雨だかもしれない).",
+  "examples": [
+    {
+      "translation": "Mulai sore mungkin akan turun hujan."
+    },
+    {
+      "translation": "Ujian hari ini mungkin agak sulit."
+    },
+    {
+      "translation": "Besok mungkin hujan, jadi mari bawa payung."
+    }
+  ]
+}

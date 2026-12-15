@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Thể khả năng: Có thể làm ~ (〜られる／〜ことができる)",
+  "explanation": "Diễn tả năng lực hoặc khả năng thực hiện. Trợ từ tân ngữ 「を」 thường chuyển sang 「が」 khi dùng thể khả năng (日本語が話せる).",
+  "pitfall": "Trong kỳ thi JLPT không dùng dạng lược ら (食べれる/見れる); luôn chọn đúng chuẩn 「食べられる／見られる」!",
+  "examples": [
+    {
+      "translation": "Maria có thể nói tiếng Nhật rất giỏi."
+    },
+    {
+      "translation": "Tại thư viện này bạn có thể mượn tối đa 10 quyển sách."
+    },
+    {
+      "translation": "Bạn có ăn được đồ ăn cay không?"
+    }
+  ]
+}

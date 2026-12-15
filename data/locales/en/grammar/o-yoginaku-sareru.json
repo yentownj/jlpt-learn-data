@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "Be forced to ~ / Left with no choice but ~ (formal news phrasing)",
+  "explanation": "Formal news/official phrasing meaning external crises (disasters, downturns) leave no choice but to cancel, close, or retreat.",
+  "pitfall": "Formal news/official phrasing meaning external crises (disasters, downturns) leave no choice but to cancel, close, or retreat.",
+  "examples": [
+    {
+      "translation": "Due to record-breaking heavy rain, the event was forced to cancel."
+    },
+    {
+      "translation": "Due to worsening finances, the long-established shop was forced to close."
+    },
+    {
+      "translation": "Unexpected trouble is forcing a major revision of the plan."
+    }
+  ]
+}

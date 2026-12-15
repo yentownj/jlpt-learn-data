@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Biểu hiện cho và nhận ân huệ (てあげる・てくれる・てもらう)",
+  "explanation": "Tiếng Nhật phân rõ chiều hướng: 「てあげる」 (mình làm cho người khác), 「てくれる」 (người khác làm cho mình), 「てもらう」 (mình nhận được ai đó làm giúp, đánh dấu người làm bằng 「に」).",
+  "pitfall": "Không bao giờ dùng 「てあげる」 khi người khác giúp bạn — phải dùng 「てくれる」!",
+  "examples": [
+    {
+      "translation": "Bạn tôi đã tốt bụng tiễn tôi ra tận nhà ga."
+    },
+    {
+      "translation": "Tôi đã được thầy giáo sửa bài văn cho."
+    },
+    {
+      "translation": "Tôi đã dạy tiếng Anh cho em gái."
+    }
+  ]
+}

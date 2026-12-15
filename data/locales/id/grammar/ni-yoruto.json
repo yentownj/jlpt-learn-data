@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Menurut [sumber] katanya ~ (〜によると／によれば)",
+  "explanation": "Mengutip sumber informasi (prakiraan cuaca, berita, survei). Akhir kalimat hampir selalu berpasangan dengan ungkapan kabar 「〜そうだ／〜ということだ／〜らしい」.",
+  "pitfall": "Trik cepat JLPT N3: jika ada 「〜によると」, pastikan akhiran kalimat berbentuk kabar/kutipan!",
+  "examples": [
+    {
+      "translation": "Menurut prakiraan cuaca, katanya besok akan turun salju."
+    },
+    {
+      "translation": "Menurut cerita teman, kue di toko itu kabarnya sangat enak."
+    },
+    {
+      "translation": "Menurut survei, waktu membaca anak muda sedang menurun."
+    }
+  ]
+}

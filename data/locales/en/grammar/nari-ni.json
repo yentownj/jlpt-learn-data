@@ -1,0 +1,18 @@
+{
+  "locale": "en",
+  "track": "non-kanji-track",
+  "core_meaning": "In one's own way / Matching one's own level or capacity",
+  "explanation": "Expresses doing something or holding qualities appropriate to one's own position, age, or ability ('in my own way').",
+  "pitfall": "Expresses doing something or holding qualities appropriate to one's own position, age, or ability ('in my own way').",
+  "examples": [
+    {
+      "translation": "I thought as hard as I could in my own way and reached an answer."
+    },
+    {
+      "translation": "Children have their own worries suited to their age."
+    },
+    {
+      "translation": "As a beginner, I used my own ingenuity to finish the piece."
+    }
+  ]
+}

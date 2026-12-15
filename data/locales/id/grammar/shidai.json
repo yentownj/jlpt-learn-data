@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Segera setelah ~ / Tergantung pada ~ (〜次第)",
+  "explanation": "Pola andalan bisnis JLPT N2: (1) Akar-ます + 次第 = segera setelah A terjadi, langsung lakukan B (khusus rencana masa depan); (2) Kata benda + 次第だ = sepenuhnya bergantung pada N.",
+  "pitfall": "Klausa belakang 「Vます + 次第」 tidak boleh berbentuk lampau.",
+  "examples": [
+    {
+      "translation": "Begitu hasilnya diketahui, saya akan segera menghubungi Anda via email."
+    },
+    {
+      "translation": "Begitu persiapan selesai, mari kita mulai rapatnya."
+    },
+    {
+      "translation": "Berhasil atau tidaknya bergantung sepenuhnya pada usaha Anda."
+    }
+  ]
+}

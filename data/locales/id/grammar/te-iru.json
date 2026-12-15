@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Sedang ~ / Keadaan berlangsung / Kebiasaan (〜ている)",
+  "explanation": "Dengan kata kerja aksi berarti sedang berlangsung; dengan kata kerja perubahan sesaat (結婚する, 住む, 知る) berarti keadaan hasil yang menetap.",
+  "pitfall": "Bentuk negatif dari 「知っている」 (tahu) adalah 「知りません」, bukan 「知っていません」!",
+  "examples": [
+    {
+      "translation": "Sekarang sedang turun hujan."
+    },
+    {
+      "translation": "Kakak perempuan saya tinggal di Osaka."
+    },
+    {
+      "translation": "Apakah Anda tahu nama orang itu?"
+    }
+  ]
+}

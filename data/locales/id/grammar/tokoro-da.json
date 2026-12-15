@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Baru akan ~ / Sedang tepat ~ / Baru saja ~ (〜ところだ)",
+  "explanation": "Menentukan titik waktu aksi secara presisi: bentuk kamus (baru akan mulai), ている (sedang berlangsung tepat sekarang), bentuk た (baru saja selesai beberapa detik/menit lalu).",
+  "pitfall": "Beda dari 「〜たばかり」 yang bersifat subjektif (bisa minggu/bulan lalu), 「たところ」 benar-benar baru saja terjadi.",
+  "examples": [
+    {
+      "translation": "Saya baru saja akan makan siang."
+    },
+    {
+      "translation": "Sekarang saya tepat sedang menulis laporan."
+    },
+    {
+      "translation": "Saya baru saja tiba di stasiun barusan."
+    }
+  ]
+}

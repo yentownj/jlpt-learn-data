@@ -6,11 +6,13 @@
   "duration": "20 min",
   "jlpt_tags": [
     "N1",
-    "grammar:zaru-o-enai"
+    "grammar:o-yoginaku-sareru",
+    "grammar:o-kinji-enai"
   ],
-  "linked_course_slug": "zaru-o-enai",
+  "linked_course_slug": "o-yoginaku-sareru",
   "linked_courses": [
-    "zaru-o-enai"
+    "o-yoginaku-sareru",
+    "o-kinji-enai"
   ],
   "cover_image": "/api/learn/media/lectures/covers/n1-mori-fastpass.webp",
   "titles": {
@@ -28,58 +30,76 @@
       "author_url": "https://www.youtube.com/@nihongonomori2013",
       "original_url": "https://www.youtube.com/watch?v=_tRoNnsZfr8",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {
     "grammar_cards": [
       {
-        "slug": "zaru-o-enai",
-        "level": "N2",
-        "title_ja": "〜ざるを得ない（不得不……）",
+        "slug": "o-yoginaku-sareru",
+        "level": "N1",
+        "title_ja": "〜を余儀なくされる（被迫不得不……）",
         "formation": [
           {
-            "kind": "verb",
-            "text": "Verb ない形词干 + ざるを得ない"
+            "kind": "noun",
+            "text": "Action Noun (中止・変更・避難・撤退)"
           },
           {
             "kind": "mark",
-            "text": "｜"
-          },
-          {
-            "kind": "verb",
-            "text": "する → せざるを得ない"
+            "text": "を余儀なくされる"
           }
         ],
-        "meaning_en": "Cannot help but ~ / Forced to ~ (no alternative due to circumstances)",
-        "meaning_ja": "本心ではやりたくないが、状況から考えて「そうするしかない」というやむを得ない選択を表します。"
+        "meaning_en": "Be forced to ~ / Left with no choice but ~ (formal news phrasing)",
+        "meaning_ja": "やむを得ない事情により「〜せざるを得ない状況に追い込まれる」ことを表すニュース・新聞の定番表現です。"
+      },
+      {
+        "slug": "o-kinji-enai",
+        "level": "N1",
+        "title_ja": "〜を禁じ得ない（禁不住……）",
+        "formation": [
+          {
+            "kind": "noun",
+            "text": "Emotion Noun (驚き・涙・怒り・同情)"
+          },
+          {
+            "kind": "mark",
+            "text": "を禁じ得ない"
+          }
+        ],
+        "meaning_en": "Cannot suppress / Cannot help feeling ~ (formal emotional response)",
+        "meaning_ja": "「驚き・怒り・同情・涙」などの強い感情を抑えることができないという硬い書き言葉です。"
       }
     ],
     "vocab": [
       {
-        "word": "接近",
-        "reading": "せっきん",
-        "en": "approaching"
+        "word": "記録的",
+        "reading": "きろくてき",
+        "en": "record-breaking"
       },
       {
-        "word": "中止",
-        "reading": "ちゅうし",
-        "en": "cancellation"
+        "word": "老舗",
+        "reading": "しにせ",
+        "en": "long-established shop"
       },
       {
-        "word": "予算",
-        "reading": "よさん",
-        "en": "budget"
+        "word": "大幅",
+        "reading": "おおはば",
+        "en": "drastic / large-scale"
       },
       {
-        "word": "証拠",
-        "reading": "しょうこ",
-        "en": "evidence"
+        "word": "同情",
+        "reading": "どうじょう",
+        "en": "sympathy"
       },
       {
-        "word": "認める",
-        "reading": "みとめる",
-        "en": "to admit"
+        "word": "真相",
+        "reading": "しんそう",
+        "en": "the truth"
+      },
+      {
+        "word": "無責任",
+        "reading": "むせきにん",
+        "en": "irresponsible"
       }
     ]
   }

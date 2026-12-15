@@ -1,0 +1,75 @@
+{
+  "slug": "ni-itatte-wa",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜に至っては（至于……就更别提了）",
+  "reading_ja": "にいたっては",
+  "freq_stars": 4,
+  "registers": [
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Extreme Case (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "に至っては"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:ni-itatte-wa"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-itatte-wa_1",
+      "ruby_html": "<ruby>今年<rt>ことし</rt></ruby>はどの<ruby>部門<rt>ぶもん</rt></ruby>も<ruby>赤字<rt>あかじ</rt></ruby>だが、A<ruby>支店<rt>してん</rt></ruby>に<ruby>至<rt>いた</rt></ruby>っては<ruby>売上<rt>うりあげ</rt></ruby>が<ruby>半分<rt>はんぶん</rt></ruby>以下だ。",
+      "plain_ja": "今年はどの部門も赤字だが、A支店に至っては売上が半分以下だ。",
+      "audio_url": "/api/learn/media/courses/ni-itatte-wa_1.mp3",
+      "vocab": [
+        {
+          "word": "赤字",
+          "reading": "あかじ",
+          "en": "deficit"
+        }
+      ]
+    },
+    {
+      "id": "ni-itatte-wa_2",
+      "ruby_html": "<ruby>最近<rt>さいきん</rt></ruby><ruby>物忘<rt>ものわす</rt></ruby>れがひどく、<ruby>昨日<rt>きのう</rt></ruby>に<ruby>至<rt>いた</rt></ruby>っては<ruby>自宅<rt>じたく</rt></ruby>の<ruby>鍵<rt>かぎ</rt></ruby>を<ruby>職場<rt>しょくば</rt></ruby>に<ruby>忘<rt>わす</rt></ruby>れた。",
+      "plain_ja": "最近物忘れがひどく、昨日に至っては自宅の鍵を職場に忘れた。",
+      "audio_url": "/api/learn/media/courses/ni-itatte-wa_2.mp3",
+      "vocab": [
+        {
+          "word": "物忘れ",
+          "reading": "ものわすれ",
+          "en": "forgetfulness"
+        }
+      ]
+    },
+    {
+      "id": "ni-itatte-wa_3",
+      "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>遅刻<rt>ちこく</rt></ruby>が多く、<ruby>今週<rt>こんしゅう</rt></ruby>に<ruby>至<rt>いた</rt></ruby>っては3<ruby>回<rt>かい</rt></ruby>も<ruby>遅<rt>おく</rt></ruby>れた。",
+      "plain_ja": "彼は遅刻が多く、今週に至っては3回も遅れた。",
+      "audio_url": "/api/learn/media/courses/ni-itatte-wa_3.mp3",
+      "vocab": [
+        {
+          "word": "遅刻",
+          "reading": "ちこく",
+          "en": "tardiness"
+        }
+      ]
+    }
+  ]
+}

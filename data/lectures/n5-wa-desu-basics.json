@@ -30,7 +30,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=GaQBL4XHuSo",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -40,7 +40,37 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=3zRXvtDnev8",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "vi": {
+      "platform": "youtube",
+      "video_id": "pxPq71KI4JQ",
+      "video_title": "Học hết ngữ pháp N5 trong 19 phút - dành cho người mới bắt đầu| Tự học tiếng Nhật Online miễn phí",
+      "author_name": "Dũng Mori",
+      "author_url": "https://www.youtube.com/@DungMori",
+      "original_url": "https://www.youtube.com/watch?v=pxPq71KI4JQ",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "id": {
+      "platform": "youtube",
+      "video_id": "XlLnmCKlN2M",
+      "video_title": "【Bunpou JLPT N5】 Watashi wa Kunihashi desu - Belajar Bahasa Jepang",
+      "author_name": "Kunihashi Arianto 【Sensei】",
+      "author_url": "https://www.youtube.com/@KunihashiSensei",
+      "original_url": "https://www.youtube.com/watch?v=XlLnmCKlN2M",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "th": {
+      "platform": "youtube",
+      "video_id": "JAsJCcDeEgM",
+      "video_title": "ไวยากรณ์ญี่ปุ่น N5｜ryusoclass",
+      "author_name": "เรียนภาษาญี่ปุ่นกับพี่ริว",
+      "author_url": "https://www.youtube.com/@RyusoSense",
+      "original_url": "https://www.youtube.com/watch?v=JAsJCcDeEgM",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

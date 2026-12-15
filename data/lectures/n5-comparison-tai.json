@@ -32,7 +32,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=qaFX3x4G6mU",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "zh-Hant": {
       "platform": "youtube",
@@ -42,7 +42,27 @@
       "author_url": "https://www.youtube.com/@deguchi",
       "original_url": "https://www.youtube.com/watch?v=Av0xw2N3x0Q",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "ko": {
+      "platform": "youtube",
+      "video_id": "7SdH1lq01bY",
+      "video_title": "[기초일본어#53. ~하고싶다, ~하고싶어하다 ~たい、~たがる] 무료 일본어",
+      "author_name": "유하다요",
+      "author_url": "https://www.youtube.com/@yuhadayo",
+      "original_url": "https://www.youtube.com/watch?v=7SdH1lq01bY",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
+    },
+    "id": {
+      "platform": "youtube",
+      "video_id": "n2aV3PXGgQc",
+      "video_title": "【Bunpo JLPT N5】Partikel Kara dan Made - Belajar Bahasa Jepang",
+      "author_name": "Kunihashi Arianto 【Sensei】",
+      "author_url": "https://www.youtube.com/@KunihashiSensei",
+      "original_url": "https://www.youtube.com/watch?v=n2aV3PXGgQc",
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

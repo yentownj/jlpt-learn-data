@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Sebaiknya melakukan ~ / Sebaiknya tidak ~ (Saran 〜たほうがいい)",
+  "explanation": "Memberikan saran konkret: saran positif memakai bentuk lampau 「た形 + ほうがいい」, sedangkan saran negatif memakai 「ない形 + ほうがいい」.",
+  "pitfall": "Hindari pemakaian langsung kepada atasan agar tidak terkesan memerintah.",
+  "examples": [
+    {
+      "translation": "Kalau demam, sebaiknya pergi ke rumah sakit ya."
+    },
+    {
+      "translation": "Sebaiknya jangan terlalu memaksakan diri."
+    },
+    {
+      "translation": "Sebaiknya periksa sekali lagi sebelum berangkat."
+    }
+  ]
+}

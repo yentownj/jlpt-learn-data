@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Pernah melakukan ~ (Pengalaman 〜たことがある)",
+  "explanation": "Gunakan bentuk lampau た + 「ことがある」 untuk menceritakan pengalaman hidup. Untuk 'belum pernah', gunakan 「〜たことがない」.",
+  "pitfall": "Jangan tertukar dengan bentuk kamus + ことがある yang berarti 'kadang-kadang melakukan ~'!",
+  "examples": [
+    {
+      "translation": "Apakah Anda pernah mendaki Gunung Fuji?"
+    },
+    {
+      "translation": "Saya belum pernah makan natto."
+    },
+    {
+      "translation": "Saya pernah pergi ke Kyoto sekali saja."
+    }
+  ]
+}

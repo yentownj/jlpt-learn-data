@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Liên quan đến ~ / Về vấn đề ~ (Trang trọng: 〜に関して／〜に関する)",
+  "explanation": "Phiên bản văn viết trang trọng của 「〜について」, thường dùng trong thông báo, tin tức, email công việc. Trước danh từ bắt buộc đổi thành 「〜に関する + Danh từ」.",
+  "pitfall": "Lưu ý biến đổi đứng trước danh từ: 「〜に関して」 (bổ nghĩa động từ) vs 「〜に関する」 (bổ nghĩa danh từ).",
+  "examples": [
+    {
+      "translation": "Một cuộc điều tra chi tiết hơn đang được tiến hành liên quan đến vụ việc này."
+    },
+    {
+      "translation": "Các câu hỏi liên quan đến kỳ thi xin vui lòng liên hệ quầy tiếp tân."
+    },
+    {
+      "translation": "Về dịch vụ mới, xin vui lòng kiểm tra trên trang web chính thức."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Đâu phải lúc ~ / Không có tâm trí nào mà ~ (〜どころではない)",
+  "explanation": "Nhấn mạnh tình hình hiện tại quá bận rộn hoặc nghiêm trọng đến mức hoàn toàn không có thời gian hay điều kiện làm việc X.",
+  "pitfall": "Danh từ nối trực tiếp không thêm 「の」 (ví dụ: 旅行どころではない).",
+  "examples": [
+    {
+      "translation": "Tuần này sát hạn chót rồi, chẳng còn tâm trí đâu mà đi du lịch."
+    },
+    {
+      "translation": "Tôi sốt cao đến mức hoàn toàn không thể học được."
+    },
+    {
+      "translation": "Ở đây mát mẻ gì đâu, thậm chí còn lạnh run nữa là khác."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Đang làm ~ / Trạng thái tiếp diễn / Thói quen (〜ている)",
+  "explanation": "Với động từ hành động (食べる, 降る) nghĩa là đang diễn ra; với động từ biến đổi trạng thái (結婚する, 住む, 知る) diễn tả trạng thái kết quả đang duy trì.",
+  "pitfall": "Phủ định của 「知っている」(biết) là 「知りません」, tuyệt đối không dùng 「知っていません」!",
+  "examples": [
+    {
+      "translation": "Bây giờ trời đang mưa."
+    },
+    {
+      "translation": "Chị gái tôi đang sống ở Osaka."
+    },
+    {
+      "translation": "Bạn có biết tên của người kia không?"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "gotoki",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜ごとき／〜ごとく（像……那样 / 区区……之辈）",
+  "reading_ja": "ごとき",
+  "freq_stars": 4,
+  "registers": [
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Noun + の"
+    },
+    {
+      "kind": "mark",
+      "text": "ごとき + Noun ／ ごとく（副词）"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:gotoki"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "gotoki_1",
+      "ruby_html": "<ruby>私<rt>わたし</rt></ruby>ごときがこのような<ruby>大役<rt>たいやく</rt></ruby>を<ruby>務<rt>つと</rt></ruby>めてよろしいのでしょうか。",
+      "plain_ja": "私ごときがこのような大役を務めてよろしいのでしょうか。",
+      "audio_url": "/api/learn/media/courses/gotoki_1.mp3",
+      "vocab": [
+        {
+          "word": "大役",
+          "reading": "たいやく",
+          "en": "major role"
+        }
+      ]
+    },
+    {
+      "id": "gotoki_2",
+      "ruby_html": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>嵐<rt>あらし</rt></ruby>のごとく<ruby>現<rt>あらわ</rt></ruby>れ、あっという<ruby>間<rt>ま</rt></ruby>に<ruby>去<rt>さ</rt></ruby>っていった。",
+      "plain_ja": "彼は嵐のごとく現れ、あっという間に去っていった。",
+      "audio_url": "/api/learn/media/courses/gotoki_2.mp3",
+      "vocab": [
+        {
+          "word": "嵐",
+          "reading": "あらし",
+          "en": "storm"
+        }
+      ]
+    },
+    {
+      "id": "gotoki_3",
+      "ruby_html": "<ruby>予言<rt>よげん</rt></ruby>どおり、すべては<ruby>計画<rt>けいかく</rt></ruby>のごとく<ruby>進<rt>すす</rt></ruby>んだ。",
+      "plain_ja": "予言どおり、すべては計画のごとく進んだ。",
+      "audio_url": "/api/learn/media/courses/gotoki_3.mp3",
+      "vocab": [
+        {
+          "word": "予言",
+          "reading": "よげん",
+          "en": "prediction"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "slug": "ni-itaru",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜に至る／〜に至るまで（直至……/连……都）",
+  "reading_ja": "にいたる",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Final Stage / Extreme Detail (Noun)"
+    },
+    {
+      "kind": "mark",
+      "text": "｜"
+    },
+    {
+      "kind": "verb",
+      "text": "V-dict"
+    },
+    {
+      "kind": "mark",
+      "text": "に至る（まで・経緯）"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:ni-itaru"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "ni-itaru_1",
+      "ruby_html": "<ruby>長<rt>なが</rt></ruby>い<ruby>議論<rt>ぎろん</rt></ruby>の<ruby>末<rt>すえ</rt></ruby>、ついに<ruby>合意<rt>ごうい</rt></ruby>に<ruby>至<rt>いた</rt></ruby>った。",
+      "plain_ja": "長い議論の末、ついに合意に至った。",
+      "audio_url": "/api/learn/media/courses/ni-itaru_1.mp3",
+      "vocab": [
+        {
+          "word": "合意",
+          "reading": "ごうい",
+          "en": "agreement"
+        }
+      ]
+    },
+    {
+      "id": "ni-itaru_2",
+      "ruby_html": "このホテルは<ruby>内装<rt>ないそう</rt></ruby>から<ruby>食器<rt>しょっき</rt></ruby>に<ruby>至<rt>いた</rt></ruby>るまで、すべて<ruby>和風<rt>わふう</rt></ruby>で<ruby>統一<rt>とういつ</rt></ruby>されている。",
+      "plain_ja": "このホテルは内装から食器に至るまで、すべて和風で統一されている。",
+      "audio_url": "/api/learn/media/courses/ni-itaru_2.mp3",
+      "vocab": [
+        {
+          "word": "統一",
+          "reading": "とういつ",
+          "en": "unification"
+        }
+      ]
+    },
+    {
+      "id": "ni-itaru_3",
+      "ruby_html": "<ruby>事故<rt>じこ</rt></ruby>に<ruby>至<rt>いた</rt></ruby>った<ruby>経緯<rt>けいい</rt></ruby>を<ruby>詳<rt>くわ</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べている。",
+      "plain_ja": "事故に至った経緯を詳しく調べている。",
+      "audio_url": "/api/learn/media/courses/ni-itaru_3.mp3",
+      "vocab": [
+        {
+          "word": "経緯",
+          "reading": "けいい",
+          "en": "circumstances / sequence of events"
+        }
+      ]
+    }
+  ]
+}

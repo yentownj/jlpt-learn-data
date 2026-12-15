@@ -1,0 +1,18 @@
+{
+  "locale": "id",
+  "track": "non-kanji-track",
+  "core_meaning": "Tidak mungkin bisa / Tidak boleh ~ (karena kewajiban/moral) (〜わけにはいかない)",
+  "explanation": "Secara fisik bisa dilakukan, tetapi karena janji, tanggung jawab, atau norma sosial, Anda tidak bisa melakukannya. Bentuk 「〜ないわけにはいかない」 berarti 'mau tak mau harus'.",
+  "pitfall": "Bedakan dari 「〜わけがない」 (mustahil secara logika).",
+  "examples": [
+    {
+      "translation": "Karena ada janji penting, hari ini saya tidak bisa libur."
+    },
+    {
+      "translation": "Karena sudah diundang dengan baik, saya tidak mungkin tidak datang."
+    },
+    {
+      "translation": "Ini rahasia, jadi saya tidak bisa menceritakannya kepada siapa pun."
+    }
+  ]
+}

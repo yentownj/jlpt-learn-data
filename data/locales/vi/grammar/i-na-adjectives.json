@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Cách chia tính từ đuôi い và tính từ đuôi な",
+  "explanation": "Tính từ い chia trực tiếp ở đuôi (高い → 高くない / 高かった). Tính từ な thêm 「な」 trước danh từ (静かな町) và chia giống danh từ (静かじゃない / 静かでした).",
+  "pitfall": "Lưu ý các tính từ な ngoại lệ kết thúc bằng âm 'i': 「きれい」(đẹp), 「有名」(nổi tiếng), 「きらい」(ghét) đều là tính từ な!",
+  "examples": [
+    {
+      "translation": "Món ramen này đã rất ngon."
+    },
+    {
+      "translation": "Đây là một thị trấn rất yên tĩnh."
+    },
+    {
+      "translation": "Hôm nay không lạnh lắm."
+    }
+  ]
+}

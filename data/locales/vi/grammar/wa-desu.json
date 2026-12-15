@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "A là B (Trợ từ chủ đề は + đuôi lịch sự です)",
+  "explanation": "Trợ từ 「は」 (đọc là 'wa') đánh dấu chủ đề của câu. Tiếng Nhật dùng trật tự SOV nên 「です」 đứng cuối câu. Phủ định: 「ではありません／じゃありません」.",
+  "pitfall": "Luôn viết bằng chữ 「は」 dù phát âm là 'wa'; phân biệt với trợ từ chủ ngữ 「が」.",
+  "examples": [
+    {
+      "translation": "Tôi là học sinh."
+    },
+    {
+      "translation": "Đây là từ điển tiếng Nhật."
+    },
+    {
+      "translation": "Hôm nay không phải thứ Bảy."
+    }
+  ]
+}

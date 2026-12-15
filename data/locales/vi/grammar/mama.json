@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Vẫn giữ nguyên trạng thái ~ (〜まま)",
+  "explanation": "Diễn tả hành động xảy ra trong khi một trạng thái trước đó vẫn giữ nguyên không đổi (bật TV rồi ngủ quên, đi nguyên giày vào phòng).",
+  "pitfall": "Bắt buộc dùng thể quá khứ た (つけたまま) hoặc ない, không bao giờ dùng thể từ điển (sai: つけるまま)!",
+  "examples": [
+    {
+      "translation": "Tôi đã lỡ ngủ quên trong khi vẫn bật TV."
+    },
+    {
+      "translation": "Xin đừng đi nguyên giày vào phòng."
+    },
+    {
+      "translation": "Thị trấn này vẫn giữ nguyên vẹn như 10 năm trước."
+    }
+  ]
+}

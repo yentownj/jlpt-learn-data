@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Vì ~ / Do ~ (Nguyên nhân khách quan, lịch sự 〜ので)",
+  "explanation": "Mềm mại và lịch sự hơn 「から」, rất phù hợp khi xin lỗi, xin phép hoặc trình bày nguyên nhân khách quan.",
+  "pitfall": "Danh từ và tính từ な bắt buộc thêm 「な」 trước 「ので」 (đúng: 休みなので, 便利なので).",
+  "examples": [
+    {
+      "translation": "Vì đường tắc nên tôi đến muộn một chút."
+    },
+    {
+      "translation": "Vì ngày mai được nghỉ nên tôi sẽ thư giãn ở nhà."
+    },
+    {
+      "translation": "Ở đây gần nhà ga lại tiện lợi nên rất được ưa chuộng."
+    }
+  ]
+}

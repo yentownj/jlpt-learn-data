@@ -1,0 +1,80 @@
+{
+  "slug": "atte-no",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜あっての（正是有了……才有……）",
+  "reading_ja": "あっての",
+  "freq_stars": 5,
+  "registers": [
+    "Written",
+    "Polite"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Indispensable Foundation (Noun 1)"
+    },
+    {
+      "kind": "mark",
+      "text": "あっての"
+    },
+    {
+      "kind": "noun",
+      "text": "Noun 2"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:atte-no"
+  ],
+  "linked_lecture_slug": "n1-mori-bakoso",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "atte-no_1",
+      "ruby_html": "<ruby>健康<rt>けんこう</rt></ruby>あっての<ruby>仕事<rt>しごと</rt></ruby>ですから、<ruby>無理<rt>むり</rt></ruby>はしないでください。",
+      "plain_ja": "健康あっての仕事ですから、無理はしないでください。",
+      "audio_url": "/api/learn/media/courses/atte-no_1.mp3",
+      "vocab": [
+        {
+          "word": "健康",
+          "reading": "けんこう",
+          "en": "health"
+        }
+      ]
+    },
+    {
+      "id": "atte-no_2",
+      "ruby_html": "お<ruby>客様<rt>きゃくさま</rt></ruby>あっての<ruby>商売<rt>しょうばい</rt></ruby>だということを<ruby>忘<rt>わす</rt></ruby>れてはならない。",
+      "plain_ja": "お客様あっての商売だということを忘れてはならない。",
+      "audio_url": "/api/learn/media/courses/atte-no_2.mp3",
+      "vocab": [
+        {
+          "word": "商売",
+          "reading": "しょうばい",
+          "en": "business"
+        }
+      ]
+    },
+    {
+      "id": "atte-no_3",
+      "ruby_html": "ファンの<ruby>応援<rt>おうえん</rt></ruby>あっての<ruby>私<rt>わたし</rt></ruby>たちです。",
+      "plain_ja": "ファンの応援あっての私たちです。",
+      "audio_url": "/api/learn/media/courses/atte-no_3.mp3",
+      "vocab": [
+        {
+          "word": "応援",
+          "reading": "おうえん",
+          "en": "cheering / support"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "o-kinji-enai",
+  "level": "N1",
+  "category": "grammar",
+  "title_ja": "〜を禁じ得ない（禁不住……）",
+  "reading_ja": "をきんじえない",
+  "freq_stars": 5,
+  "registers": [
+    "Written"
+  ],
+  "formation": [
+    {
+      "kind": "noun",
+      "text": "Emotion Noun (驚き・涙・怒り・同情)"
+    },
+    {
+      "kind": "mark",
+      "text": "を禁じ得ない"
+    }
+  ],
+  "jlpt_tags": [
+    "N1",
+    "grammar:o-kinji-enai"
+  ],
+  "linked_lecture_slug": "n1-mori-fastpass",
+  "available_locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja"
+  ],
+  "has_premium_deep_dive": true,
+  "license": "100% Original JCode JLPT Curriculum (All Rights Reserved).",
+  "examples": [
+    {
+      "id": "o-kinji-enai_1",
+      "ruby_html": "<ruby>被災者<rt>ひさいしゃ</rt></ruby>の<ruby>現状<rt>げんじょう</rt></ruby>を<ruby>知<rt>し</rt></ruby>り、<ruby>同情<rt>どうじょう</rt></ruby>を<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。",
+      "plain_ja": "被災者の現状を知り、同情を禁じ得ない。",
+      "audio_url": "/api/learn/media/courses/o-kinji-enai_1.mp3",
+      "vocab": [
+        {
+          "word": "同情",
+          "reading": "どうじょう",
+          "en": "sympathy"
+        }
+      ]
+    },
+    {
+      "id": "o-kinji-enai_2",
+      "ruby_html": "あの<ruby>事件<rt>じけん</rt></ruby>の<ruby>真相<rt>しんそう</rt></ruby>を<ruby>聞<rt>き</rt></ruby>いて、<ruby>驚<rt>おどろ</rt></ruby>きを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>なかった。",
+      "plain_ja": "あの事件の真相を聞いて、驚きを禁じ得なかった。",
+      "audio_url": "/api/learn/media/courses/o-kinji-enai_2.mp3",
+      "vocab": [
+        {
+          "word": "真相",
+          "reading": "しんそう",
+          "en": "the truth"
+        }
+      ]
+    },
+    {
+      "id": "o-kinji-enai_3",
+      "ruby_html": "<ruby>無責任<rt>むせきにん</rt></ruby>な<ruby>発言<rt>はつげん</rt></ruby>に対して、<ruby>怒<rt>いか</rt></ruby>りを<ruby>禁<rt>きん</rt></ruby>じ<ruby>得<rt>え</rt></ruby>ない。",
+      "plain_ja": "無責任な発言に対して、怒りを禁じ得ない。",
+      "audio_url": "/api/learn/media/courses/o-kinji-enai_3.mp3",
+      "vocab": [
+        {
+          "word": "無責任",
+          "reading": "むせきにん",
+          "en": "irresponsible"
+        }
+      ]
+    }
+  ]
+}

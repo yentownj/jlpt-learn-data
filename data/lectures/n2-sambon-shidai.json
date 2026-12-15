@@ -23,12 +23,12 @@
     "ja": {
       "platform": "youtube",
       "video_id": "vX_rnBSXKd8",
-      "video_title": "N2文法：「〜次第」ビジネスと日常の使い分け",
-      "author_name": "三本塾 Sambon Juku",
+      "video_title": "「次第」【JLPT N2】",
+      "author_name": "三本塾 -Sambon Juku-",
       "author_url": "https://www.youtube.com/@sambonjuku",
       "original_url": "https://www.youtube.com/watch?v=vX_rnBSXKd8",
-      "status": "disabled",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "status": "active",
+      "last_checked_at": "2026-12-15T15:41:38Z"
     },
     "en": {
       "platform": "youtube",
@@ -38,7 +38,7 @@
       "author_url": "https://www.youtube.com/@ToKiniAndy",
       "original_url": "https://www.youtube.com/watch?v=vwju2Kxmxrg",
       "status": "active",
-      "last_checked_at": "2026-12-15T14:37:15Z"
+      "last_checked_at": "2026-12-15T15:41:38Z"
     }
   },
   "companion": {

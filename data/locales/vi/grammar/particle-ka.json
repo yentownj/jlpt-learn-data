@@ -1,0 +1,18 @@
+{
+  "locale": "vi",
+  "track": "kanji-sphere-track",
+  "core_meaning": "Trợ từ nghi vấn か ('không?') & lựa chọn ('hoặc')",
+  "explanation": "Chỉ cần thêm 「か」 vào cuối câu lịch sự (〜です／〜ます) để tạo câu hỏi mà không cần đảo ngữ. Đặt giữa hai danh từ (AかB) nghĩa là 'A hoặc B'.",
+  "pitfall": "Trong hội thoại thân mật dạng thường, tránh thêm 「か」 cộc lốc vì nghe hơi gắt; hãy lên giọng cuối câu.",
+  "examples": [
+    {
+      "translation": "Xin lỗi, nhà ga ở đâu ạ?"
+    },
+    {
+      "translation": "Bạn có học tiếng Nhật mỗi ngày không?"
+    },
+    {
+      "translation": "Bạn có muốn uống cà phê hoặc trà không?"
+    }
+  ]
+}
